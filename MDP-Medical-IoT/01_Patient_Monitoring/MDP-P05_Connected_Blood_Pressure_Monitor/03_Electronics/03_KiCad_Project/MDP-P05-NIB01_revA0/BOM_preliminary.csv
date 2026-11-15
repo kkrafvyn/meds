@@ -1,0 +1,13 @@
+Reference,Preliminary value / candidate,Footprint,Status
+U1,SN74LVC2G125DCTR CMOS UART BUFFER,MDP_P05_NIB01:SOT238,Draft; selection/assembly review pending
+J1,MAIN IF-MEAS v0.1,MDP_P05_NIB01:GH5,Draft; selection/assembly review pending
+J2,CUSTOM NIBScan JP1 HARNESS / NOT DIRECT MATE,MDP_P05_NIB01:GH10,Draft; selection/assembly review pending
+J3,PWR VIN_PROT BRANCH,MDP_P05_NIB01:GH2,Draft; selection/assembly review pending
+R1,100 host RX series,MDP_P05_NIB01:R_0805,Draft; selection/assembly review pending
+R2,100 OEM RX series,MDP_P05_NIB01:R_0805,Draft; selection/assembly review pending
+R3,100k host TX idle pullup,MDP_P05_NIB01:R_0805,Draft; selection/assembly review pending
+C1,100n 10V X7R bypass,MDP_P05_NIB01:C_0805,Draft; selection/assembly review pending
+C2,10u 25V module buffer / DC bias review,MDP_P05_NIB01:C_0805,Draft; selection/assembly review pending
+Q1,2N7002 OEM OFF pull-down,MDP_P05_NIB01:SOT-23,Draft; selection/assembly review pending
+R4,100 gate series,MDP_P05_NIB01:R_0805,Draft; selection/assembly review pending
+R5,100k default OEM enable released,MDP_P05_NIB01:R_0805,Draft; selection/assembly review pending

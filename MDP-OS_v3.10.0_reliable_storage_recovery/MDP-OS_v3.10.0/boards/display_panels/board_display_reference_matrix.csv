@@ -1,0 +1,8 @@
+vendor,board_target,display_or_shield,display_controller,touch_controller,upstream_evidence,mdp_status,notes
+Nordic Semiconductor,nrf52840dk/nrf52840,Adafruit 2.8-inch TFT Touch Shield v2,ILI9341,FT6206 capacitive,Zephyr shield + LVGL/display sample,reference_combination_documented,Touch only for capacitive version per shield documentation; IRQ jumper may need modification
+NXP,frdm_k64f,SSD1306 generic I2C OLED shield,SSD1306,none,Zephyr generic shield documentation,reference_combination_documented_external_to_74_matrix,Board is an upstream Zephyr display example and is not currently a member of this MDP 74-target list
+Seeed Studio,xiao_ble,XIAO Round Display,round LCD controller per shield DTS,board/shield dependent,Zephyr LVGL sample requirements,upstream_sample_combination,Exact overlay and board revision must be pinned before MDP integration
+NXP,mimxrt1050_evk,RK043FN02H-CT RGB LCD,board LCDIF/display controller,board dependent,Zephyr LVGL sample requirements,upstream_sample_combination,Requires correct display shield and board display controller configuration
+NXP,mimxrt1060_evk,RK043FN02H-CT RGB LCD,board LCDIF/display controller,board dependent,Zephyr LVGL sample requirements,upstream_sample_combination,Requires correct display shield and board display controller configuration
+Espressif,esp_wrover_kit,Integrated display,board-integrated driver,board dependent,Zephyr LVGL sample requirements,upstream_sample_combination,Do not infer screen support for all ESP32 variants from this board
+Cross-platform,native_sim,SDL2 simulated display,SDL2 framebuffer,SDL touch simulation,Zephyr display/LVGL sample,upstream_simulation_only,Desktop UI development only; not a physical target

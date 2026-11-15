@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "MDP_EN01") (type "KiCad") (uri "${KIPRJMOD}/MDP_EN01.pretty") (options "") (descr "KiCad 9 release geometry and custom headers")))

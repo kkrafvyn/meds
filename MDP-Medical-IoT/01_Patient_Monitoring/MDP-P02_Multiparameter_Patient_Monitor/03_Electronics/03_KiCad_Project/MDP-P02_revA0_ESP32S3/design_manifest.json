@@ -1,0 +1,1326 @@
+{
+  "root_uuid": "7107bbe3-2372-47cc-9e3d-0dbaa282f66f",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "ESP32-S3-DevKitC-1 N8R8 / socket",
+      "pins": [
+        [
+          "1",
+          "3V3",
+          "power_out"
+        ],
+        [
+          "2",
+          "3V3",
+          "passive"
+        ],
+        [
+          "3",
+          "EN",
+          "bidirectional"
+        ],
+        [
+          "4",
+          "IO4",
+          "bidirectional"
+        ],
+        [
+          "5",
+          "IO5",
+          "bidirectional"
+        ],
+        [
+          "6",
+          "IO6",
+          "bidirectional"
+        ],
+        [
+          "7",
+          "IO7",
+          "bidirectional"
+        ],
+        [
+          "8",
+          "IO15",
+          "bidirectional"
+        ],
+        [
+          "9",
+          "IO16",
+          "bidirectional"
+        ],
+        [
+          "10",
+          "IO17",
+          "bidirectional"
+        ],
+        [
+          "11",
+          "IO18",
+          "bidirectional"
+        ],
+        [
+          "12",
+          "IO8",
+          "bidirectional"
+        ],
+        [
+          "13",
+          "IO3",
+          "bidirectional"
+        ],
+        [
+          "14",
+          "IO46",
+          "bidirectional"
+        ],
+        [
+          "15",
+          "IO9",
+          "bidirectional"
+        ],
+        [
+          "16",
+          "IO10",
+          "bidirectional"
+        ],
+        [
+          "17",
+          "IO11",
+          "bidirectional"
+        ],
+        [
+          "18",
+          "IO12",
+          "bidirectional"
+        ],
+        [
+          "19",
+          "IO13",
+          "bidirectional"
+        ],
+        [
+          "20",
+          "IO14",
+          "bidirectional"
+        ],
+        [
+          "21",
+          "5V",
+          "bidirectional"
+        ],
+        [
+          "22",
+          "GND",
+          "power_in"
+        ],
+        [
+          "23",
+          "GND",
+          "power_in"
+        ],
+        [
+          "24",
+          "IO43",
+          "bidirectional"
+        ],
+        [
+          "25",
+          "IO44",
+          "bidirectional"
+        ],
+        [
+          "26",
+          "IO1",
+          "bidirectional"
+        ],
+        [
+          "27",
+          "IO2",
+          "bidirectional"
+        ],
+        [
+          "28",
+          "IO42",
+          "bidirectional"
+        ],
+        [
+          "29",
+          "IO41",
+          "bidirectional"
+        ],
+        [
+          "30",
+          "IO40",
+          "bidirectional"
+        ],
+        [
+          "31",
+          "IO39",
+          "bidirectional"
+        ],
+        [
+          "32",
+          "IO38",
+          "bidirectional"
+        ],
+        [
+          "33",
+          "IO37",
+          "bidirectional"
+        ],
+        [
+          "34",
+          "IO36",
+          "bidirectional"
+        ],
+        [
+          "35",
+          "IO35",
+          "bidirectional"
+        ],
+        [
+          "36",
+          "IO0",
+          "bidirectional"
+        ],
+        [
+          "37",
+          "IO45",
+          "bidirectional"
+        ],
+        [
+          "38",
+          "IO48",
+          "bidirectional"
+        ],
+        [
+          "39",
+          "IO47",
+          "bidirectional"
+        ],
+        [
+          "40",
+          "IO21",
+          "bidirectional"
+        ],
+        [
+          "41",
+          "IO20",
+          "bidirectional"
+        ],
+        [
+          "42",
+          "IO19",
+          "bidirectional"
+        ],
+        [
+          "43",
+          "GND",
+          "power_in"
+        ],
+        [
+          "44",
+          "GND",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "+3V3",
+        "3": "EN_N",
+        "4": "ECG_ADC",
+        "5": "AUX_ADC",
+        "6": "ECG_LO_P",
+        "7": "ECG_LO_N",
+        "8": "WDI",
+        "9": "ALARM_PWM",
+        "10": "UART_TX",
+        "11": "UART_RX",
+        "12": "ECG_SDN_N",
+        "15": "MOTION_INT",
+        "16": "SD_CS_N",
+        "17": "SPI_MOSI",
+        "18": "SPI_SCK",
+        "19": "SD_MISO",
+        "20": "PPG_INT_N",
+        "22": "GND",
+        "23": "GND",
+        "26": "SDA0",
+        "27": "SCL0",
+        "28": "NIBP_TX",
+        "29": "TFT_RESET_N",
+        "30": "TFT_DC",
+        "31": "TFT_CS_N",
+        "39": "NIBP_RX",
+        "40": "ALARM_LED",
+        "43": "GND",
+        "44": "GND"
+      },
+      "sch": [
+        70,
+        80
+      ],
+      "pcb": [
+        66,
+        35
+      ],
+      "fp": "ESP32S3_DevKitC_Socket",
+      "id": "53f78bc4-d5c8-4148-84e5-19135e427787"
+    },
+    {
+      "ref": "J1",
+      "val": "PPG module / MAX30102 candidate",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SDA0",
+          "passive"
+        ],
+        [
+          "4",
+          "SCL0",
+          "passive"
+        ],
+        [
+          "5",
+          "PPG_INT_N",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SDA0",
+        "4": "SCL0",
+        "5": "PPG_INT_N"
+      },
+      "sch": [
+        160,
+        45
+      ],
+      "pcb": [
+        110,
+        35
+      ],
+      "fp": "Header_5",
+      "id": "166013cb-c86d-43da-b554-744684b08669"
+    },
+    {
+      "ref": "J2",
+      "val": "Temperature / MLX90614 Bxx candidate",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SDA0",
+          "passive"
+        ],
+        [
+          "4",
+          "SCL0",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SDA0",
+        "4": "SCL0"
+      },
+      "sch": [
+        160,
+        80
+      ],
+      "pcb": [
+        130,
+        35
+      ],
+      "fp": "Header_4",
+      "id": "1060f697-0fd1-4026-8868-a8c50271a722"
+    },
+    {
+      "ref": "J3",
+      "val": "Respiration / ADXL355 module",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SDA0",
+          "passive"
+        ],
+        [
+          "4",
+          "SCL0",
+          "passive"
+        ],
+        [
+          "5",
+          "MOTION_INT",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SDA0",
+        "4": "SCL0",
+        "5": "MOTION_INT"
+      },
+      "sch": [
+        160,
+        115
+      ],
+      "pcb": [
+        150,
+        35
+      ],
+      "fp": "Header_5",
+      "id": "7ed75659-fc07-4739-bb69-4fbf85296dc8"
+    },
+    {
+      "ref": "J4",
+      "val": "Legacy analog ECG SIMULATOR / DNP for OEM option",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "ECG_IN",
+          "passive"
+        ],
+        [
+          "4",
+          "ECG_LO_P",
+          "passive"
+        ],
+        [
+          "5",
+          "ECG_LO_N",
+          "passive"
+        ],
+        [
+          "6",
+          "ECG_SDN_N",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "ECG_IN",
+        "4": "ECG_LO_P",
+        "5": "ECG_LO_N",
+        "6": "ECG_SDN_N"
+      },
+      "sch": [
+        160,
+        155
+      ],
+      "pcb": [
+        145,
+        80
+      ],
+      "fp": "Header_6",
+      "id": "034a8eba-6794-46ab-8f74-2adc2322197b"
+    },
+    {
+      "ref": "J5",
+      "val": "Optional ambient pressure module",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SDA0",
+          "passive"
+        ],
+        [
+          "4",
+          "SCL0",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SDA0",
+        "4": "SCL0"
+      },
+      "sch": [
+        235,
+        45
+      ],
+      "pcb": [
+        150,
+        55
+      ],
+      "fp": "Header_4",
+      "id": "bd4148a7-3652-4aec-bc86-86431e48a901"
+    },
+    {
+      "ref": "J6",
+      "val": "SPI TFT 3V3 logic, low power",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SPI_SCK",
+          "passive"
+        ],
+        [
+          "4",
+          "SPI_MOSI",
+          "passive"
+        ],
+        [
+          "5",
+          "TFT_CS_N",
+          "passive"
+        ],
+        [
+          "6",
+          "TFT_DC",
+          "passive"
+        ],
+        [
+          "7",
+          "TFT_RESET_N",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SPI_SCK",
+        "4": "SPI_MOSI",
+        "5": "TFT_CS_N",
+        "6": "TFT_DC",
+        "7": "TFT_RESET_N"
+      },
+      "sch": [
+        235,
+        90
+      ],
+      "pcb": [
+        110,
+        92
+      ],
+      "fp": "Header_7",
+      "id": "bb4415d1-a773-4ad6-b4ac-8de1787ffd6f"
+    },
+    {
+      "ref": "J7",
+      "val": "microSD breakout 3V3 native",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SPI_SCK",
+          "passive"
+        ],
+        [
+          "4",
+          "SPI_MOSI",
+          "passive"
+        ],
+        [
+          "5",
+          "SD_MISO",
+          "passive"
+        ],
+        [
+          "6",
+          "SD_CS_N",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SPI_SCK",
+        "4": "SPI_MOSI",
+        "5": "SD_MISO",
+        "6": "SD_CS_N"
+      },
+      "sch": [
+        235,
+        140
+      ],
+      "pcb": [
+        130,
+        92
+      ],
+      "fp": "Header_6",
+      "id": "ded5ed0b-77ad-4e88-ba8e-37e2dc51be3e"
+    },
+    {
+      "ref": "J8",
+      "val": "ECG OEM module candidate / 3V3 UART",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "UART_TX",
+          "passive"
+        ],
+        [
+          "4",
+          "UART_RX",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "UART_TX",
+        "4": "UART_RX"
+      },
+      "sch": [
+        235,
+        185
+      ],
+      "pcb": [
+        90,
+        92
+      ],
+      "fp": "Header_4",
+      "id": "6368ffed-5bc5-4889-a955-96fd3c3abce1"
+    },
+    {
+      "ref": "J9",
+      "val": "Active piezo 3V3 external <=20mA",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "BUZZ_LOW",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "BUZZ_LOW"
+      },
+      "sch": [
+        330,
+        45
+      ],
+      "pcb": [
+        150,
+        92
+      ],
+      "fp": "Header_2",
+      "id": "2702da71-e0dd-4c11-83c5-ae047daff825"
+    },
+    {
+      "ref": "J10",
+      "val": "AUX ADC / simulator",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "AUX_ADC",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "AUX_ADC"
+      },
+      "sch": [
+        160,
+        200
+      ],
+      "pcb": [
+        145,
+        70
+      ],
+      "fp": "Header_2",
+      "id": "f3ed5d5c-f85f-4dfe-aaa8-39ea32552df5"
+    },
+    {
+      "ref": "R1",
+      "val": "4.7k SDA pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "SDA0"
+      },
+      "sch": [
+        40,
+        180
+      ],
+      "pcb": [
+        103,
+        53
+      ],
+      "fp": "R_0805",
+      "id": "548c9198-e040-492c-8965-27547fa06aba"
+    },
+    {
+      "ref": "R2",
+      "val": "4.7k SCL pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "SCL0"
+      },
+      "sch": [
+        40,
+        200
+      ],
+      "pcb": [
+        103,
+        59
+      ],
+      "fp": "R_0805",
+      "id": "1cf7605a-af62-4d88-b94b-501ed06ec232"
+    },
+    {
+      "ref": "R3",
+      "val": "1k ADC series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ECG_IN",
+        "2": "ECG_ADC"
+      },
+      "sch": [
+        100,
+        180
+      ],
+      "pcb": [
+        133,
+        75
+      ],
+      "fp": "R_0805",
+      "id": "3b27421b-1478-42cf-b135-6eaf06cdea96"
+    },
+    {
+      "ref": "C1",
+      "val": "100n ADC filter",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ECG_ADC",
+        "2": "GND"
+      },
+      "sch": [
+        100,
+        200
+      ],
+      "pcb": [
+        133,
+        81
+      ],
+      "fp": "C_0805",
+      "id": "d00d50e4-7525-490c-b26d-5b924bfb2cb0"
+    },
+    {
+      "ref": "C2",
+      "val": "10u 10V X5R",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        40,
+        225
+      ],
+      "pcb": [
+        95,
+        40
+      ],
+      "fp": "C_0805",
+      "id": "6bdd9d83-5975-4980-99b3-6792968297d3"
+    },
+    {
+      "ref": "C3",
+      "val": "100n 10V X7R",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        100,
+        225
+      ],
+      "pcb": [
+        95,
+        46
+      ],
+      "fp": "C_0805",
+      "id": "6b609184-12e9-45d6-84e1-5c07beedaa68"
+    },
+    {
+      "ref": "U2",
+      "val": "TPS3828-33DBVR watchdog",
+      "pins": [
+        [
+          "1",
+          "RESET_N",
+          "open_collector"
+        ],
+        [
+          "2",
+          "GND",
+          "power_in"
+        ],
+        [
+          "3",
+          "MR_N",
+          "input"
+        ],
+        [
+          "4",
+          "WDI",
+          "input"
+        ],
+        [
+          "5",
+          "VDD",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "EN_N",
+        "2": "GND",
+        "3": "MR_N",
+        "4": "WDI",
+        "5": "+3V3"
+      },
+      "sch": [
+        330,
+        95
+      ],
+      "pcb": [
+        100,
+        70
+      ],
+      "fp": "SOT-23-5",
+      "id": "a7b05641-f428-46e4-8eca-0346b24629fb"
+    },
+    {
+      "ref": "R4",
+      "val": "10k reset pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "EN_N"
+      },
+      "sch": [
+        295,
+        145
+      ],
+      "pcb": [
+        100,
+        80
+      ],
+      "fp": "R_0805",
+      "id": "5e3797d5-49dc-496a-a54e-9f74054c3d3d"
+    },
+    {
+      "ref": "R5",
+      "val": "10k MR pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "MR_N"
+      },
+      "sch": [
+        330,
+        145
+      ],
+      "pcb": [
+        106,
+        80
+      ],
+      "fp": "R_0805",
+      "id": "ff6feecf-afe5-4f96-893d-6cb04c936b20"
+    },
+    {
+      "ref": "R6",
+      "val": "100k WDI pulldown",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "WDI",
+        "2": "GND"
+      },
+      "sch": [
+        365,
+        145
+      ],
+      "pcb": [
+        100,
+        86
+      ],
+      "fp": "R_0805",
+      "id": "81f0487d-61dc-4a74-bd3b-caeb034ab0b4"
+    },
+    {
+      "ref": "C4",
+      "val": "100n watchdog bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        295,
+        180
+      ],
+      "pcb": [
+        106,
+        70
+      ],
+      "fp": "C_0805",
+      "id": "869ec548-63f4-4059-957a-9ccce25b11c1"
+    },
+    {
+      "ref": "J11",
+      "val": "Manual reset jumper",
+      "pins": [
+        [
+          "1",
+          "MR_N",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MR_N",
+        "2": "GND"
+      },
+      "sch": [
+        330,
+        180
+      ],
+      "pcb": [
+        95,
+        94
+      ],
+      "fp": "Header_2",
+      "id": "6674ff65-deb1-4070-b8e9-e42d5a8c325a"
+    },
+    {
+      "ref": "Q1",
+      "val": "2N7002 candidate G/S/D",
+      "pins": [
+        [
+          "1",
+          "G",
+          "input"
+        ],
+        [
+          "2",
+          "S",
+          "passive"
+        ],
+        [
+          "3",
+          "D",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BUZZ_GATE",
+        "2": "GND",
+        "3": "BUZZ_LOW"
+      },
+      "sch": [
+        330,
+        220
+      ],
+      "pcb": [
+        139,
+        94
+      ],
+      "fp": "SOT-23",
+      "id": "c7f0c7a1-c6f9-4c3e-9bdc-c1b118949881"
+    },
+    {
+      "ref": "R7",
+      "val": "100 gate series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ALARM_PWM",
+        "2": "BUZZ_GATE"
+      },
+      "sch": [
+        285,
+        220
+      ],
+      "pcb": [
+        139,
+        88
+      ],
+      "fp": "R_0805",
+      "id": "23660a82-4583-41c8-9151-4222e9dee23d"
+    },
+    {
+      "ref": "R8",
+      "val": "100k gate pulldown",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BUZZ_GATE",
+        "2": "GND"
+      },
+      "sch": [
+        375,
+        220
+      ],
+      "pcb": [
+        145,
+        100
+      ],
+      "fp": "R_0805",
+      "id": "e6478d40-5dbb-4cd3-9136-be39982b3493"
+    },
+    {
+      "ref": "R9",
+      "val": "1k LED series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ALARM_LED",
+        "2": "LED_A"
+      },
+      "sch": [
+        235,
+        230
+      ],
+      "pcb": [
+        110,
+        75
+      ],
+      "fp": "R_0805",
+      "id": "0402b9e6-cca1-401a-a68c-6bce1e16394e"
+    },
+    {
+      "ref": "D1",
+      "val": "Red LED 0805",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        235,
+        255
+      ],
+      "pcb": [
+        118,
+        75
+      ],
+      "fp": "LED_0805",
+      "id": "be121576-aaf3-4396-814e-a6054e2f4fec"
+    },
+    {
+      "ref": "J12",
+      "val": "NIBP external module / 3V3 UART SIMULATOR",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "NIBP_TX",
+          "passive"
+        ],
+        [
+          "3",
+          "NIBP_RX",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "NIBP_TX",
+        "3": "NIBP_RX"
+      },
+      "sch": [
+        330,
+        260
+      ],
+      "pcb": [
+        120,
+        55
+      ],
+      "fp": "Header_3",
+      "id": "2bab886f-4770-4cb5-948e-b6c3219a733b"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "ALARM_LED": 2,
+    "ALARM_PWM": 3,
+    "AUX_ADC": 4,
+    "BUZZ_GATE": 5,
+    "BUZZ_LOW": 6,
+    "ECG_ADC": 7,
+    "ECG_IN": 8,
+    "ECG_LO_N": 9,
+    "ECG_LO_P": 10,
+    "ECG_SDN_N": 11,
+    "EN_N": 12,
+    "GND": 13,
+    "LED_A": 14,
+    "MOTION_INT": 15,
+    "MR_N": 16,
+    "NIBP_RX": 17,
+    "NIBP_TX": 18,
+    "PPG_INT_N": 19,
+    "SCL0": 20,
+    "SDA0": 21,
+    "SD_CS_N": 22,
+    "SD_MISO": 23,
+    "SPI_MOSI": 24,
+    "SPI_SCK": 25,
+    "TFT_CS_N": 26,
+    "TFT_DC": 27,
+    "TFT_RESET_N": 28,
+    "UART_RX": 29,
+    "UART_TX": 30,
+    "WDI": 31
+  }
+}

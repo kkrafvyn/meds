@@ -1,0 +1,1077 @@
+{
+  "schema_version": 1,
+  "board_id": "nxp_frdm_mcxn947_cpu0",
+  "board_target": "frdm_mcxn947/mcxn947/cpu0",
+  "board_name": "NXP FRDM-MCXN947 CPU0",
+  "vendor": "NXP Semiconductors",
+  "family": "MCX N",
+  "soc": "MCXN947",
+  "package": "MCXN947VDF package; verify fitted board revision",
+  "validation_level": "upstream_board_documentation_partial_routes",
+  "routing_model": "fixed_alternate_function",
+  "logic_voltage_options_v": [
+    3.3
+  ],
+  "max_logic_voltage_without_level_shifter_v": 3.3,
+  "route_policy": {
+    "HW_UART": "documented_defaults_only",
+    "HW_I2C": "documented_defaults_only",
+    "HW_I3C": "documented_defaults_only",
+    "QSPI": "documented_defaults_only",
+    "I2S": "documented_defaults_only",
+    "ETHERNET": "documented_defaults_only",
+    "CAN": "documented_defaults_only",
+    "SDIO": "documented_defaults_only",
+    "ADC": "documented_defaults_only",
+    "DAC": "documented_defaults_only",
+    "PWM": "documented_defaults_only"
+  },
+  "pins": [
+    {
+      "id": "PIO1_0",
+      "number": 256,
+      "name": "PIO1_0",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_1",
+      "number": 257,
+      "name": "PIO1_1",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_4",
+      "number": 260,
+      "name": "PIO1_4",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_5",
+      "number": 261,
+      "name": "PIO1_5",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_6",
+      "number": 262,
+      "name": "PIO1_6",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_7",
+      "number": 263,
+      "name": "PIO1_7",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_8",
+      "number": 264,
+      "name": "P0_PIO1_8",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_uart",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_9",
+      "number": 265,
+      "name": "P1_PIO1_9",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_uart",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_10",
+      "number": 266,
+      "name": "PIO1_10",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_can",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_11",
+      "number": 267,
+      "name": "PIO1_11",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_can",
+        "i3c_pur_gpio",
+        "interrupt"
+      ],
+      "restrictions": [
+        "i3c_pullup_provision_gpio_not_data_line"
+      ],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_13",
+      "number": 269,
+      "name": "PIO1_13",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_14",
+      "number": 270,
+      "name": "PIO1_14",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_15",
+      "number": 271,
+      "name": "PIO1_15",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_16",
+      "number": 272,
+      "name": "PIO1_16",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i3c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_17",
+      "number": 273,
+      "name": "PIO1_17",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i3c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_20",
+      "number": 276,
+      "name": "PIO1_20",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO1_21",
+      "number": 277,
+      "name": "PIO1_21",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_ethernet",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO2_2",
+      "number": 514,
+      "name": "PIO2_2",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt",
+        "sdio"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO2_3",
+      "number": 515,
+      "name": "PIO2_3",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "sdio"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO2_4",
+      "number": 516,
+      "name": "PIO2_4",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "pwm",
+        "sdio"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO2_5",
+      "number": 517,
+      "name": "PIO2_5",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "pwm",
+        "sdio"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO2_6",
+      "number": 518,
+      "name": "PIO2_6",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt",
+        "pwm",
+        "sdio"
+      ],
+      "restrictions": [
+        "shared_sai0_sai1_or_pwm1_route"
+      ],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO2_7",
+      "number": 519,
+      "name": "PIO2_7",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt",
+        "pwm",
+        "sdio"
+      ],
+      "restrictions": [
+        "shared_sai0_sai1_or_pwm1_route"
+      ],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_0",
+      "number": 768,
+      "name": "PIO3_0",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_qspi",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_2",
+      "number": 770,
+      "name": "PIO3_2",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_3",
+      "number": 771,
+      "name": "PIO3_3",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_6",
+      "number": 774,
+      "name": "PIO3_6",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_qspi",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_7",
+      "number": 775,
+      "name": "PIO3_7",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_qspi",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_8",
+      "number": 776,
+      "name": "PIO3_8",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_qspi",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_9",
+      "number": 777,
+      "name": "PIO3_9",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_qspi",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_10",
+      "number": 778,
+      "name": "PIO3_10",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_qspi",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_11",
+      "number": 779,
+      "name": "PIO3_11",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_qspi",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_16",
+      "number": 784,
+      "name": "PIO3_16",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_17",
+      "number": 785,
+      "name": "PIO3_17",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_18",
+      "number": 786,
+      "name": "PIO3_18",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_19",
+      "number": 787,
+      "name": "PIO3_19",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_20",
+      "number": 788,
+      "name": "PIO3_20",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO3_21",
+      "number": 789,
+      "name": "PIO3_21",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2s",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO4_0",
+      "number": 1024,
+      "name": "PIO4_0",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO4_1",
+      "number": 1025,
+      "name": "PIO4_1",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO4_2",
+      "number": 1026,
+      "name": "PIO4_2",
+      "capabilities": [
+        "analog",
+        "dac",
+        "gpio_input",
+        "gpio_output",
+        "hardware_uart",
+        "interrupt"
+      ],
+      "restrictions": [
+        "shared_dac0_out_and_flexcomm2_uart_tx"
+      ],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO4_3",
+      "number": 1027,
+      "name": "PIO4_3",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_uart",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO4_15",
+      "number": 1039,
+      "name": "PIO4_15",
+      "capabilities": [
+        "adc",
+        "analog",
+        "gpio_input",
+        "gpio_output",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO4_19",
+      "number": 1043,
+      "name": "PIO4_19",
+      "capabilities": [
+        "adc",
+        "analog",
+        "gpio_input",
+        "gpio_output",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    },
+    {
+      "id": "PIO4_23",
+      "number": 1047,
+      "name": "PIO4_23",
+      "capabilities": [
+        "adc",
+        "analog",
+        "gpio_input",
+        "gpio_output",
+        "interrupt"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "SoC pin from Zephyr v4.5 FRDM-MCXN947 pinctrl; confirm header routing and populated jumpers on the exact board revision."
+    }
+  ],
+  "routes": [
+    {
+      "pin": "PIO1_8",
+      "function": "HW_UART",
+      "controller": "flexcomm4_lpuart4",
+      "signal": "RX",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_9",
+      "function": "HW_UART",
+      "controller": "flexcomm4_lpuart4",
+      "signal": "TX",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_3",
+      "function": "HW_UART",
+      "controller": "flexcomm2_lpuart2",
+      "signal": "RX",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_2",
+      "function": "HW_UART",
+      "controller": "flexcomm2_lpuart2",
+      "signal": "TX",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_0",
+      "function": "HW_I2C",
+      "controller": "flexcomm2_lpi2c2",
+      "signal": "SDA",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_1",
+      "function": "HW_I2C",
+      "controller": "flexcomm2_lpi2c2",
+      "signal": "SCL",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_0",
+      "function": "HW_I2C",
+      "controller": "flexcomm3_lpi2c3",
+      "signal": "SDA",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_1",
+      "function": "HW_I2C",
+      "controller": "flexcomm3_lpi2c3",
+      "signal": "SCL",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_2",
+      "function": "HW_I2C",
+      "controller": "flexcomm7_lpi2c7",
+      "signal": "SDA",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_3",
+      "function": "HW_I2C",
+      "controller": "flexcomm7_lpi2c7",
+      "signal": "SCL",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_16",
+      "function": "HW_I3C",
+      "controller": "i3c1",
+      "signal": "SDA",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_17",
+      "function": "HW_I3C",
+      "controller": "i3c1",
+      "signal": "SCL",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_0",
+      "function": "QSPI",
+      "controller": "flexspi",
+      "signal": "CS",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_7",
+      "function": "QSPI",
+      "controller": "flexspi",
+      "signal": "SCK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_8",
+      "function": "QSPI",
+      "controller": "flexspi",
+      "signal": "IO0",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_9",
+      "function": "QSPI",
+      "controller": "flexspi",
+      "signal": "IO1",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_10",
+      "function": "QSPI",
+      "controller": "flexspi",
+      "signal": "IO2",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_11",
+      "function": "QSPI",
+      "controller": "flexspi",
+      "signal": "IO3",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_6",
+      "function": "QSPI",
+      "controller": "flexspi",
+      "signal": "DQS",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_16",
+      "function": "I2S",
+      "controller": "sai1",
+      "signal": "BCLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_17",
+      "function": "I2S",
+      "controller": "sai1",
+      "signal": "LRCLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_20",
+      "function": "I2S",
+      "controller": "sai1",
+      "signal": "DOUT",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_18",
+      "function": "I2S",
+      "controller": "sai1",
+      "signal": "RX_BCLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_19",
+      "function": "I2S",
+      "controller": "sai1",
+      "signal": "RX_LRCLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO3_21",
+      "function": "I2S",
+      "controller": "sai1",
+      "signal": "DIN",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_6",
+      "function": "I2S",
+      "controller": "sai0",
+      "signal": "BCLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_7",
+      "function": "I2S",
+      "controller": "sai0",
+      "signal": "LRCLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_2",
+      "function": "I2S",
+      "controller": "sai0",
+      "signal": "DOUT",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_20",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "MDC",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_21",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "MDIO",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_13",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "RXDV",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_14",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "RXD0",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_15",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "RXD1",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_4",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "TX_CLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_5",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "TX_EN",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_6",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "TXD0",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_7",
+      "function": "ETHERNET",
+      "controller": "enet",
+      "signal": "TXD1",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_10",
+      "function": "CAN",
+      "controller": "flexcan0",
+      "signal": "CAN_TX",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO1_11",
+      "function": "CAN",
+      "controller": "flexcan0",
+      "signal": "CAN_RX",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_4",
+      "function": "SDIO",
+      "controller": "usdhc0",
+      "signal": "CLK",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_5",
+      "function": "SDIO",
+      "controller": "usdhc0",
+      "signal": "CMD",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_3",
+      "function": "SDIO",
+      "controller": "usdhc0",
+      "signal": "D0",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_2",
+      "function": "SDIO",
+      "controller": "usdhc0",
+      "signal": "D1",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_7",
+      "function": "SDIO",
+      "controller": "usdhc0",
+      "signal": "D2",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_6",
+      "function": "SDIO",
+      "controller": "usdhc0",
+      "signal": "D3",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_23",
+      "function": "ADC",
+      "controller": "lpadc0",
+      "signal": "AIN",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_15",
+      "function": "ADC",
+      "controller": "lpadc0",
+      "signal": "AIN",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_19",
+      "function": "ADC",
+      "controller": "lpadc0",
+      "signal": "AIN",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO4_2",
+      "function": "DAC",
+      "controller": "dac0",
+      "signal": "OUT",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_6",
+      "function": "PWM",
+      "controller": "flexpwm1",
+      "signal": "PWM",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_7",
+      "function": "PWM",
+      "controller": "flexpwm1",
+      "signal": "PWM",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_4",
+      "function": "PWM",
+      "controller": "flexpwm1",
+      "signal": "PWM",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    },
+    {
+      "pin": "PIO2_5",
+      "function": "PWM",
+      "controller": "flexpwm1",
+      "signal": "PWM",
+      "route_kind": "zephyr_v4.5_pinctrl"
+    }
+  ],
+  "notes": [
+    "Built from Zephyr v4.5.0 FRDM-MCXN947 pinctrl DTSI and official FRDM-MCXN947 board documentation/manual.",
+    "CPU0 is the standalone Zephyr target; CPU1 requires a coordinated sysbuild application.",
+    "The board has multiple GPIO controllers and hardware pin mux. PIO port and pin numbers are encoded as (port << 8) | pin in the MDP manifest.",
+    "Some pads have conflicts between SAI/PWM or DAC/UART routes. The configurator prevents two simultaneous claims on the same physical pad.",
+    "Ethernet signal assignments require a compatible external PHY and board-level routing. Do not assume the PHY is populated/enabled by default.",
+    "I3C1 pull-up-resistance provision on PIO1_11 is a separate GPIO control pin and not the I3C data signal.",
+    "Pinctrl routes are source references, not proof of electrical availability on every carrier or reworked board."
+  ],
+  "sources": [
+    "https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/v4.5.0/boards/nxp/frdm_mcxn947/frdm_mcxn947-pinctrl.dtsi",
+    "https://docs.zephyrproject.org/latest/boards/nxp/frdm_mcxn947/doc/index.html",
+    "https://docs.nxp.com/bundle/UM12018/page/topics/pmod_header.html"
+  ]
+}

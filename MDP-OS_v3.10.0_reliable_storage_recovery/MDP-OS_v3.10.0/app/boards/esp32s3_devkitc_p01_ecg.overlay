@@ -1,0 +1,13 @@
+/*
+ * MDP-P01 AD8232 wiring contract for ESP32-S3 DevKitC PROCPU.
+ *
+ * This overlay intentionally does not guess ADC/LO+/LO- pin routing. The
+ * exact carrier revision and wiring must be selected before adding ADC
+ * io-channels and GPIO specifiers. Keep this file as an explicit integration
+ * marker rather than silently assigning pins that may conflict with the
+ * MAX30102 I2C0 route (GPIO1/GPIO2) or board peripherals.
+ *
+ * AD8232 OUT must connect to an ADC-capable input within the ESP32-S3 input
+ * range. LO+ and LO- are optional digital inputs. Verify analog conditioning,
+ * protection, reference/grounding and patient isolation in the actual design.
+ */

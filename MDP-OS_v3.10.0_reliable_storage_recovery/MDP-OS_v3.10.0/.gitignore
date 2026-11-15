@@ -1,0 +1,13 @@
+**/build/
+**/.venv/
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+*.o
+*.pyc
+__pycache__/
+
+/build-host/
+/tests/host/build/

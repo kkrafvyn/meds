@@ -1,0 +1,6 @@
+{
+  "interface": "IF-MEAS v0.1 / MB01 J3 to P05 NIB01 J1",
+  "contacts_checked": 5,
+  "mismatches": [],
+  "scope": "Net-name agreement only; physical cable validation pending"
+}

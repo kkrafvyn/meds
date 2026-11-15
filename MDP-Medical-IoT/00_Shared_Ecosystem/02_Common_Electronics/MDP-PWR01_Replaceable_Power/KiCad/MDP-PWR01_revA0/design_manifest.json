@@ -1,0 +1,453 @@
+{
+  "root_uuid": "dad6ce16-bd32-4fa2-9541-6e762444c24d",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "AP63205WU-7 fixed 5V BUCK",
+      "pins": [
+        [
+          "1",
+          "FB",
+          "input"
+        ],
+        [
+          "2",
+          "EN",
+          "input"
+        ],
+        [
+          "3",
+          "VIN",
+          "passive"
+        ],
+        [
+          "4",
+          "GND",
+          "power_in"
+        ],
+        [
+          "5",
+          "SW",
+          "output"
+        ],
+        [
+          "6",
+          "BST",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "VIN_PROT",
+        "3": "VIN_PROT",
+        "4": "GND",
+        "5": "SW",
+        "6": "BST"
+      },
+      "sch": [
+        190,
+        80
+      ],
+      "pcb": [
+        84,
+        65
+      ],
+      "fp": "TSOT26",
+      "id": "6de78cf5-901b-4c5e-b02b-77ce68521ad7"
+    },
+    {
+      "ref": "J1",
+      "val": "POWER INPUT 12V nominal / BM02B-GHS-TBT",
+      "pins": [
+        [
+          "1",
+          "VIN",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_RAW",
+        "2": "GND"
+      },
+      "sch": [
+        70,
+        70
+      ],
+      "pcb": [
+        65,
+        65
+      ],
+      "fp": "GH2",
+      "id": "6dbf24f8-3b4b-4e6f-b241-a7f8ccac8437"
+    },
+    {
+      "ref": "J2",
+      "val": "SYSTEM OUTPUT / BM06B-GHS-TBT",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "5V",
+          "passive"
+        ],
+        [
+          "4",
+          "5V",
+          "passive"
+        ],
+        [
+          "5",
+          "12V_PROT",
+          "passive"
+        ],
+        [
+          "6",
+          "12V_PROT",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "+5V",
+        "4": "+5V",
+        "5": "VIN_PROT",
+        "6": "VIN_PROT"
+      },
+      "sch": [
+        310,
+        100
+      ],
+      "pcb": [
+        104,
+        65
+      ],
+      "fp": "GH6",
+      "id": "c1eebcb4-1564-417d-8229-ee09f9d91776"
+    },
+    {
+      "ref": "F1",
+      "val": "PTC 0.75A hold provisional",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_RAW",
+        "2": "VIN_FUSED"
+      },
+      "sch": [
+        70,
+        120
+      ],
+      "pcb": [
+        70,
+        65
+      ],
+      "fp": "Fuse1812",
+      "id": "36745536-41b1-406b-8126-fcb6d6d08f8a"
+    },
+    {
+      "ref": "D1",
+      "val": "SS34 candidate / K=1 A=2",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "VIN_FUSED"
+      },
+      "sch": [
+        120,
+        120
+      ],
+      "pcb": [
+        76,
+        65
+      ],
+      "fp": "D_SMA",
+      "id": "15331707-97fa-41bc-bd96-0f9e1e4a5902"
+    },
+    {
+      "ref": "C1",
+      "val": "10u 25V X7R / bias derating review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        145,
+        160
+      ],
+      "pcb": [
+        80,
+        62
+      ],
+      "fp": "C1210",
+      "id": "bef97197-6196-4b33-b6f1-a2d4decda165"
+    },
+    {
+      "ref": "C2",
+      "val": "100n 50V X7R input bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        145,
+        195
+      ],
+      "pcb": [
+        84,
+        61
+      ],
+      "fp": "C_0805",
+      "id": "3b7bc40e-a80a-4479-b53e-1512beb9a00c"
+    },
+    {
+      "ref": "C3",
+      "val": "100n 16V X7R bootstrap",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BST",
+        "2": "SW"
+      },
+      "sch": [
+        220,
+        160
+      ],
+      "pcb": [
+        84,
+        69
+      ],
+      "fp": "C_0805",
+      "id": "35acd539-28ac-475c-b030-c91225f6491e"
+    },
+    {
+      "ref": "L1",
+      "val": "4.7uH shielded Isat>=3A / exact MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SW",
+        "2": "+5V"
+      },
+      "sch": [
+        265,
+        70
+      ],
+      "pcb": [
+        91,
+        65
+      ],
+      "fp": "L633",
+      "id": "aa0e827c-0d54-4736-b39c-23ace4716ec0"
+    },
+    {
+      "ref": "C4",
+      "val": "22u 16V X7R / bias derating review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "GND"
+      },
+      "sch": [
+        265,
+        160
+      ],
+      "pcb": [
+        97,
+        61
+      ],
+      "fp": "C1210",
+      "id": "1f4de9e0-f497-4fed-bdc1-501779329b1e"
+    },
+    {
+      "ref": "C5",
+      "val": "22u 16V X7R / bias derating review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "GND"
+      },
+      "sch": [
+        310,
+        160
+      ],
+      "pcb": [
+        97,
+        69
+      ],
+      "fp": "C1210",
+      "id": "1406167f-1eff-4deb-b95e-c180534743b9"
+    },
+    {
+      "ref": "R1",
+      "val": "2.2k indicator series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "LED_A"
+      },
+      "sch": [
+        265,
+        220
+      ],
+      "pcb": [
+        100,
+        75
+      ],
+      "fp": "R_0805",
+      "id": "eeda53b1-d350-4c26-8866-cd8abf297c29"
+    },
+    {
+      "ref": "D2",
+      "val": "Green LED 0805",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        310,
+        220
+      ],
+      "pcb": [
+        105,
+        75
+      ],
+      "fp": "LED_0805",
+      "id": "c12df181-f3d3-4229-be11-360f88f03104"
+    }
+  ],
+  "nets": {
+    "+5V": 1,
+    "BST": 2,
+    "GND": 3,
+    "LED_A": 4,
+    "SW": 5,
+    "VIN_FUSED": 6,
+    "VIN_PROT": 7,
+    "VIN_RAW": 8
+  }
+}

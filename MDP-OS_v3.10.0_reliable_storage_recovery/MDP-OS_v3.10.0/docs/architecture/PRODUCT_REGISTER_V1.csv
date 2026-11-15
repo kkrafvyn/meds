@@ -1,0 +1,79 @@
+product_id,division,product_name,draft_intended_use,device_system_type,engineering_complexity,safety_criticality,priority,wave,status
+MDP-P01,Patient Monitoring,Sepsis Early-Warning Bedside Monitor,Continuously acquire selected vital signs and present clinician-facing deterioration/sepsis risk information; not an autonomous diagnosis.,Active patient monitor + clinical decision-support software,Very High,Critical,P1,1,Research foundation — user-provided paper
+MDP-P02,Patient Monitoring,Multiparameter Patient Monitor,"Monitor multiple physiological parameters at bedside and display waveforms, values and alarms for clinician observation.",Active medical monitoring equipment,Very High,Critical,P1,1,Concept
+MDP-P03,Patient Monitoring,Wearable Patient Monitor,Collect selected physiological observations during movement or home monitoring and transmit them for review.,Wearable active medical monitoring device,High,High,P1,1,Concept
+MDP-P04,Patient Monitoring,Portable ECG / Holter Monitor,Record ambulatory ECG signals for subsequent clinical review.,Active diagnostic/monitoring device,High,High,P2,2,Concept
+MDP-P05,Patient Monitoring,Connected Blood Pressure Monitor,Measure and store non-invasive blood pressure and pulse readings.,Active diagnostic/monitoring device,Moderate,High,P1,1,Concept
+MDP-P06,Patient Monitoring,Fingertip Pulse Oximeter,Estimate peripheral oxygen saturation and pulse rate from a fingertip optical signal.,Active physiological monitoring device,Moderate,High,P2,2,Concept
+MDP-P07,Patient Monitoring,Connected Respiratory Monitor,Measure respiratory rate and selected breathing-pattern indicators for clinical review.,Active physiological monitoring device,High,High,P2,2,Concept
+MDP-P08,Patient Monitoring,12-Lead ECG Machine,Acquire and display diagnostic 12-lead electrocardiograms.,Active diagnostic device,High,High,P2,2,Concept
+MDP-P09,Patient Monitoring,Capnograph,Measure and display expired carbon dioxide and capnogram for respiratory monitoring.,Active respiratory monitoring device,High,Critical,P2,2,Concept
+MDP-P10,Patient Monitoring,Ambulatory Blood Pressure Monitor,Automatically record non-invasive blood pressure over a prescribed ambulatory period.,Active diagnostic/monitoring device,High,High,P2,2,Concept
+MDP-P11,Patient Monitoring,Continuous Glucose Monitor,Measure interstitial glucose continuously or at repeated intervals for diabetes management.,Active continuous monitoring device,Very High,Critical,P3,3,Concept
+MDP-P12,Patient Monitoring,Sleep Apnea Monitor,Record selected overnight respiratory and oxygen parameters to support sleep assessment.,Active diagnostic/monitoring device,High,High,P3,3,Concept
+MDP-P13,Patient Monitoring,Transcutaneous CO2 Monitor,Estimate transcutaneous carbon dioxide trends through a skin-contact sensor.,Active physiological monitoring device,Very High,High,P3,3,Concept
+MDP-P14,Patient Monitoring,Cerebral Oximeter,Estimate regional cerebral tissue oxygen saturation using near-infrared spectroscopy.,Active physiological monitoring device,Very High,High,P3,3,Concept
+MDP-D01,Diagnostics & Laboratory,Digital Stethoscope,"Capture, amplify and record heart/lung sounds for clinician auscultation and review.",Active diagnostic accessory/device,Moderate,Moderate,P1,1,Concept
+MDP-D02,Diagnostics & Laboratory,Connected Spirometer,Measure airflow and lung-volume parameters during pulmonary function testing.,Active diagnostic device,High,High,P2,2,Concept
+MDP-D03,Diagnostics & Laboratory,Connected Glucose Meter,Measure glucose in a blood sample using compatible test strips.,In vitro diagnostic (IVD) device,High,High,P2,2,Concept
+MDP-D04,Diagnostics & Laboratory,Digital Thermometers,Measure human body temperature by contact or non-contact method.,Active diagnostic/monitoring device,Low,Moderate,P2,2,Concept
+MDP-D05,Diagnostics & Laboratory,Hemoglobinometer,Estimate hemoglobin concentration from a capillary or venous blood sample using compatible consumables.,IVD analyzer,High,High,P1,1,Concept
+MDP-D06,Diagnostics & Laboratory,HbA1c Analyzer,Measure glycated hemoglobin to support diabetes monitoring.,IVD analyzer,Very High,High,P2,2,Concept
+MDP-D07,Diagnostics & Laboratory,Blood Gas and Electrolyte Analyzer,"Measure pH, blood gases and selected electrolytes in blood samples.",IVD analyzer,Very High,Critical,P3,3,Concept
+MDP-D08,Diagnostics & Laboratory,Lactate Meter,Measure lactate concentration in a blood sample.,IVD device,Moderate,High,P2,2,Concept
+MDP-D09,Diagnostics & Laboratory,Coagulation / INR Analyzer,Measure selected coagulation parameters from a blood sample.,IVD analyzer,High,High,P3,3,Concept
+MDP-D10,Diagnostics & Laboratory,Automated Urinalysis Analyzer,Read urine chemistry strips and optionally image formed elements.,IVD analyzer,High,Moderate,P2,2,Concept
+MDP-D11,Diagnostics & Laboratory,Multipurpose Rapid-Test Reader,Quantify or interpret compatible lateral-flow or cassette-based diagnostic tests.,IVD reader / accessory,Moderate,High,P1,1,Concept
+MDP-D12,Diagnostics & Laboratory,CRP / Procalcitonin Analyzer,Measure selected inflammatory biomarkers from compatible clinical samples.,IVD analyzer,Very High,High,P3,3,Concept
+MDP-D13,Diagnostics & Laboratory,Portable Ultrasound Scanner,Acquire ultrasound images for defined point-of-care diagnostic examinations.,Active diagnostic imaging device,Very High,High,P3,3,Concept
+MDP-D14,Diagnostics & Laboratory,Portable Hematology Analyzer,Count and characterize blood cells from a clinical sample.,IVD analyzer,Very High,High,P3,3,Concept
+MDP-D15,Diagnostics & Laboratory,Portable Clinical Chemistry Analyzer,Measure specified biochemical analytes in clinical samples.,IVD analyzer,Very High,High,P3,3,Concept
+MDP-D16,Diagnostics & Laboratory,Digital Otoscope,Capture illuminated images/video of the external ear canal and tympanic membrane.,Active examination device,Moderate,Moderate,P3,3,Concept
+MDP-D17,Diagnostics & Laboratory,Digital Ophthalmoscope / Fundus Camera,Capture images of the retina and related ocular structures for clinical assessment.,Active diagnostic imaging device,High,High,P3,3,Concept
+MDP-D18,Diagnostics & Laboratory,Digital Dermatoscope,"Capture magnified, illuminated skin images for clinician assessment.",Active examination device,Moderate,Moderate,P3,3,Concept
+MDP-D19,Diagnostics & Laboratory,Handheld Bilirubinometer,Estimate bilirubin through a defined non-invasive or sample-based measurement method.,Active diagnostic device,High,High,P3,3,Concept
+MDP-D20,Diagnostics & Laboratory,Audiometer / Tympanometer,Measure hearing thresholds and/or middle-ear acoustic response.,Active diagnostic device,High,Moderate,P3,3,Concept
+MDP-M01,Maternal & Neonatal,Maternal and Fetal Monitor,Monitor fetal heart rate and uterine activity during defined maternal care.,Active fetal monitoring device,Very High,Critical,P2,2,Concept
+MDP-M02,Maternal & Neonatal,Neonatal Patient Monitor,Monitor selected vital signs in newborn and neonatal patients.,Active patient monitor,Very High,Critical,P3,3,Concept
+MDP-M03,Maternal & Neonatal,Smart Incubator Monitor,Monitor incubator environment and operating conditions; distinguish equipment monitoring from infant vital-sign monitoring.,Medical equipment monitor/accessory,Moderate,High,P2,2,Concept
+MDP-M04,Maternal & Neonatal,Neonatal Phototherapy Monitor,Measure and record phototherapy device operating status and relevant light output.,Equipment performance monitor/accessory,Moderate,Moderate,P3,3,Concept
+MDP-M05,Maternal & Neonatal,Handheld Fetal Doppler,Detect and display fetal heart rate using Doppler ultrasound.,Active diagnostic/monitoring device,High,High,P2,2,Concept
+MDP-M06,Maternal & Neonatal,Neonatal Radiant Warmer,Provide controlled radiant warming for newborn care.,Active therapeutic/support device,Very High,Critical,P3,3,Concept
+MDP-M07,Maternal & Neonatal,Neonatal Transport Incubator,Maintain a controlled thermal environment for neonatal transport.,Active transport/support device,Very High,Critical,P3,3,Concept
+MDP-M08,Maternal & Neonatal,Neonatal Apnea Monitor,Detect breathing pauses in newborns using a defined sensing approach.,Active monitoring/alarm device,High,Critical,P3,3,Concept
+MDP-M09,Maternal & Neonatal,Neonatal Phototherapy System,Deliver specified light therapy for neonatal jaundice under clinical supervision.,Active therapeutic device,High,High,P3,3,Concept
+MDP-M10,Maternal & Neonatal,Newborn Hearing Screener,Screen newborn hearing using otoacoustic emission and/or automated auditory brainstem response methods.,Active diagnostic screening device,High,High,P3,3,Concept
+MDP-H01,Home & Wearable,Fall Detection Device,Detect suspected falls and transmit an alert to a designated responder.,Assistive monitoring device,Moderate,Moderate,P2,2,Concept
+MDP-H02,Home & Wearable,Smart Medication Dispenser,Remind users and record scheduled medication access/dispensing events.,Medication adherence/assistive device,High,High,P3,3,Concept
+MDP-H03,Home & Wearable,Connected Weighing Scale,Measure and transmit body weight for wellness or defined clinical monitoring.,Measurement device; medical status depends on claims,Moderate,Moderate,P2,2,Concept
+MDP-H04,Home & Wearable,Home Remote Patient Monitoring Kit,Collect and transmit observations from compatible home-use medical devices for clinician review.,Medical device system/software assessment,High,High,P2,2,Concept
+MDP-E01,Emergency & Respiratory,Automated External Defibrillator (AED),Analyze cardiac rhythm and deliver a controlled defibrillation shock when indicated by the device algorithm.,Active life-support/therapeutic device,Very High,Critical,P3,3,Concept
+MDP-E02,Emergency & Respiratory,Critical-Care / Transport Ventilator,Provide controlled mechanical ventilation to patients requiring respiratory support.,Active life-support/therapeutic device,Very High,Critical,P3,3,Concept
+MDP-E03,Emergency & Respiratory,CPAP / BiPAP Device,Deliver prescribed non-invasive positive airway pressure support.,Active respiratory support device,High,High,P3,3,Concept
+MDP-E04,Emergency & Respiratory,Medical Oxygen Concentrator,Concentrate oxygen from ambient air for prescribed oxygen therapy.,Active respiratory therapy device,High,Critical,P3,3,Concept
+MDP-E05,Emergency & Respiratory,Portable Medical Suction Machine,Generate controlled vacuum to remove fluids from the airway or operative field.,Active medical support device,Moderate,High,P3,3,Concept
+MDP-T01,Surgical & Infusion,Volumetric Infusion Pump,Deliver programmed volumes of fluid or medication through an infusion line.,Active therapeutic drug-delivery device,Very High,Critical,P3,3,Concept
+MDP-T02,Surgical & Infusion,Syringe Infusion Pump,Deliver medication from a syringe at a controlled rate.,Active therapeutic drug-delivery device,Very High,Critical,P3,3,Concept
+MDP-T03,Surgical & Infusion,Patient-Controlled Analgesia Pump,Deliver prescribed analgesia with programmed patient-demand controls and safety limits.,Active therapeutic drug-delivery device,Very High,Critical,P3,3,Concept
+MDP-T04,Surgical & Infusion,Blood and Fluid Warmer,Warm blood or fluids to a specified temperature during clinical administration.,Active therapeutic/support device,High,High,P3,3,Concept
+MDP-T05,Surgical & Infusion,Anesthesia Workstation,Deliver and monitor anesthesia gases and related respiratory parameters.,Active life-support/therapeutic device,Very High,Critical,P3,3,Concept
+MDP-T06,Surgical & Infusion,Electrosurgical Generator,Deliver controlled high-frequency electrical energy for surgical cutting/coagulation.,Active therapeutic surgical device,Very High,Critical,P3,3,Concept
+MDP-T07,Surgical & Infusion,Connected Insulin Pump,Deliver programmed insulin doses through a patient-worn infusion system.,Active therapeutic drug-delivery device,Very High,Critical,P3,3,Concept
+MDP-R01,Rehabilitation & Assistive,TENS / NMES Therapy Unit,Deliver controlled electrical stimulation for defined pain-management or muscle-stimulation uses.,Active therapeutic device,High,High,P3,3,Concept
+MDP-R02,Rehabilitation & Assistive,Smart Prosthetic Hand,Provide powered grasp and hand-function assistance for an upper-limb amputee.,Active assistive/prosthetic device,Very High,High,P3,3,Concept
+MDP-R03,Rehabilitation & Assistive,Smart Orthosis,"Support, constrain or assist movement of a body segment for a defined rehabilitation need.",Assistive medical device,High,High,P3,3,Concept
+MDP-R04,Rehabilitation & Assistive,Gait and Balance Assessment System,Measure gait and balance parameters to support rehabilitation assessment.,Diagnostic/assessment system,High,Moderate,P3,3,Concept
+MDP-R05,Rehabilitation & Assistive,Connected Wheelchair,"Provide mobility assistance and optionally monitor location, usage or selected operating conditions.",Assistive mobility device,High,High,P3,3,Concept
+MDP-I01,Hospital Infrastructure,Infusion Equipment Monitor,Observe selected operational status and alarms of compatible infusion pumps without controlling delivery.,Medical equipment monitoring accessory/system,Moderate,High,P2,2,Concept
+MDP-I02,Hospital Infrastructure,Oxygen Equipment Monitor,Monitor selected operating parameters and faults of compatible oxygen equipment.,Medical equipment monitoring system,High,High,P2,2,Concept
+MDP-I03,Hospital Infrastructure,Smart Cold-Chain Monitor,"Continuously record storage temperature and issue local/remote alerts for medicines, vaccines or laboratory materials.",Storage/equipment monitoring system,Moderate,Moderate,P1,1,Concept
+MDP-I04,Hospital Infrastructure,Medical Equipment Tracking System,Identify and locate medical equipment and report utilization/maintenance status.,Asset tracking/infrastructure system,Moderate,Low,P2,2,Concept
+MDP-I05,Hospital Infrastructure,Smart Autoclave Monitor,Record cycle parameters and generate traceable sterilization-cycle records for compatible sterilizers.,Sterilization equipment monitoring accessory/system,High,High,P2,2,Concept
+MDP-I06,Hospital Infrastructure,Blood Bank Storage Monitor,Continuously monitor temperature and alarms in blood storage equipment.,Storage/equipment monitoring system,Moderate,High,P2,2,Concept
+MDP-I07,Hospital Infrastructure,Medical Gas Pipeline Monitor,Monitor pressure and selected alarm conditions in medical gas pipeline systems.,Medical gas infrastructure monitoring system,High,Critical,P3,3,Concept
+MDP-I08,Hospital Infrastructure,Dialysis Water Quality Monitor,Monitor selected physical/chemical parameters of water used by dialysis systems.,Water quality monitoring system,Very High,Critical,P3,3,Concept
+MDP-I09,Hospital Infrastructure,Smart Hospital Bed,"Provide bed functions and optional bed-exit, occupancy or pressure-injury risk monitoring.",Active medical bed/accessory,High,High,P3,3,Concept
+MDP-I10,Hospital Infrastructure,Intelligent Nurse-Call System,Allow patients to request assistance and route alerts to designated staff.,Care communication system,Moderate,Moderate,P2,2,Concept
+MDP-I11,Hospital Infrastructure,Operating Theatre Environment Monitor,"Monitor environmental parameters such as temperature, humidity and room pressure differential.",Facility environmental monitoring system,Moderate,Moderate,P2,2,Concept
+MDP-I12,Hospital Infrastructure,Surgical Instrument Tracking System,"Track surgical instrument identity, set composition and sterilization/processing history.",Asset/traceability system,High,Moderate,P3,3,Concept
+MDP-I13,Hospital Infrastructure,Laboratory Equipment Monitoring System,"Monitor status, utilization and maintenance indicators of compatible laboratory equipment.",Laboratory infrastructure monitoring system,Moderate,Low,P2,2,Concept

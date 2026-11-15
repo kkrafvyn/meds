@@ -1,0 +1,642 @@
+{
+  "schema_version": 1,
+  "board_id": "raspberrypi_rpi_pico_rp2040",
+  "board_target": "rpi_pico/rp2040",
+  "board_name": "Raspberry Pi Pico",
+  "vendor": "Raspberry Pi",
+  "family": "RP2040",
+  "soc": "RP2040",
+  "package": "RP2040 QFN-56",
+  "validation_level": "upstream_board_documentation_reference",
+  "routing_model": "function_select_and_pio",
+  "logic_voltage_options_v": [
+    3.3
+  ],
+  "max_logic_voltage_without_level_shifter_v": 3.3,
+  "route_policy": {
+    "HW_I2C": "documented_defaults_only",
+    "HW_SPI": "documented_defaults_only",
+    "HW_UART": "documented_defaults_only",
+    "PIO": "programmable_io"
+  },
+  "pins": [
+    {
+      "id": "GP0",
+      "number": 0,
+      "name": "GP0",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_uart",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP1",
+      "number": 1,
+      "name": "GP1",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_uart",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP2",
+      "number": 2,
+      "name": "GP2",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP3",
+      "number": 3,
+      "name": "GP3",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP4",
+      "number": 4,
+      "name": "GP4",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP5",
+      "number": 5,
+      "name": "GP5",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP6",
+      "number": 6,
+      "name": "GP6",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP7",
+      "number": 7,
+      "name": "GP7",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_i2c",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP8",
+      "number": 8,
+      "name": "GP8",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP9",
+      "number": 9,
+      "name": "GP9",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP10",
+      "number": 10,
+      "name": "GP10",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP11",
+      "number": 11,
+      "name": "GP11",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP12",
+      "number": 12,
+      "name": "GP12",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP13",
+      "number": 13,
+      "name": "GP13",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP14",
+      "number": 14,
+      "name": "GP14",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP15",
+      "number": 15,
+      "name": "GP15",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP16",
+      "number": 16,
+      "name": "GP16",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_spi",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP17",
+      "number": 17,
+      "name": "GP17",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_spi",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP18",
+      "number": 18,
+      "name": "GP18",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_spi",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP19",
+      "number": 19,
+      "name": "GP19",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "hardware_spi",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP20",
+      "number": 20,
+      "name": "GP20",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP21",
+      "number": 21,
+      "name": "GP21",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP22",
+      "number": 22,
+      "name": "GP22",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP23",
+      "number": 23,
+      "name": "GP23",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [
+        "board_internal_signal_not_header_exposed"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "not exposed"
+    },
+    {
+      "id": "GP24",
+      "number": 24,
+      "name": "GP24",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [
+        "board_internal_signal_not_header_exposed"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "not exposed"
+    },
+    {
+      "id": "GP25",
+      "number": 25,
+      "name": "GP25",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [
+        "onboard_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "onboard LED"
+    },
+    {
+      "id": "GP26",
+      "number": 26,
+      "name": "GP26",
+      "capabilities": [
+        "adc",
+        "analog",
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 0,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP27",
+      "number": 27,
+      "name": "GP27",
+      "capabilities": [
+        "adc",
+        "analog",
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 1,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP28",
+      "number": 28,
+      "name": "GP28",
+      "capabilities": [
+        "adc",
+        "analog",
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 2,
+      "header_exposure": "Pico header"
+    },
+    {
+      "id": "GP29",
+      "number": 29,
+      "name": "GP29",
+      "capabilities": [
+        "adc",
+        "analog",
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "programmable_io",
+        "pwm"
+      ],
+      "restrictions": [
+        "board_internal_signal_not_header_exposed"
+      ],
+      "claimable": false,
+      "analog_channel": 3,
+      "header_exposure": "not exposed"
+    }
+  ],
+  "routes": [
+    {
+      "pin": "GP0",
+      "function": "HW_UART",
+      "controller": "uart0",
+      "signal": "TX",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP1",
+      "function": "HW_UART",
+      "controller": "uart0",
+      "signal": "RX",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP4",
+      "function": "HW_I2C",
+      "controller": "i2c0",
+      "signal": "SDA",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP5",
+      "function": "HW_I2C",
+      "controller": "i2c0",
+      "signal": "SCL",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP6",
+      "function": "HW_I2C",
+      "controller": "i2c1",
+      "signal": "SDA",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP7",
+      "function": "HW_I2C",
+      "controller": "i2c1",
+      "signal": "SCL",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP16",
+      "function": "HW_SPI",
+      "controller": "spi0",
+      "signal": "MISO",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP17",
+      "function": "HW_SPI",
+      "controller": "spi0",
+      "signal": "CS",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP18",
+      "function": "HW_SPI",
+      "controller": "spi0",
+      "signal": "SCK",
+      "route_kind": "documented_default"
+    },
+    {
+      "pin": "GP19",
+      "function": "HW_SPI",
+      "controller": "spi0",
+      "signal": "MOSI",
+      "route_kind": "documented_default"
+    }
+  ],
+  "notes": [
+    "This manifest is for the standard Raspberry Pi Pico, not Pico W or Pico 2.",
+    "GP23, GP24 and GP29 are board-internal/not-header-exposed in this profile. GP25 is connected to the onboard LED.",
+    "GP26-GP28 are the exposed ADC inputs. GPIO29 is not presented as an external ADC input in this board profile.",
+    "RP2040 peripheral routing can be changed through pinctrl; only the documented default routes are predeclared here. Additional routes need an exact board/SoC pinctrl review.",
+    "PIO can implement custom digital protocols but is a dedicated programmable peripheral, not ordinary bit-banged GPIO and not a radio."
+  ],
+  "provenance": [
+    "https://docs.zephyrproject.org/latest/boards/raspberrypi/rpi_pico/doc/index.html"
+  ]
+}

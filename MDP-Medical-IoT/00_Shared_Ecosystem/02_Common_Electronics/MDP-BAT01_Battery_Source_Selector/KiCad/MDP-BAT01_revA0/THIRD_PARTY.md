@@ -1,0 +1,5 @@
+# Library attribution
+
+Official KiCad library contributors retain copyright in the library geometry. Most footprint and conventional Device/Transistor_FET symbol graphics derive from KiCad9.0.0 libraries: https://gitlab.com/kicad/libraries/kicad-footprints/-/tree/9.0.0 and https://gitlab.com/kicad/libraries/kicad-symbols/-/tree/9.0.0 . QFN12, CP10 and R2512 geometry was taken from the installed official KiCad10 footprint library and normalized to9-era footprint syntax; model/font metadata was omitted. These are project-local renamed/modified copies. https://gitlab.com/kicad/libraries/kicad-footprints .
+
+License: Creative Commons Attribution-ShareAlike4.0 International with the KiCad library exception. License/exception: https://www.kicad.org/libraries/license/ ; full CC terms: https://creativecommons.org/licenses/by-sa/4.0/ . Pin/net assignments, reference placement, embedded instance identifiers and board-specific geometry were adapted for these drafts. The WROOM thermal drill is0.3mm; BAT01 includes manually added power-pad vias. See native files and pin manifests for actual modifications. KiCad9 runtime remains untested.

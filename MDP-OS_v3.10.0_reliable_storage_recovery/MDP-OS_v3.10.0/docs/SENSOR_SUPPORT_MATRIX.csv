@@ -1,0 +1,25 @@
+sensor,zephyr_compatible,transport,channels_exposed_by_mdp,mdp_adapter,verification_status,notes
+MAX30101,"maxim,max30101",I2C,raw_red;raw_ir;raw_green,scalar_sensor_api,not_cross_built,Raw optical channels only; no validated SpO2
+MAX30102,"maxim,max30102",I2C,raw_red;raw_ir,scalar_sensor_api,not_cross_built,Raw optical channels only; no validated SpO2
+BME280,"bosch,bme280",I2C;SPI,ambient_temperature;pressure;relative_humidity,scalar_sensor_api,not_cross_built,Pressure normalized from kPa to Pa
+BMP390,"bosch,bmp390",I2C;SPI,ambient_temperature;pressure,scalar_sensor_api,not_cross_built,Pressure normalized from kPa to Pa
+SHT4x,"sensirion,sht4x",I2C,ambient_temperature;relative_humidity,scalar_sensor_api,not_cross_built,No clinical temperature claim
+LIS2DH,"st,lis2dh",I2C;SPI,accel_x;accel_y;accel_z,scalar_sensor_api,not_cross_built,Axis reads only; streaming/trigger validation pending
+ADXL355,"adi,adxl355",I2C;SPI,accel_x;accel_y;accel_z,scalar_sensor_api,not_cross_built,Low-noise motion sensor; streaming/trigger validation pending
+LSM6DSL,"st,lsm6dsl",I2C;SPI,accel_x;accel_y;accel_z;gyro_x;gyro_y;gyro_z,scalar_sensor_api,not_cross_built,Axis reads only; streaming/trigger validation pending
+LPS22HH,"st,lps22hh",I2C;SPI,ambient_temperature;pressure,scalar_sensor_api,not_cross_built,Pressure normalized from kPa to Pa
+BMI270,"bosch,bmi270",I2C;SPI,accel_x;accel_y;accel_z;gyro_x;gyro_y;gyro_z,scalar_sensor_api,not_cross_built,Axis reads only; streaming/trigger validation pending
+TMP112,"ti,tmp112",I2C,ambient_temperature,scalar_sensor_api,not_cross_built,Board overlay must declare exact address and bus
+MCP9808,"microchip,mcp9808",I2C,ambient_temperature,scalar_sensor_api,not_cross_built,Board overlay must declare exact address and bus
+MAX30210,"adi,max30210",I2C,ambient_temperature,scalar_sensor_api,not_cross_built,High-accuracy temperature element; clinical placement/calibration not validated
+MAX31865,"maxim,max31865",SPI,ambient_temperature,scalar_sensor_api,not_cross_built,Requires resistance-at-zero and resistance-reference Devicetree configuration for PT100/PT1000
+ADT7420,"adi,adt7420",I2C,ambient_temperature,scalar_sensor_api,not_cross_built,High-accuracy ambient temperature channel; not a validated patient-contact probe
+HTS221,"st,hts221",I2C;SPI,ambient_temperature;relative_humidity,scalar_sensor_api,not_cross_built,Environmental temperature/humidity only
+ICM42688,"invensense,icm42688",SPI,accel_x;accel_y;accel_z;gyro_x;gyro_y;gyro_z,scalar_sensor_api,not_cross_built,6-axis motion sensor; FIFO streaming and timing validation remain separate
+MPU6050,"invensense,mpu6050",I2C,accel_x;accel_y;accel_z;gyro_x;gyro_y;gyro_z,scalar_sensor_api,not_cross_built,"Legacy 6-axis motion sensor; validate noise, bias and drift per product"
+BMG160,"bosch,bmg160",I2C;SPI,gyro_x;gyro_y;gyro_z,scalar_sensor_api,not_cross_built,Gyroscope-only input; no orientation estimate implied
+DPS310,"infineon,dps310",I2C;SPI,ambient_temperature;pressure,scalar_sensor_api,not_cross_built,Pressure normalized from kPa to Pa
+SHT3XD,"sensirion,sht3xd",I2C,ambient_temperature;relative_humidity,scalar_sensor_api,not_cross_built,Environmental temperature/humidity only
+ADXL345,"adi,adxl345",I2C;SPI,accel_x;accel_y;accel_z,scalar_sensor_api,not_cross_built,3-axis acceleration; FIFO/interrupt streaming not enabled in this adapter
+MAX31875,"maxim,max31875",I2C,ambient_temperature,scalar_sensor_api,not_cross_built,Ambient temperature sensor; not patient-contact or clinical measurement validation
+BME680,"bosch,bme680",I2C;SPI,ambient_temperature;pressure;relative_humidity,scalar_sensor_api,not_cross_built,Gas/VOC resistance channel not exposed in this MDP adapter

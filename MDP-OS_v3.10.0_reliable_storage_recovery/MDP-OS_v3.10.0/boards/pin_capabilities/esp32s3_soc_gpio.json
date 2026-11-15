@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "soc": "ESP32-S3",
+  "compatible_boards": [
+    "esp32s3_devkitc_esp32s3_procpu"
+  ],
+  "source_type": "SoC-level capability baseline; not a board header pinout guarantee",
+  "logic_voltage_options_v": [
+    1.8,
+    3.3
+  ],
+  "max_logic_voltage_without_level_shifter_v": 3.3,
+  "unverified_routes": ["SDIO/SDMMC is intentionally not assigned to arbitrary GPIOs by this baseline; add only verified slot/pin groups from the exact board/module reference."],
+  "gpio_matrix_note": "Many peripheral signals can be routed through the GPIO matrix, but each selected peripheral, pin, module variant and board routing must be checked against the board design and SoC datasheet.",
+  "pins": [
+    {
+      "pin": "GPIO0",
+      "number": 0,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake"
+      ],
+      "restrictions": [
+        "strapping_pin"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO1",
+      "number": 1,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO2",
+      "number": 2,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO3",
+      "number": 3,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [
+        "strapping_pin"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO4",
+      "number": 4,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO5",
+      "number": 5,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO6",
+      "number": 6,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO7",
+      "number": 7,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO8",
+      "number": 8,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO9",
+      "number": 9,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO10",
+      "number": 10,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc1"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO11",
+      "number": 11,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO12",
+      "number": 12,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO13",
+      "number": 13,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO14",
+      "number": 14,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO15",
+      "number": 15,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO16",
+      "number": 16,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO17",
+      "number": 17,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO18",
+      "number": 18,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO19",
+      "number": 19,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [
+        "usb_serial_jtag_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO20",
+      "number": 20,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake",
+        "adc2"
+      ],
+      "restrictions": [
+        "usb_serial_jtag_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO21",
+      "number": 21,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "rtc_gpio",
+        "deep_sleep_wake"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO26",
+      "number": 26,
+      "claimable": false,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "flash_psram_reserved"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO27",
+      "number": 27,
+      "claimable": false,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "flash_psram_reserved"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO28",
+      "number": 28,
+      "claimable": false,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "flash_psram_reserved"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO29",
+      "number": 29,
+      "claimable": false,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "flash_psram_reserved"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO30",
+      "number": 30,
+      "claimable": false,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "flash_psram_reserved"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO31",
+      "number": 31,
+      "claimable": false,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "flash_psram_reserved"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO32",
+      "number": 32,
+      "claimable": false,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "flash_psram_reserved"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO33",
+      "number": 33,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "module_variant_may_reserve_for_octal_flash_psram"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO34",
+      "number": 34,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "module_variant_may_reserve_for_octal_flash_psram"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO35",
+      "number": 35,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "module_variant_may_reserve_for_octal_flash_psram"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO36",
+      "number": 36,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "module_variant_may_reserve_for_octal_flash_psram"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO37",
+      "number": 37,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "module_variant_may_reserve_for_octal_flash_psram"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO38",
+      "number": 38,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO39",
+      "number": 39,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "jtag_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO40",
+      "number": 40,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "jtag_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO41",
+      "number": 41,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "jtag_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO42",
+      "number": 42,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "jtag_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO43",
+      "number": 43,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "uart0_console_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO44",
+      "number": 44,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "uart0_console_default"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO45",
+      "number": 45,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "strapping_pin"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO46",
+      "number": 46,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [
+        "strapping_pin"
+      ],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO47",
+      "number": 47,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    },
+    {
+      "pin": "GPIO48",
+      "number": 48,
+      "claimable": true,
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "pwm",
+        "matrix_peripheral_route",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_can",
+        "sdmmc_signal_route"
+      ],
+      "restrictions": [],
+      "header_exposure": "verify_selected_devkit_and_module_schematic"
+    }
+  ],
+  "sources": [
+    "https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/api-reference/peripherals/gpio.html",
+    "https://documentation.espressif.com/esp32_s3_datasheet_en.pdf"
+  ]
+}

@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\ponk3\Desktop\meds\MDP-Medical-IoT\01_Patient_Monitoring\MDP-P05_Connected_Blood_Pressure_Monitor\03_Electronics\03_KiCad_Project\MDP-P05-NIB01_revA0\MDP-P05-NIB01.kicad_sch</source>
+    <date>2026-11-09T22:52:23</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>MDP-P05-NIB01 / REPLACEABLE SMD BOARD</title>
+        <company/>
+        <rev>A0</rev>
+        <date>2026-11-09</date>
+        <source>MDP-P05-NIB01.kicad_sch</source>
+        <comment number="1" value="ENGINEERING DRAFT - NOT RELEASED FOR PATIENT USE"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n 10V X7R bypass</value>
+      <footprint>MDP_P05_NIB01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_C1" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2903be17-d077-4aa7-8ea2-2f3741cd69cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u 25V module buffer / DC bias review</value>
+      <footprint>MDP_P05_NIB01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_C2" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6cef5ab2-0461-49b5-a1cd-d424db4795ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>MAIN IF-MEAS v0.1</value>
+      <footprint>MDP_P05_NIB01:GH5</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:GH5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_J1" description=""/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d50d5007-b30d-4792-a254-c1cabcd66ba6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>CUSTOM NIBScan JP1 HARNESS / NOT DIRECT MATE</value>
+      <footprint>MDP_P05_NIB01:GH10</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:GH10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_J2" description=""/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>632f17c6-67fc-4f66-a24c-b79511cd4b80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>PWR VIN_PROT BRANCH</value>
+      <footprint>MDP_P05_NIB01:GH2</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:GH2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_J3" description=""/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>adddc46f-1a5d-4222-916f-c1f14bdb2cb2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>2N7002 OEM OFF pull-down</value>
+      <footprint>MDP_P05_NIB01:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_Q1" description="N-MOSFET transistor, gate/source/drain"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>855646cb-5298-41eb-ac05-4555d7d23bc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>100 host RX series</value>
+      <footprint>MDP_P05_NIB01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_R1" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90bcd1e8-1e8c-4fe1-ba06-a07da312ce01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>100 OEM RX series</value>
+      <footprint>MDP_P05_NIB01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_R2" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9b08150-f855-46ae-94aa-427f19ab3d6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100k host TX idle pullup</value>
+      <footprint>MDP_P05_NIB01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_R3" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1712c9ab-3460-4c2a-958d-f675ef52671a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>100 gate series</value>
+      <footprint>MDP_P05_NIB01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_R4" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a3c028d-65ac-478b-861f-8d52b6381486</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>100k default OEM enable released</value>
+      <footprint>MDP_P05_NIB01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_R5" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9048130-6d9b-4b3b-8909-a38865e31fa2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>SN74LVC2G125DCTR CMOS UART BUFFER</value>
+      <footprint>MDP_P05_NIB01:SOT238</footprint>
+      <fields>
+        <field name="Footprint">MDP_P05_NIB01:SOT238</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P05_NIB01" part="Part_U1" description=""/>
+      <property name="Sheetname" value="MDP-P05-NIB01"/>
+      <property name="Sheetfile" value="MDP-P05-NIB01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b40efab9-a0a9-47a9-aa68-e5620165929e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="MDP_P05_NIB01" part="Part_C1">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_P05_NIB01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_C2">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_P05_NIB01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">MAIN IF-MEAS v0.1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="+3V3" type="power_out"/>
+        <pin num="3" name="MEAS_TX" type="passive"/>
+        <pin num="4" name="MEAS_RX" type="passive"/>
+        <pin num="5" name="MODULE_OFF" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">CUSTOM NIBScan JP1 HARNESS / NOT DIRECT MATE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN_PROT" type="passive"/>
+        <pin num="2" name="VIN_PROT" type="passive"/>
+        <pin num="3" name="VIN_PROT" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+        <pin num="7" name="NC" type="passive"/>
+        <pin num="8" name="OEM_ENABLE" type="passive"/>
+        <pin num="9" name="OEM_RX_CMOS" type="passive"/>
+        <pin num="10" name="OEM_TX_CMOS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">PWR VIN_PROT BRANCH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN_PROT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_Q1">
+      <description>N-MOSFET transistor, gate/source/drain</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NMOS_GSD</field>
+        <field name="Footprint">MDP_P05_NIB01:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">N-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_R1">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_R2">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_R3">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_R4">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_R5">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P05_NIB01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P05_NIB01" part="Part_U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">SN74LVC2G125DCTR CMOS UART BUFFER</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1OE_N" type="passive"/>
+        <pin num="2" name="1A" type="passive"/>
+        <pin num="3" name="2Y" type="passive"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="passive"/>
+        <pin num="6" name="1Y" type="passive"/>
+        <pin num="7" name="2OE_N" type="passive"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="MDP_P05_NIB01">
+      <uri>${KIPRJMOD}/MDP_P05_NIB01.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="+3V3_2" pintype="power_out"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="1OE_N_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U1" pin="7" pinfunction="2OE_N_7" pintype="passive"/>
+    </net>
+    <net code="3" name="/HOST_RX_BUF" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="2Y_3" pintype="passive"/>
+    </net>
+    <net code="4" name="/MEAS_RX" class="Default">
+      <node ref="J1" pin="4" pinfunction="MEAS_RX_4" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/MEAS_TX" class="Default">
+      <node ref="J1" pin="3" pinfunction="MEAS_TX_3" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="1A_2" pintype="passive"/>
+    </net>
+    <net code="6" name="/MODULE_OFF" class="Default">
+      <node ref="J1" pin="5" pinfunction="MODULE_OFF_5" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/OEM_ENABLE" class="Default">
+      <node ref="J2" pin="8" pinfunction="OEM_ENABLE_8" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="8" name="/OEM_RX_BUF" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="1Y_6" pintype="passive"/>
+    </net>
+    <net code="9" name="/OEM_RX_CMOS" class="Default">
+      <node ref="J2" pin="9" pinfunction="OEM_RX_CMOS_9" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="10" name="/OEM_TX_CMOS" class="Default">
+      <node ref="J2" pin="10" pinfunction="OEM_TX_CMOS_10" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="2A_5" pintype="passive"/>
+    </net>
+    <net code="11" name="/OFF_GATE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="/VIN_PROT" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="VIN_PROT_1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="VIN_PROT_2" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="VIN_PROT_3" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="VIN_PROT_1" pintype="passive"/>
+    </net>
+    <net code="13" name="unconnected-(J2-NC-Pad7)" class="Default">
+      <node ref="J2" pin="7" pinfunction="NC_7" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

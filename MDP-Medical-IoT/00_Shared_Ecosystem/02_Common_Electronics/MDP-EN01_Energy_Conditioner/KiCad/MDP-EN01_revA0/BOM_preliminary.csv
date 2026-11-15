@@ -1,0 +1,17 @@
+Reference,Preliminary value / candidate,Footprint,Status
+U1,AP63200WU-7 conditioning buck / near12V maximum,MDP_EN01:TSOT26,Engineering draft; exact selections/assembly review pending
+J1,BAT01 RAW INPUT / IF-RAW v0.1,MDP_EN01:GH4,Engineering draft; exact selections/assembly review pending
+J2,TO BMON / MAX12V NOMINAL - DROPS IN BATTERY MODE,MDP_EN01:GH4,Engineering draft; exact selections/assembly review pending
+L1,10uH shielded Isat>=3.5A DCR<100m / MPN pending,MDP_EN01:L633,Engineering draft; exact selections/assembly review pending
+C1,10u25V X7R input / effective capacitance review,MDP_EN01:C1210,Engineering draft; exact selections/assembly review pending
+C2,100n50V local input bypass,MDP_EN01:C_0805,Engineering draft; exact selections/assembly review pending
+C3,100n16V bootstrap,MDP_EN01:C_0805,Engineering draft; exact selections/assembly review pending
+C4,22u25V X7R output1 / DC bias review,MDP_EN01:C1210,Engineering draft; exact selections/assembly review pending
+C5,22u25V X7R output2 / DC bias review,MDP_EN01:C1210,Engineering draft; exact selections/assembly review pending
+R1,249k1% feedback upper,MDP_EN01:R_0805,Engineering draft; exact selections/assembly review pending
+R2,18k1% feedback lower,MDP_EN01:R_0805,Engineering draft; exact selections/assembly review pending
+C6,56p C0G feedforward,MDP_EN01:C_0805,Engineering draft; exact selections/assembly review pending
+R3,11.5k1% UVLO upper,MDP_EN01:R_0805,Engineering draft; exact selections/assembly review pending
+R4,1.62k1% UVLO lower,MDP_EN01:R_0805,Engineering draft; exact selections/assembly review pending
+R5,4.7k indicator series,MDP_EN01:R_0805,Engineering draft; exact selections/assembly review pending
+D1,Green LED0805 / power present,MDP_EN01:LED_0805,Engineering draft; exact selections/assembly review pending

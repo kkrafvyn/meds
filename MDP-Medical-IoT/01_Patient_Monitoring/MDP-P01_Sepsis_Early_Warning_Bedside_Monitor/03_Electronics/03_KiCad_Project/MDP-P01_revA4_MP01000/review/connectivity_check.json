@@ -1,0 +1,13 @@
+{
+  "reader": "10.0.5",
+  "parts_expected": 25,
+  "footprints_total_including_4_holes": 29,
+  "assigned_pin_nets": 99,
+  "pin_net_mismatches": [],
+  "tracks": 0,
+  "board_mm": [
+    100,
+    85
+  ],
+  "KiCad_9_runtime_checked": false
+}

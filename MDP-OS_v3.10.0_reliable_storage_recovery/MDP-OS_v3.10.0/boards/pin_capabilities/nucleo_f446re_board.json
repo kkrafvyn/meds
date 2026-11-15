@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "board_id": "stm32_nucleo_f446re",
+  "board_target": "nucleo_f446re",
+  "board_name": "ST NUCLEO-F446RE",
+  "vendor": "STMicroelectronics",
+  "family": "STM32",
+  "soc": "STM32F446RE",
+  "package": "LQFP64",
+  "validation_level": "upstream_board_documentation_partial_routes",
+  "routing_model": "stm32_alternate_function_pinctrl",
+  "logic_voltage_options_v": [
+    1.8,
+    3.3
+  ],
+  "max_logic_voltage_without_level_shifter_v": 3.3,
+  "route_policy": {
+    "HW_I2C": "documented_defaults_only",
+    "HW_UART": "documented_defaults_only",
+    "HW_SPI": "manifest_required"
+  },
+  "pins": [
+    {
+      "id": "PA2",
+      "number": 2,
+      "name": "PA2",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "hardware_uart"
+      ],
+      "restrictions": [
+        "default_console_usart2"
+      ],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PA3",
+      "number": 3,
+      "name": "PA3",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "hardware_uart"
+      ],
+      "restrictions": [
+        "default_console_usart2"
+      ],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PB6",
+      "number": 262,
+      "name": "PB6",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "hardware_uart"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PB7",
+      "number": 263,
+      "name": "PB7",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "hardware_uart"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PB9",
+      "number": 265,
+      "name": "PB9",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "hardware_i2c"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PB8",
+      "number": 264,
+      "name": "PB8",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "hardware_i2c"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PB3",
+      "number": 259,
+      "name": "PB3",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "hardware_i2c"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PB10",
+      "number": 266,
+      "name": "PB10",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "hardware_i2c"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PB4",
+      "number": 260,
+      "name": "PB4",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "hardware_i2c"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PA8",
+      "number": 8,
+      "name": "PA8",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt",
+        "open_drain",
+        "hardware_i2c"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PA5",
+      "number": 5,
+      "name": "PA5",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt"
+      ],
+      "restrictions": [
+        "onboard_led_or_button"
+      ],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    },
+    {
+      "id": "PC13",
+      "number": 525,
+      "name": "PC13",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "interrupt"
+      ],
+      "restrictions": [
+        "onboard_led_or_button"
+      ],
+      "claimable": true,
+      "header_exposure": "board documentation default peripheral/board signal; verify exact morpho or Arduino connector"
+    }
+  ],
+  "routes": [
+    {
+      "pin": "PA2",
+      "function": "HW_UART",
+      "controller": "usart2",
+      "signal": "TX",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PA3",
+      "function": "HW_UART",
+      "controller": "usart2",
+      "signal": "RX",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PB6",
+      "function": "HW_UART",
+      "controller": "usart1",
+      "signal": "TX",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PB7",
+      "function": "HW_UART",
+      "controller": "usart1",
+      "signal": "RX",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PB9",
+      "function": "HW_I2C",
+      "controller": "i2c1",
+      "signal": "SDA",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PB8",
+      "function": "HW_I2C",
+      "controller": "i2c1",
+      "signal": "SCL",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PB3",
+      "function": "HW_I2C",
+      "controller": "i2c2",
+      "signal": "SDA",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PB10",
+      "function": "HW_I2C",
+      "controller": "i2c2",
+      "signal": "SCL",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PB4",
+      "function": "HW_I2C",
+      "controller": "i2c3",
+      "signal": "SDA",
+      "route_kind": "zephyr_board_default"
+    },
+    {
+      "pin": "PA8",
+      "function": "HW_I2C",
+      "controller": "i2c3",
+      "signal": "SCL",
+      "route_kind": "zephyr_board_default"
+    }
+  ],
+  "notes": [
+    "This is a partial board manifest, not the complete STM32F446RE AF matrix or all 50 board GPIOs.",
+    "Only documented default UART and I2C routes, the onboard LED pad and user button pad are enumerated.",
+    "STM32 peripheral functions use AF/pinctrl selections; a GPIO pad must not be assumed to support an arbitrary peripheral signal.",
+    "Consult the exact board schematic, MCU package pinout and Zephyr pinctrl DTS before adding alternate routes."
+  ],
+  "provenance": [
+    "https://docs.zephyrproject.org/latest/boards/st/nucleo_f446re/doc/index.html"
+  ]
+}

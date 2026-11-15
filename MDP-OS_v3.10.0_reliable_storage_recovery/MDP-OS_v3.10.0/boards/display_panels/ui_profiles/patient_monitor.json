@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "profile_id": "patient_monitor",
+  "title": "Multi-parameter Patient Monitor",
+  "status": "engineering_template_unvalidated",
+  "intended_use_note": "Layout specification only. This file is not a validated clinical user interface and does not define alarm limits, clinical algorithms, drug dosing, or treatment recommendations.",
+  "layout": "status_grid_with_waveform",
+  "zones": [
+    {
+      "id": "alarm_banner",
+      "purpose": "active alarm summary",
+      "priority": "highest",
+      "persistent": true
+    },
+    {
+      "id": "vitals_grid",
+      "purpose": "validated measurements with unit, quality and timestamp",
+      "priority": "high"
+    },
+    {
+      "id": "waveform_region",
+      "purpose": "selected real-time waveform view",
+      "priority": "high"
+    },
+    {
+      "id": "trends_region",
+      "purpose": "time-aligned historical trend view",
+      "priority": "normal"
+    },
+    {
+      "id": "device_status",
+      "purpose": "sensor, battery and connectivity health",
+      "priority": "normal"
+    }
+  ],
+  "waveform_channels": [
+    "ECG I",
+    "ECG II",
+    "ECG III",
+    "PPG Red",
+    "PPG Infrared",
+    "Pleth",
+    "Respiration"
+  ],
+  "controls": [
+    "waveform selection",
+    "display settings"
+  ],
+  "accessibility": {
+    "minimum_touch_target_px": 44,
+    "color_independent_alarm_cues": true,
+    "priority_text_and_symbol_required": true,
+    "large_text_supported": true,
+    "reduced_motion_default": true,
+    "visible_units_and_timestamps": true,
+    "visible_signal_quality_and_stale_state": true,
+    "screen_reader_labels_required": true
+  },
+  "validation_gates": [
+    "IEC 62366-1 usability engineering as applicable",
+    "IEC 60601-1-8 alarm systems and signals as applicable",
+    "IEC 62304 software lifecycle evidence as applicable",
+    "ISO 14971 risk controls and alarm hazard analysis",
+    "representative-user formative and summative usability studies",
+    "display readability, viewing angle, brightness and ambient-light verification",
+    "touch target, accidental activation and glove-use verification",
+    "alarm priority, acknowledgement, silence, latching and loss-of-display testing"
+  ]
+}

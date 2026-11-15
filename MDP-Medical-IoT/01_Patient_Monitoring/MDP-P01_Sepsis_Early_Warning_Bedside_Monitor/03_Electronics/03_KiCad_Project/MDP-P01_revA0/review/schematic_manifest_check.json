@@ -1,0 +1,11 @@
+{
+  "schematic_assigned_pin_net_mismatches": [],
+  "drc_categories_including_unconnected_items": {
+    "lib_footprint_mismatch": 28,
+    "silk_overlap": 3,
+    "silk_over_copper": 2,
+    "unconnected_items": 85
+  },
+  "tool": "KiCad 10.0.5",
+  "kicad9_runtime_tested": false
+}

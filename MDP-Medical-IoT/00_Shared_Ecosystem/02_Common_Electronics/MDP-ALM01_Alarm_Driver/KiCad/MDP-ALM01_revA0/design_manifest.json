@@ -1,0 +1,392 @@
+{
+  "root_uuid": "73a6015b-1d69-4a3d-88b8-50de59e6fcb1",
+  "parts": [
+    {
+      "ref": "J1",
+      "val": "MAIN IF-ALARM v0.1",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+5V",
+          "passive"
+        ],
+        [
+          "3",
+          "ALARM_ON",
+          "passive"
+        ],
+        [
+          "4",
+          "ALARM_FEEDBACK",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+5V",
+        "3": "ALARM_ON",
+        "4": "ALARM_FEEDBACK"
+      },
+      "sch": [
+        70,
+        75
+      ],
+      "pcb": [
+        67,
+        65
+      ],
+      "fp": "GH4",
+      "id": "2a34a520-5cf4-4306-91ab-1b599c8e107a"
+    },
+    {
+      "ref": "J2",
+      "val": "External active 5V sounder / <=40mA candidate",
+      "pins": [
+        [
+          "1",
+          "+5V",
+          "passive"
+        ],
+        [
+          "2",
+          "BUZZ_LOW",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "BUZZ_LOW"
+      },
+      "sch": [
+        260,
+        75
+      ],
+      "pcb": [
+        88,
+        65
+      ],
+      "fp": "GH2",
+      "id": "3320fc56-30b7-4aa0-8626-6940731cab66"
+    },
+    {
+      "ref": "Q1",
+      "val": "AO3400A 3V3 gate driver candidate",
+      "pins": [
+        [
+          "1",
+          "G",
+          "input"
+        ],
+        [
+          "2",
+          "S",
+          "passive"
+        ],
+        [
+          "3",
+          "D",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GATE",
+        "2": "GND",
+        "3": "BUZZ_LOW"
+      },
+      "sch": [
+        180,
+        120
+      ],
+      "pcb": [
+        80,
+        70
+      ],
+      "fp": "SOT-23",
+      "id": "9ca5a63b-0234-4f94-b82d-b5a736b1ee2e"
+    },
+    {
+      "ref": "R1",
+      "val": "100 gate series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ALARM_ON",
+        "2": "GATE"
+      },
+      "sch": [
+        125,
+        120
+      ],
+      "pcb": [
+        74,
+        70
+      ],
+      "fp": "R_0805",
+      "id": "cfbc1c3a-25a0-4d27-af40-e562f7c9158e"
+    },
+    {
+      "ref": "R2",
+      "val": "100k gate default off",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GATE",
+        "2": "GND"
+      },
+      "sch": [
+        125,
+        160
+      ],
+      "pcb": [
+        74,
+        76
+      ],
+      "fp": "R_0805",
+      "id": "04c146a8-b4ec-4bb1-a024-e7a8541020fa"
+    },
+    {
+      "ref": "D1",
+      "val": "SS14 inductive clamp / K1 A2",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "BUZZ_LOW"
+      },
+      "sch": [
+        260,
+        120
+      ],
+      "pcb": [
+        86,
+        72
+      ],
+      "fp": "D_SMA",
+      "id": "34264077-8fec-4f74-9ef7-41235276cba8"
+    },
+    {
+      "ref": "R3",
+      "val": "100k feedback divider top",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BUZZ_LOW",
+        "2": "ALARM_FEEDBACK"
+      },
+      "sch": [
+        210,
+        185
+      ],
+      "pcb": [
+        84,
+        80
+      ],
+      "fp": "R_0805",
+      "id": "170ae34c-b713-4a8d-9416-8d2fd339546c"
+    },
+    {
+      "ref": "R4",
+      "val": "150k feedback divider bottom",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ALARM_FEEDBACK",
+        "2": "GND"
+      },
+      "sch": [
+        260,
+        185
+      ],
+      "pcb": [
+        89,
+        80
+      ],
+      "fp": "R_0805",
+      "id": "826375ef-e86a-4a32-88bc-079e1dc7e6ae"
+    },
+    {
+      "ref": "R5",
+      "val": "1k local red indicator series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ALARM_ON",
+        "2": "LED_A"
+      },
+      "sch": [
+        125,
+        220
+      ],
+      "pcb": [
+        74,
+        84
+      ],
+      "fp": "R_0805",
+      "id": "941d8a49-28a2-477d-93fa-04a50027ba20"
+    },
+    {
+      "ref": "D2",
+      "val": "Red LED 0805",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        180,
+        220
+      ],
+      "pcb": [
+        80,
+        84
+      ],
+      "fp": "LED_0805",
+      "id": "a7029eac-961d-490c-a0f3-ed3754d60a84"
+    },
+    {
+      "ref": "C1",
+      "val": "10u 10V local supply",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "GND"
+      },
+      "sch": [
+        70,
+        160
+      ],
+      "pcb": [
+        67,
+        76
+      ],
+      "fp": "C_0805",
+      "id": "23e9975c-8477-4417-83e6-e4ba31a6bb26"
+    },
+    {
+      "ref": "C2",
+      "val": "100n 10V bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "GND"
+      },
+      "sch": [
+        70,
+        200
+      ],
+      "pcb": [
+        67,
+        82
+      ],
+      "fp": "C_0805",
+      "id": "f81f206b-babf-473d-843a-0f3ef6505e37"
+    }
+  ],
+  "nets": {
+    "+5V": 1,
+    "ALARM_FEEDBACK": 2,
+    "ALARM_ON": 3,
+    "BUZZ_LOW": 4,
+    "GATE": 5,
+    "GND": 6,
+    "LED_A": 7
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-09",
+  "target_population": "Adults",
+  "setting": "Hospital ward",
+  "selection_basis": "Integrated clinical OEM acquisition, manufacturer documentation and fewer independent patient-interface integrations; not a comparative clinical superiority claim",
+  "preferred_module": {
+    "manufacturer": "Medlab",
+    "model": "MP01000",
+    "oem_order_number": "05000-00-00-00",
+    "evaluation_kit_order_number": "05000-00-00-99",
+    "required_option": "Impedance respiration; exact current compatible option/order suffix to be confirmed by Medlab",
+    "status": "Preferred design selection; not ordered or integration-qualified",
+    "source": "https://www.medlab-gmbh.de/english/modules/multiparameter-monitoring/mp01000/index.html"
+  },
+  "accessory_baseline": [
+    "Manufacturer-supplied 5-lead ECG cable and matching adapter from evaluation kit",
+    "Medlab P-200 SpO2 probe supplied with evaluation kit; obtain current IFU and adult continuous-use suitability confirmation",
+    "Manufacturer-supplied medium-adult NIBP cuff and matching hose for evaluation; add small-adult and large-adult sizes to the intended accessory set",
+    "YSI401-compatible temperature probe supplied with evaluation kit for simulator/reference evaluation; clinical site/probe choice remains open"
+  ],
+  "alternatives": [
+    {
+      "role": "ECG/respiration",
+      "model": "Medlab EG05000 plus respiration option 00731-00-00-00",
+      "kit": "00740-00-01-99",
+      "source": "https://www.medlab-gmbh.de/english/modules/ekgmodules/eg05000/index.html"
+    },
+    {
+      "role": "SpO2",
+      "model": "Nonin OEM III with genuine 8000SM/8000J sensors as applicable",
+      "source": "https://www.nonin.com/products/oem3/"
+    },
+    {
+      "role": "Temperature",
+      "model": "Medlab EG00700 with documented YSI400-compatible probe",
+      "kit": "00760-00-01-99",
+      "source": "https://www.medlab-gmbh.de/english/modules/temperaturemonitoring/eg0700/index.html"
+    },
+    {
+      "role": "NIBP",
+      "model": "SunTech Advantage A+ with matched manufacturer cuff/hose set",
+      "source": "https://www.suntechmed.com/support/document-library?catid=32&id=240&m=0&task=download.send"
+    }
+  ],
+  "unresolved": [
+    "Current module hardware and protocol revisions, lifecycle and availability",
+    "Integration and safety documentation and complete system conditions of use",
+    "Exact host UART/RS232/CAN electrical interface, connector, timing, grounding and pinout",
+    "Current respiration-option compatibility and performance",
+    "Probe/site choice for clinical temperature; a skin trend is not automatically core/body temperature",
+    "Exact accessory part numbers, cuff-size set, cleaning and biocompatibility evidence",
+    "System power, protection, reset/fault behavior and alarm responsibilities",
+    "Adult-ward measurement requirements and sepsis clinical evaluation",
+    "Jurisdiction and responsible clinical/safety reviewers"
+  ],
+  "patient_ready": false,
+  "procurement_authorized": false,
+  "firmware_work": "Paused at user request"
+}

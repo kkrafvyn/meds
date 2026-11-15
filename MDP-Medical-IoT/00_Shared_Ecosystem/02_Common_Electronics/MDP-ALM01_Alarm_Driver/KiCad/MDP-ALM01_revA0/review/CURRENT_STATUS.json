@@ -1,0 +1,17 @@
+{
+  "board": "MDP-ALM01",
+  "revision": "MDP-ALM01_revA0",
+  "parts": 12,
+  "assigned_contacts": 27,
+  "erc_findings": 0,
+  "drc_findings": 0,
+  "unconnected_items": 0,
+  "schematic_parity_findings": 0,
+  "pin_manifest_mismatches": 0,
+  "all_electrical_components_SMD": true,
+  "runtime": "KiCad10.0.5",
+  "KiCad9_runtime_tested": false,
+  "manual_circuit_review_complete": false,
+  "patient_ready": false,
+  "fabrication_released": false
+}

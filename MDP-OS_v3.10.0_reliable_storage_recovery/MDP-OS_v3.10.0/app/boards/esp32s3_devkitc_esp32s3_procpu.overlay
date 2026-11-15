@@ -1,0 +1,14 @@
+/*
+ * MDP-OS ESP32-S3 DevKitC PROCPU reference overlay.
+ * Uses the upstream Zephyr DevKitC i2c0_default pinctrl group:
+ * SDA=GPIO1, SCL=GPIO2. Verify the exact module/board revision and wiring
+ * before connecting external hardware. No sensor instances are enabled here.
+ */
+#include <zephyr/dt-bindings/i2c/i2c.h>
+
+&i2c0 {
+    status = "okay";
+    clock-frequency = <I2C_BITRATE_FAST>;
+    pinctrl-0 = <&i2c0_default>;
+    pinctrl-names = "default";
+};

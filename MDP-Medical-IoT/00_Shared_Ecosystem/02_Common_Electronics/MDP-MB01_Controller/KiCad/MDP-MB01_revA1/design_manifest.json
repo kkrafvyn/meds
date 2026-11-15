@@ -1,0 +1,981 @@
+{
+  "root_uuid": "f864aa60-f887-4117-a4cb-7db36c718ae6",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "ESP32-S3-WROOM-1-N8R8 SMD module",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "power_in"
+        ],
+        [
+          "2",
+          "3V3",
+          "power_in"
+        ],
+        [
+          "3",
+          "EN",
+          "bidirectional"
+        ],
+        [
+          "4",
+          "IO4",
+          "bidirectional"
+        ],
+        [
+          "5",
+          "IO5",
+          "bidirectional"
+        ],
+        [
+          "6",
+          "IO6",
+          "bidirectional"
+        ],
+        [
+          "7",
+          "IO7",
+          "bidirectional"
+        ],
+        [
+          "8",
+          "IO15",
+          "bidirectional"
+        ],
+        [
+          "9",
+          "IO16",
+          "bidirectional"
+        ],
+        [
+          "10",
+          "IO17",
+          "bidirectional"
+        ],
+        [
+          "11",
+          "IO18",
+          "bidirectional"
+        ],
+        [
+          "12",
+          "IO8",
+          "bidirectional"
+        ],
+        [
+          "13",
+          "IO19",
+          "bidirectional"
+        ],
+        [
+          "14",
+          "IO20",
+          "bidirectional"
+        ],
+        [
+          "15",
+          "IO3",
+          "bidirectional"
+        ],
+        [
+          "16",
+          "IO46",
+          "bidirectional"
+        ],
+        [
+          "17",
+          "IO9",
+          "bidirectional"
+        ],
+        [
+          "18",
+          "IO10",
+          "bidirectional"
+        ],
+        [
+          "19",
+          "IO11",
+          "bidirectional"
+        ],
+        [
+          "20",
+          "IO12",
+          "bidirectional"
+        ],
+        [
+          "21",
+          "IO13",
+          "bidirectional"
+        ],
+        [
+          "22",
+          "IO14",
+          "bidirectional"
+        ],
+        [
+          "23",
+          "IO21",
+          "bidirectional"
+        ],
+        [
+          "24",
+          "IO47",
+          "bidirectional"
+        ],
+        [
+          "25",
+          "IO48",
+          "bidirectional"
+        ],
+        [
+          "26",
+          "IO45",
+          "bidirectional"
+        ],
+        [
+          "27",
+          "IO0",
+          "bidirectional"
+        ],
+        [
+          "28",
+          "IO35",
+          "bidirectional"
+        ],
+        [
+          "29",
+          "IO36",
+          "bidirectional"
+        ],
+        [
+          "30",
+          "IO37",
+          "bidirectional"
+        ],
+        [
+          "31",
+          "IO38",
+          "bidirectional"
+        ],
+        [
+          "32",
+          "IO39",
+          "bidirectional"
+        ],
+        [
+          "33",
+          "IO40",
+          "bidirectional"
+        ],
+        [
+          "34",
+          "IO41",
+          "bidirectional"
+        ],
+        [
+          "35",
+          "IO42",
+          "bidirectional"
+        ],
+        [
+          "36",
+          "RXD0",
+          "bidirectional"
+        ],
+        [
+          "37",
+          "TXD0",
+          "bidirectional"
+        ],
+        [
+          "38",
+          "IO2",
+          "bidirectional"
+        ],
+        [
+          "39",
+          "IO1",
+          "bidirectional"
+        ],
+        [
+          "40",
+          "GND",
+          "power_in"
+        ],
+        [
+          "41",
+          "EP_GND",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "EN_N",
+        "4": "LED_STATUS",
+        "5": "LED_FAULT",
+        "6": "TOUCH_IRQ",
+        "7": "BACKLIGHT_PWM",
+        "8": "ALARM_FEEDBACK",
+        "9": "ALARM_ON",
+        "10": "MEAS_TX",
+        "11": "MEAS_RX",
+        "12": "LCD_RESET_N",
+        "17": "LCD_DC",
+        "18": "LCD_CS_N",
+        "19": "SPI_MOSI",
+        "20": "SPI_SCK",
+        "21": "SPI_MISO",
+        "27": "BOOT_N",
+        "35": "MODULE_OFF",
+        "36": "DEBUG_RX",
+        "37": "DEBUG_TX",
+        "38": "I2C_SCL",
+        "39": "I2C_SDA",
+        "40": "GND",
+        "41": "GND",
+        "13": "ENERGY_SRC1"
+      },
+      "sch": [
+        70,
+        90
+      ],
+      "pcb": [
+        80,
+        55
+      ],
+      "fp": "ESP32S3_WROOM1",
+      "id": "25026bc6-bc5e-4251-b253-d688d4eb729f"
+    },
+    {
+      "ref": "J1",
+      "val": "POWER CARD INPUT / IF-PWR v0.2",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "+3V3",
+          "power_out"
+        ],
+        [
+          "4",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "5",
+          "+5V",
+          "passive"
+        ],
+        [
+          "6",
+          "+5V",
+          "passive"
+        ],
+        [
+          "7",
+          "RESERVED",
+          "passive"
+        ],
+        [
+          "8",
+          "RESERVED",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "+3V3",
+        "4": "+3V3",
+        "5": "+5V",
+        "6": "+5V"
+      },
+      "sch": [
+        160,
+        55
+      ],
+      "pcb": [
+        65,
+        75
+      ],
+      "fp": "GH8",
+      "id": "50f6dfd4-bf57-4a11-8aca-1d12367d1419"
+    },
+    {
+      "ref": "J2",
+      "val": "TFT + TOUCH CARD / IF-DISP v0.1",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "3",
+          "+5V",
+          "passive"
+        ],
+        [
+          "4",
+          "SPI_SCK",
+          "passive"
+        ],
+        [
+          "5",
+          "SPI_MOSI",
+          "passive"
+        ],
+        [
+          "6",
+          "SPI_MISO",
+          "passive"
+        ],
+        [
+          "7",
+          "LCD_CS_N",
+          "passive"
+        ],
+        [
+          "8",
+          "LCD_DC",
+          "passive"
+        ],
+        [
+          "9",
+          "LCD_RESET_N",
+          "passive"
+        ],
+        [
+          "10",
+          "BACKLIGHT_PWM",
+          "passive"
+        ],
+        [
+          "11",
+          "TOUCH_IRQ",
+          "passive"
+        ],
+        [
+          "12",
+          "GND",
+          "passive"
+        ],
+        [
+          "13",
+          "I2C_SDA",
+          "passive"
+        ],
+        [
+          "14",
+          "I2C_SCL",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "+5V",
+        "4": "SPI_SCK",
+        "5": "SPI_MOSI",
+        "6": "SPI_MISO",
+        "7": "LCD_CS_N",
+        "8": "LCD_DC",
+        "9": "LCD_RESET_N",
+        "10": "BACKLIGHT_PWM",
+        "11": "TOUCH_IRQ",
+        "12": "GND",
+        "13": "I2C_SDA",
+        "14": "I2C_SCL"
+      },
+      "sch": [
+        245,
+        75
+      ],
+      "pcb": [
+        105,
+        55
+      ],
+      "fp": "GH14",
+      "id": "4eb33b33-4591-4761-b1b1-46dda015448a"
+    },
+    {
+      "ref": "J3",
+      "val": "MEASUREMENT ADAPTER / host-side 3V3 UART",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "3",
+          "MEAS_TX",
+          "passive"
+        ],
+        [
+          "4",
+          "MEAS_RX",
+          "passive"
+        ],
+        [
+          "5",
+          "MODULE_OFF",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "MEAS_TX",
+        "4": "MEAS_RX",
+        "5": "MODULE_OFF"
+      },
+      "sch": [
+        325,
+        55
+      ],
+      "pcb": [
+        98,
+        75
+      ],
+      "fp": "GH5",
+      "id": "a54bb983-17d8-47b1-8389-9053e6a2e2cf"
+    },
+    {
+      "ref": "J4",
+      "val": "DEBUG ADAPTER / no USB power injection",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "3",
+          "DEBUG_RX",
+          "passive"
+        ],
+        [
+          "4",
+          "DEBUG_TX",
+          "passive"
+        ],
+        [
+          "5",
+          "EN_N",
+          "passive"
+        ],
+        [
+          "6",
+          "BOOT_N",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "DEBUG_RX",
+        "4": "DEBUG_TX",
+        "5": "EN_N",
+        "6": "BOOT_N"
+      },
+      "sch": [
+        325,
+        105
+      ],
+      "pcb": [
+        93,
+        40
+      ],
+      "fp": "GH6",
+      "id": "95544b58-7a29-4bac-96f4-33ab35018943"
+    },
+    {
+      "ref": "J5",
+      "val": "ALARM CARD / separate driver and feedback",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+5V",
+          "passive"
+        ],
+        [
+          "3",
+          "ALARM_ON",
+          "passive"
+        ],
+        [
+          "4",
+          "ALARM_FEEDBACK",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+5V",
+        "3": "ALARM_ON",
+        "4": "ALARM_FEEDBACK"
+      },
+      "sch": [
+        325,
+        155
+      ],
+      "pcb": [
+        105,
+        75
+      ],
+      "fp": "GH4",
+      "id": "2d13d6c9-f81e-4f47-9bbc-a516abfcd18b"
+    },
+    {
+      "ref": "R1",
+      "val": "10k EN pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "EN_N"
+      },
+      "sch": [
+        150,
+        170
+      ],
+      "pcb": [
+        72,
+        62
+      ],
+      "fp": "R_0805",
+      "id": "88a5157a-c576-40b4-bc26-f0074e463388"
+    },
+    {
+      "ref": "C1",
+      "val": "1u 10V EN timing",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "EN_N",
+        "2": "GND"
+      },
+      "sch": [
+        150,
+        200
+      ],
+      "pcb": [
+        72,
+        68
+      ],
+      "fp": "C_0805",
+      "id": "88a3f885-51a6-49a6-8c57-57b5d5b9c75e"
+    },
+    {
+      "ref": "R2",
+      "val": "10k BOOT pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "BOOT_N"
+      },
+      "sch": [
+        200,
+        170
+      ],
+      "pcb": [
+        88,
+        62
+      ],
+      "fp": "R_0805",
+      "id": "bf179e17-14f7-469f-8706-bd719678adee"
+    },
+    {
+      "ref": "C2",
+      "val": "10u 10V local rail / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        65,
+        180
+      ],
+      "pcb": [
+        78,
+        65
+      ],
+      "fp": "C_0805",
+      "id": "bcac1cd7-76a2-4da3-964d-5370ad14376c"
+    },
+    {
+      "ref": "C3",
+      "val": "100n 10V local bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        65,
+        210
+      ],
+      "pcb": [
+        82,
+        65
+      ],
+      "fp": "C_0805",
+      "id": "5cbbbf4a-b881-4a0f-9c4b-319ea431ad66"
+    },
+    {
+      "ref": "R3",
+      "val": "1k green status LED series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "LED_STATUS",
+        "2": "LED_A"
+      },
+      "sch": [
+        245,
+        170
+      ],
+      "pcb": [
+        95,
+        65
+      ],
+      "fp": "R_0805",
+      "id": "70045aa1-690c-4fcb-a448-17cdd40ac75f"
+    },
+    {
+      "ref": "R4",
+      "val": "1k red fault LED series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "LED_FAULT",
+        "2": "FAULT_A"
+      },
+      "sch": [
+        295,
+        170
+      ],
+      "pcb": [
+        95,
+        70
+      ],
+      "fp": "R_0805",
+      "id": "6d1045ad-6f32-4e80-82e7-a88c20269b4b"
+    },
+    {
+      "ref": "D1",
+      "val": "Green LED 0805",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        245,
+        205
+      ],
+      "pcb": [
+        101,
+        65
+      ],
+      "fp": "LED_0805",
+      "id": "bfebce00-197c-4c48-bab7-eefa09421fcd"
+    },
+    {
+      "ref": "D2",
+      "val": "Red LED 0805",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "FAULT_A"
+      },
+      "sch": [
+        295,
+        205
+      ],
+      "pcb": [
+        101,
+        70
+      ],
+      "fp": "LED_0805",
+      "id": "1ac2b667-aa60-45e9-a106-c36da3582086"
+    },
+    {
+      "ref": "SW1",
+      "val": "BOOT button SMT",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BOOT_N",
+        "2": "GND"
+      },
+      "sch": [
+        150,
+        240
+      ],
+      "pcb": [
+        70,
+        75
+      ],
+      "fp": "SW_SMD",
+      "id": "42f2cb0b-5805-434e-b3c7-391d5bb908d9"
+    },
+    {
+      "ref": "SW2",
+      "val": "RESET button SMT",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "EN_N",
+        "2": "GND"
+      },
+      "sch": [
+        200,
+        240
+      ],
+      "pcb": [
+        80,
+        75
+      ],
+      "fp": "SW_SMD",
+      "id": "8d258bb5-7226-4e38-8e34-bd72ae539433"
+    },
+    {
+      "ref": "J6",
+      "val": "BATTERY MONITOR / IF-BAT v0.1",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "power_out"
+        ],
+        [
+          "3",
+          "I2C_SDA",
+          "passive"
+        ],
+        [
+          "4",
+          "I2C_SCL",
+          "passive"
+        ],
+        [
+          "5",
+          "ENERGY_SRC1",
+          "passive"
+        ],
+        [
+          "6",
+          "NC",
+          "passive"
+        ],
+        [
+          "7",
+          "NC",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "I2C_SDA",
+        "4": "I2C_SCL",
+        "5": "ENERGY_SRC1"
+      },
+      "sch": [
+        325.12,
+        229.87
+      ],
+      "pcb": [
+        120,
+        60
+      ],
+      "fp": "GH7",
+      "id": "657f5ea0-9c4c-47e2-adaa-0651e4b5b5dd"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "+5V": 2,
+    "ALARM_FEEDBACK": 3,
+    "ALARM_ON": 4,
+    "BACKLIGHT_PWM": 5,
+    "BOOT_N": 6,
+    "DEBUG_RX": 7,
+    "DEBUG_TX": 8,
+    "ENERGY_SRC1": 9,
+    "EN_N": 10,
+    "FAULT_A": 11,
+    "GND": 12,
+    "I2C_SCL": 13,
+    "I2C_SDA": 14,
+    "LCD_CS_N": 15,
+    "LCD_DC": 16,
+    "LCD_RESET_N": 17,
+    "LED_A": 18,
+    "LED_FAULT": 19,
+    "LED_STATUS": 20,
+    "MEAS_RX": 21,
+    "MEAS_TX": 22,
+    "MODULE_OFF": 23,
+    "SPI_MISO": 24,
+    "SPI_MOSI": 25,
+    "SPI_SCK": 26,
+    "TOUCH_IRQ": 27
+  }
+}

@@ -1,0 +1,20 @@
+radio_family,example_or_board,zephyr_driver_or_compatible,host_interface,mdp_layer,mdp_verification,notes
+Espressif integrated,ESP32 Wi-Fi-capable SoC,"espressif,esp32-wifi; native ESP32 Wi-Fi driver",on-chip,common net_if manager,not_cross_built,Verify exact SoC board target and supported radio mode in Zephyr 4.5.0
+Nordic,nRF7002 DK,"nordic,nrf7002-qspi / nordic,nrf7002-spi",QSPI;SPI companion,common net_if manager,not_cross_built,"Wi-Fi 6 companion radio; host SoC, coexistence and bus wiring must match"
+Espressif hosted,ESP32-C3/C5/C6/S3 coprocessor,"espressif,esp-hosted-mcu; espressif,esp-hosted-mcu-wifi",SPI or SD bus as supported by pinned driver,common net_if manager,not_cross_built,"Match host driver, co-processor firmware, reset/handshake GPIOs and transport"
+ST,ST67W611M1 / X-NUCLEO-67W61M1,"st,st67w611m1",SPI,common net_if manager,not_cross_built,Wi-Fi 6 coprocessor; verify target and firmware loading workflow
+Realtek,Ameba-family module,"realtek,ameba-wifi",SoC/board-specific,common net_if manager,not_cross_built,"Exact SoC, board and firmware pairing must be confirmed"
+Bouffalo,Bouffalo Wi-Fi 4 device,"bflb,wifi4",SoC/board-specific,common net_if manager,not_cross_built,Newer Zephyr driver family; exact chip and board support pending
+Bouffalo,Bouffalo Wi-Fi 6 device,"bflb,wifi6",SoC/board-specific,common net_if manager,not_cross_built,Newer Zephyr driver family; exact chip and board support pending
+NXP,FRDM-RW612,"nxp,wifi / RW612 integrated Wi-Fi interface",on-chip,common net_if manager,not_cross_built,Integrated Wi-Fi 6 and Bluetooth LE; MDP build/association pending
+Nordic,nRF7000 companion,"nordic,nrf7000-qspi / nordic,nrf7000-spi",QSPI;SPI companion,common net_if manager,not_cross_built,Confirm exact Zephyr 4.5.0 host target and driver configuration
+Nordic,nRF7001 companion,"nordic,nrf7001-qspi / nordic,nrf7001-spi",QSPI;SPI companion,common net_if manager,not_cross_built,Confirm exact Zephyr 4.5.0 host target and driver configuration
+Atmel/Microchip,WINC1500 module,"atmel,winc1500",SPI,common net_if manager,not_cross_built,Legacy SPI Wi-Fi module; verify current Zephyr 4.5.0 driver and security capability
+Espressif,ESP-AT coprocessor,"espressif,esp-at",UART,common net_if manager,not_cross_built,"AT firmware, baud rate and flow control must match; separate from ESP-Hosted"
+Infineon,AIROC/CYW Wi-Fi module,"infineon,airoc-wifi",SPI or SoC-specific,common net_if manager,not_cross_built,"Exact module, host bus, driver and firmware must match"
+Inventek,eS-WiFi module,"inventek,eswifi; inventek,eswifi-uart",SPI;UART,common net_if manager,not_cross_built,Legacy coprocessor family; validate firmware/protocol revision
+Silicon Labs,SiWx91x wireless module,"silabs,siwx91x-wifi",SoC/module-specific,common net_if manager,not_cross_built,"Board, firmware, Kconfig and radio coexistence path require validation"
+Nordic,nRF7120 Wi-Fi device,"nordic,nrf7120-wifi",Board/module-specific,common net_if manager,not_cross_built,Candidate binding; verify availability in the pinned Zephyr 4.5.0 source before selection
+NXP,Other NXP Wi-Fi-capable module,"nxp,wifi",Board-specific,common net_if manager,not_cross_built,Generic binding path; choose a concrete module/board supported by the pinned tree
+Zephyr simulation,native_sim Wi-Fi,"zephyr,native-sim-wifi",host simulation,common net_if manager,not_run,Future host/simulation network integration
+Zephyr simulation,Wi-Fi hwsim,"zephyr,wifi-hwsim",simulated driver,common net_if manager,not_run,Requires compatible Zephyr simulation/test setup

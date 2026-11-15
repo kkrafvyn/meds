@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-10",
+  "board_projects": {
+    "MDP-MB01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-MB01_Controller\\KiCad\\MDP-MB01_revA1",
+    "MDP-PWR01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-PWR01_Replaceable_Power\\KiCad\\MDP-PWR01_revA2",
+    "MDP-MEA01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-MEA01_Measurement_Interface\\KiCad\\MDP-MEA01_revA0",
+    "MDP-UI01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-UI01_TFT_Adapter\\KiCad\\MDP-UI01_revA0",
+    "MDP-ALM01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-ALM01_Alarm_Driver\\KiCad\\MDP-ALM01_revA0",
+    "MDP-BAT01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-BAT01_Battery_Source_Selector\\KiCad\\MDP-BAT01_revA0",
+    "MDP-EN01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-EN01_Energy_Conditioner\\KiCad\\MDP-EN01_revA0",
+    "MDP-BMON01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-BMON01_Battery_Telemetry\\KiCad\\MDP-BMON01_revA0",
+    "MDP-P05-NIB01": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P05_Connected_Blood_Pressure_Monitor\\03_Electronics\\03_KiCad_Project\\MDP-P05-NIB01_revA0"
+  },
+  "firmware": "paused",
+  "battery_target_hours": 8,
+  "runtime_measured": false,
+  "supersedes_for_battery_integration": [
+    "MB01 A0",
+    "PWR01 A1"
+  ],
+  "read_first": "BATTERY_ARCHITECTURE.md"
+}

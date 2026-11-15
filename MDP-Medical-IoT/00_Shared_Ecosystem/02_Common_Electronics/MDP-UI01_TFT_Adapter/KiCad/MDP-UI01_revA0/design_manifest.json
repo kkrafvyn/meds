@@ -1,0 +1,485 @@
+{
+  "root_uuid": "54f1ea84-5b1c-4724-9659-7732a6ab65b6",
+  "parts": [
+    {
+      "ref": "J1",
+      "val": "MAIN IF-DISP v0.1 / GH14",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "3",
+          "NC",
+          "passive"
+        ],
+        [
+          "4",
+          "SPI_SCK",
+          "passive"
+        ],
+        [
+          "5",
+          "SPI_MOSI",
+          "passive"
+        ],
+        [
+          "6",
+          "SPI_MISO",
+          "passive"
+        ],
+        [
+          "7",
+          "LCD_CS_N",
+          "passive"
+        ],
+        [
+          "8",
+          "LCD_DC",
+          "passive"
+        ],
+        [
+          "9",
+          "LCD_RESET_N",
+          "passive"
+        ],
+        [
+          "10",
+          "BACKLIGHT_PWM",
+          "passive"
+        ],
+        [
+          "11",
+          "TOUCH_IRQ",
+          "passive"
+        ],
+        [
+          "12",
+          "GND",
+          "passive"
+        ],
+        [
+          "13",
+          "I2C_SDA",
+          "passive"
+        ],
+        [
+          "14",
+          "I2C_SCL",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "4": "SPI_SCK",
+        "5": "SPI_MOSI",
+        "6": "SPI_MISO",
+        "7": "LCD_CS_N",
+        "8": "LCD_DC",
+        "9": "LCD_RESET_N",
+        "10": "BACKLIGHT_PWM",
+        "11": "TOUCH_IRQ",
+        "12": "GND",
+        "13": "I2C_SDA",
+        "14": "I2C_SCL"
+      },
+      "sch": [
+        85,
+        90
+      ],
+      "pcb": [
+        70,
+        65
+      ],
+      "fp": "GH14",
+      "id": "9b511386-da9c-4405-815e-e1870c51e1d4"
+    },
+    {
+      "ref": "J2",
+      "val": "DFR0669 GDI M1 / CHECK FFC CONTACT ORIENTATION",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "BACKLIGHT_PWM",
+          "passive"
+        ],
+        [
+          "3",
+          "GND",
+          "passive"
+        ],
+        [
+          "4",
+          "DISP_SCK",
+          "passive"
+        ],
+        [
+          "5",
+          "DISP_MOSI",
+          "passive"
+        ],
+        [
+          "6",
+          "SPI_MISO",
+          "passive"
+        ],
+        [
+          "7",
+          "LCD_DC",
+          "passive"
+        ],
+        [
+          "8",
+          "LCD_RESET_N",
+          "passive"
+        ],
+        [
+          "9",
+          "LCD_CS_N",
+          "passive"
+        ],
+        [
+          "10",
+          "SD_CS_DISABLED",
+          "passive"
+        ],
+        [
+          "11",
+          "NC",
+          "passive"
+        ],
+        [
+          "12",
+          "NC",
+          "passive"
+        ],
+        [
+          "13",
+          "I2C_SCL",
+          "passive"
+        ],
+        [
+          "14",
+          "I2C_SDA",
+          "passive"
+        ],
+        [
+          "15",
+          "TOUCH_IRQ",
+          "passive"
+        ],
+        [
+          "16",
+          "NC",
+          "passive"
+        ],
+        [
+          "17",
+          "NC",
+          "passive"
+        ],
+        [
+          "18",
+          "NC",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "BACKLIGHT_PWM",
+        "3": "GND",
+        "4": "DISP_SCK",
+        "5": "DISP_MOSI",
+        "6": "SPI_MISO",
+        "7": "LCD_DC",
+        "8": "LCD_RESET_N",
+        "9": "LCD_CS_N",
+        "10": "SD_CS_DISABLED",
+        "13": "I2C_SCL",
+        "14": "I2C_SDA",
+        "15": "TOUCH_IRQ"
+      },
+      "sch": [
+        260,
+        90
+      ],
+      "pcb": [
+        95,
+        65
+      ],
+      "fp": "FPC18",
+      "id": "fde95f9f-4b5e-4aa3-8e24-4f55d0ac4c50"
+    },
+    {
+      "ref": "R1",
+      "val": "22 series clock / tune after measurement",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SPI_SCK",
+        "2": "DISP_SCK"
+      },
+      "sch": [
+        150,
+        185
+      ],
+      "pcb": [
+        80,
+        63
+      ],
+      "fp": "R_0805",
+      "id": "f998e7f5-108b-46cf-99a1-efe32740eb48"
+    },
+    {
+      "ref": "R2",
+      "val": "22 series MOSI / tune after measurement",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SPI_MOSI",
+        "2": "DISP_MOSI"
+      },
+      "sch": [
+        200,
+        185
+      ],
+      "pcb": [
+        80,
+        70
+      ],
+      "fp": "R_0805",
+      "id": "dbeef2d7-8589-4a14-9cfe-20d6a61ed5d9"
+    },
+    {
+      "ref": "R3",
+      "val": "47k hold onboard SD deselected",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "SD_CS_DISABLED"
+      },
+      "sch": [
+        260,
+        185
+      ],
+      "pcb": [
+        90,
+        75
+      ],
+      "fp": "R_0805",
+      "id": "d88e8648-5a83-45cc-a924-585e93731c5f"
+    },
+    {
+      "ref": "R4",
+      "val": "1k backlight default off",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BACKLIGHT_PWM",
+        "2": "GND"
+      },
+      "sch": [
+        310,
+        185
+      ],
+      "pcb": [
+        90,
+        80
+      ],
+      "fp": "R_0805",
+      "id": "ff88a57a-ab7e-4eb1-ac34-96f0ab4f88f9"
+    },
+    {
+      "ref": "C1",
+      "val": "10u 10V local supply / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        150,
+        230
+      ],
+      "pcb": [
+        82,
+        78
+      ],
+      "fp": "C_0805",
+      "id": "d32aea12-02a0-411e-a7d6-d20300236950"
+    },
+    {
+      "ref": "C2",
+      "val": "100n 10V local bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        200,
+        230
+      ],
+      "pcb": [
+        82,
+        83
+      ],
+      "fp": "C_0805",
+      "id": "335f06c5-6b16-4269-b049-f774a8548ffd"
+    },
+    {
+      "ref": "R5",
+      "val": "2.2k power LED series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "LED_A"
+      },
+      "sch": [
+        260,
+        230
+      ],
+      "pcb": [
+        90,
+        85
+      ],
+      "fp": "R_0805",
+      "id": "0ea07963-acb7-4044-b177-df65daf18e48"
+    },
+    {
+      "ref": "D1",
+      "val": "Green LED 0805",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        310,
+        230
+      ],
+      "pcb": [
+        96,
+        85
+      ],
+      "fp": "LED_0805",
+      "id": "cb38e9ca-7b5c-4de1-ae93-cf605ce7519c"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "BACKLIGHT_PWM": 2,
+    "DISP_MOSI": 3,
+    "DISP_SCK": 4,
+    "GND": 5,
+    "I2C_SCL": 6,
+    "I2C_SDA": 7,
+    "LCD_CS_N": 8,
+    "LCD_DC": 9,
+    "LCD_RESET_N": 10,
+    "LED_A": 11,
+    "SD_CS_DISABLED": 12,
+    "SPI_MISO": 13,
+    "SPI_MOSI": 14,
+    "SPI_SCK": 15,
+    "TOUCH_IRQ": 16
+  }
+}

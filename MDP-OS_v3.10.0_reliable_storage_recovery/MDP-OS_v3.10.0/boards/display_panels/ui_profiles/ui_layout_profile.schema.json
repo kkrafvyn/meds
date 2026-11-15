@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MDP-OS UI Layout Profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "profile_id",
+    "title",
+    "status",
+    "layout",
+    "zones",
+    "accessibility",
+    "validation_gates"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "profile_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "engineering_template_unvalidated",
+        "product_validation_in_progress",
+        "product_validated"
+      ]
+    },
+    "intended_use_note": {
+      "type": "string"
+    },
+    "layout": {
+      "type": "string"
+    },
+    "zones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "purpose",
+          "priority"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "string"
+          },
+          "persistent": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "waveform_channels": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "accessibility": {
+      "type": "object"
+    },
+    "validation_gates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,567 @@
+{
+  "root_uuid": "60cf76e9-6c35-4f68-93d5-e158f58bdaef",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "TI MAX3232EIDR SMD",
+      "pins": [
+        [
+          "1",
+          "C1+",
+          "passive"
+        ],
+        [
+          "2",
+          "V+",
+          "passive"
+        ],
+        [
+          "3",
+          "C1-",
+          "passive"
+        ],
+        [
+          "4",
+          "C2+",
+          "passive"
+        ],
+        [
+          "5",
+          "C2-",
+          "passive"
+        ],
+        [
+          "6",
+          "V-",
+          "passive"
+        ],
+        [
+          "7",
+          "T2OUT",
+          "passive"
+        ],
+        [
+          "8",
+          "R2IN",
+          "passive"
+        ],
+        [
+          "9",
+          "R2OUT",
+          "passive"
+        ],
+        [
+          "10",
+          "T2IN",
+          "passive"
+        ],
+        [
+          "11",
+          "T1IN",
+          "passive"
+        ],
+        [
+          "12",
+          "R1OUT",
+          "passive"
+        ],
+        [
+          "13",
+          "R1IN",
+          "passive"
+        ],
+        [
+          "14",
+          "T1OUT",
+          "passive"
+        ],
+        [
+          "15",
+          "GND",
+          "power_in"
+        ],
+        [
+          "16",
+          "VCC",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "CP1P",
+        "2": "VP",
+        "3": "CP1N",
+        "4": "CP2P",
+        "5": "CP2N",
+        "6": "VN",
+        "8": "GND",
+        "10": "GND",
+        "11": "MEAS_TX",
+        "12": "MEAS_RX",
+        "13": "OEM_TX_RS232",
+        "14": "OEM_RX_RS232",
+        "15": "GND",
+        "16": "+3V3"
+      },
+      "sch": [
+        180,
+        85
+      ],
+      "pcb": [
+        80,
+        70
+      ],
+      "fp": "SOIC16",
+      "id": "334e1a23-af3d-4c06-94e9-73b7200a6ea4"
+    },
+    {
+      "ref": "J1",
+      "val": "MAIN BOARD / IF-MEAS v0.1",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "power_out"
+        ],
+        [
+          "3",
+          "MEAS_TX",
+          "passive"
+        ],
+        [
+          "4",
+          "MEAS_RX",
+          "passive"
+        ],
+        [
+          "5",
+          "MODULE_OFF",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "MEAS_TX",
+        "4": "MEAS_RX",
+        "5": "MODULE_OFF"
+      },
+      "sch": [
+        70,
+        70
+      ],
+      "pcb": [
+        67,
+        65
+      ],
+      "fp": "GH5",
+      "id": "51b26017-8b7f-4d91-9034-18c234b2216c"
+    },
+    {
+      "ref": "J2",
+      "val": "MP01000 X2 HARNESS / only system side",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "OEM_TX_RS232",
+          "passive"
+        ],
+        [
+          "3",
+          "OEM_RX_RS232",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "OEM_TX_RS232",
+        "3": "OEM_RX_RS232"
+      },
+      "sch": [
+        295,
+        70
+      ],
+      "pcb": [
+        95,
+        65
+      ],
+      "fp": "GH3",
+      "id": "9c77c02a-c3d4-4c41-99df-98d98d0467ea"
+    },
+    {
+      "ref": "J3",
+      "val": "MP01000 X3 HARNESS / custom order GND VIN OFF",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "VIN_PROT",
+          "passive"
+        ],
+        [
+          "3",
+          "MP_POWERDOWN",
+          "passive"
+        ],
+        [
+          "4",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "VIN_PROT",
+        "3": "MP_POWERDOWN",
+        "4": "GND"
+      },
+      "sch": [
+        295,
+        120
+      ],
+      "pcb": [
+        95,
+        80
+      ],
+      "fp": "GH4",
+      "id": "88b38192-d95e-433b-938a-a54c2c47f1fb"
+    },
+    {
+      "ref": "J4",
+      "val": "POWER CARD VIN_PROT BRANCH",
+      "pins": [
+        [
+          "1",
+          "VIN_PROT",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        70,
+        125
+      ],
+      "pcb": [
+        67,
+        80
+      ],
+      "fp": "GH2",
+      "id": "611f48ec-9ab8-4c22-a11b-18ce55ce8dfc"
+    },
+    {
+      "ref": "C1",
+      "val": "100n 16V X7R pump",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "CP1P",
+        "2": "CP1N"
+      },
+      "sch": [
+        130,
+        160
+      ],
+      "pcb": [
+        74,
+        62
+      ],
+      "fp": "C_0805",
+      "id": "d92eef80-59de-4e3d-bcea-f054ecf72625"
+    },
+    {
+      "ref": "C2",
+      "val": "100n 16V X7R pump",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "CP2P",
+        "2": "CP2N"
+      },
+      "sch": [
+        180,
+        160
+      ],
+      "pcb": [
+        74,
+        72
+      ],
+      "fp": "C_0805",
+      "id": "da7a3b13-9273-4208-b0db-e008583187ec"
+    },
+    {
+      "ref": "C3",
+      "val": "100n 16V X7R reservoir",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VP",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        200
+      ],
+      "pcb": [
+        86,
+        62
+      ],
+      "fp": "C_0805",
+      "id": "ac92c8df-8e67-4ec5-8d8c-d4b2e1e0f1c8"
+    },
+    {
+      "ref": "C4",
+      "val": "100n 16V X7R reservoir",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VN",
+        "2": "GND"
+      },
+      "sch": [
+        180,
+        200
+      ],
+      "pcb": [
+        86,
+        72
+      ],
+      "fp": "C_0805",
+      "id": "9c186959-7f73-4836-8f81-e811304c456d"
+    },
+    {
+      "ref": "C5",
+      "val": "100n 10V bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        230,
+        160
+      ],
+      "pcb": [
+        80,
+        80
+      ],
+      "fp": "C_0805",
+      "id": "7d2789f8-8a26-4f38-bda1-6c76efa2be46"
+    },
+    {
+      "ref": "C6",
+      "val": "10u 25V module buffer / transient review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        295,
+        200
+      ],
+      "pcb": [
+        90,
+        85
+      ],
+      "fp": "C_0805",
+      "id": "db5bdf2a-67d3-42eb-8d20-5fabd6f47491"
+    },
+    {
+      "ref": "Q1",
+      "val": "2N7002 module OFF pull-down",
+      "pins": [
+        [
+          "1",
+          "G",
+          "input"
+        ],
+        [
+          "2",
+          "S",
+          "passive"
+        ],
+        [
+          "3",
+          "D",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OFF_GATE",
+        "2": "GND",
+        "3": "MP_POWERDOWN"
+      },
+      "sch": [
+        295,
+        250
+      ],
+      "pcb": [
+        86,
+        83
+      ],
+      "fp": "SOT-23",
+      "id": "1c6fd6b5-ce17-4046-83bb-e474e4090d51"
+    },
+    {
+      "ref": "R1",
+      "val": "100 gate series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MODULE_OFF",
+        "2": "OFF_GATE"
+      },
+      "sch": [
+        180,
+        250
+      ],
+      "pcb": [
+        80,
+        86
+      ],
+      "fp": "R_0805",
+      "id": "28417943-37dc-4b07-b4cd-6cce80d85637"
+    },
+    {
+      "ref": "R2",
+      "val": "100k default released",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OFF_GATE",
+        "2": "GND"
+      },
+      "sch": [
+        235,
+        250
+      ],
+      "pcb": [
+        85,
+        88
+      ],
+      "fp": "R_0805",
+      "id": "4b238044-c7c5-401a-8f99-6478e7d61882"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "CP1N": 2,
+    "CP1P": 3,
+    "CP2N": 4,
+    "CP2P": 5,
+    "GND": 6,
+    "MEAS_RX": 7,
+    "MEAS_TX": 8,
+    "MODULE_OFF": 9,
+    "MP_POWERDOWN": 10,
+    "OEM_RX_RS232": 11,
+    "OEM_TX_RS232": 12,
+    "OFF_GATE": 13,
+    "VIN_PROT": 14,
+    "VN": 15,
+    "VP": 16
+  }
+}

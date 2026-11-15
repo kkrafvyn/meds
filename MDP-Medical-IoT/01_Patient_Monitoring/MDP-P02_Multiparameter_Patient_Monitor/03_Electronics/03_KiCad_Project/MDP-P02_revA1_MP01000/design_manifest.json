@@ -1,0 +1,1261 @@
+{
+  "root_uuid": "19794778-d5b1-4098-9f0d-20b6064fccd3",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "ESP32-S3-DevKitC-1 N8R8 socket",
+      "pins": [
+        [
+          "1",
+          "3V3",
+          "power_out"
+        ],
+        [
+          "2",
+          "3V3",
+          "passive"
+        ],
+        [
+          "3",
+          "EN",
+          "bidirectional"
+        ],
+        [
+          "4",
+          "IO4",
+          "bidirectional"
+        ],
+        [
+          "5",
+          "IO5",
+          "bidirectional"
+        ],
+        [
+          "6",
+          "IO6",
+          "bidirectional"
+        ],
+        [
+          "7",
+          "IO7",
+          "bidirectional"
+        ],
+        [
+          "8",
+          "IO15",
+          "bidirectional"
+        ],
+        [
+          "9",
+          "IO16",
+          "bidirectional"
+        ],
+        [
+          "10",
+          "IO17",
+          "bidirectional"
+        ],
+        [
+          "11",
+          "IO18",
+          "bidirectional"
+        ],
+        [
+          "12",
+          "IO8",
+          "bidirectional"
+        ],
+        [
+          "13",
+          "IO3",
+          "bidirectional"
+        ],
+        [
+          "14",
+          "IO46",
+          "bidirectional"
+        ],
+        [
+          "15",
+          "IO9",
+          "bidirectional"
+        ],
+        [
+          "16",
+          "IO10",
+          "bidirectional"
+        ],
+        [
+          "17",
+          "IO11",
+          "bidirectional"
+        ],
+        [
+          "18",
+          "IO12",
+          "bidirectional"
+        ],
+        [
+          "19",
+          "IO13",
+          "bidirectional"
+        ],
+        [
+          "20",
+          "IO14",
+          "bidirectional"
+        ],
+        [
+          "21",
+          "5V",
+          "bidirectional"
+        ],
+        [
+          "22",
+          "GND",
+          "power_in"
+        ],
+        [
+          "23",
+          "GND",
+          "power_in"
+        ],
+        [
+          "24",
+          "IO43",
+          "bidirectional"
+        ],
+        [
+          "25",
+          "IO44",
+          "bidirectional"
+        ],
+        [
+          "26",
+          "IO1",
+          "bidirectional"
+        ],
+        [
+          "27",
+          "IO2",
+          "bidirectional"
+        ],
+        [
+          "28",
+          "IO42",
+          "bidirectional"
+        ],
+        [
+          "29",
+          "IO41",
+          "bidirectional"
+        ],
+        [
+          "30",
+          "IO40",
+          "bidirectional"
+        ],
+        [
+          "31",
+          "IO39",
+          "bidirectional"
+        ],
+        [
+          "32",
+          "IO38",
+          "bidirectional"
+        ],
+        [
+          "33",
+          "IO37",
+          "bidirectional"
+        ],
+        [
+          "34",
+          "IO36",
+          "bidirectional"
+        ],
+        [
+          "35",
+          "IO35",
+          "bidirectional"
+        ],
+        [
+          "36",
+          "IO0",
+          "bidirectional"
+        ],
+        [
+          "37",
+          "IO45",
+          "bidirectional"
+        ],
+        [
+          "38",
+          "IO48",
+          "bidirectional"
+        ],
+        [
+          "39",
+          "IO47",
+          "bidirectional"
+        ],
+        [
+          "40",
+          "IO21",
+          "bidirectional"
+        ],
+        [
+          "41",
+          "IO20",
+          "bidirectional"
+        ],
+        [
+          "42",
+          "IO19",
+          "bidirectional"
+        ],
+        [
+          "43",
+          "GND",
+          "power_in"
+        ],
+        [
+          "44",
+          "GND",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "+3V3",
+        "3": "EN_N",
+        "8": "WDI",
+        "9": "ALARM_ON",
+        "10": "HOST_TX",
+        "11": "HOST_RX",
+        "16": "SD_CS_N",
+        "17": "SPI_MOSI",
+        "18": "SPI_SCK",
+        "19": "SPI_MISO",
+        "22": "GND",
+        "23": "GND",
+        "28": "MODULE_OFF",
+        "29": "TFT_RESET_N",
+        "30": "TFT_DC",
+        "31": "TFT_CS_N",
+        "40": "STATUS_LED",
+        "43": "GND",
+        "44": "GND"
+      },
+      "sch": [
+        70,
+        75
+      ],
+      "pcb": [
+        66,
+        35
+      ],
+      "fp": "ESP32S3_Socket",
+      "id": "2e8c3f7b-2dde-4e7b-87dd-0a7d6cdf88bf"
+    },
+    {
+      "ref": "U2",
+      "val": "TI MAX3232EIDR 3V3 RS232",
+      "pins": [
+        [
+          "1",
+          "C1+",
+          "passive"
+        ],
+        [
+          "2",
+          "V+",
+          "passive"
+        ],
+        [
+          "3",
+          "C1-",
+          "passive"
+        ],
+        [
+          "4",
+          "C2+",
+          "passive"
+        ],
+        [
+          "5",
+          "C2-",
+          "passive"
+        ],
+        [
+          "6",
+          "V-",
+          "passive"
+        ],
+        [
+          "7",
+          "T2OUT",
+          "passive"
+        ],
+        [
+          "8",
+          "R2IN",
+          "passive"
+        ],
+        [
+          "9",
+          "R2OUT",
+          "passive"
+        ],
+        [
+          "10",
+          "T2IN",
+          "passive"
+        ],
+        [
+          "11",
+          "T1IN",
+          "passive"
+        ],
+        [
+          "12",
+          "R1OUT",
+          "passive"
+        ],
+        [
+          "13",
+          "R1IN",
+          "passive"
+        ],
+        [
+          "14",
+          "T1OUT",
+          "passive"
+        ],
+        [
+          "15",
+          "GND",
+          "power_in"
+        ],
+        [
+          "16",
+          "VCC",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "CP1P",
+        "2": "VP",
+        "3": "CP1N",
+        "4": "CP2P",
+        "5": "CP2N",
+        "6": "VN",
+        "8": "GND",
+        "10": "GND",
+        "11": "HOST_TX",
+        "12": "HOST_RX",
+        "13": "MP_TX_RS232",
+        "14": "MP_RX_RS232",
+        "15": "GND",
+        "16": "+3V3"
+      },
+      "sch": [
+        165,
+        75
+      ],
+      "pcb": [
+        115,
+        60
+      ],
+      "fp": "SOIC16",
+      "id": "d0a17484-e373-4c7c-b66b-a6e88b2dc8a2"
+    },
+    {
+      "ref": "J1",
+      "val": "MP01000 X2 HOST HARNESS / verify cable orientation",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "NC",
+          "passive"
+        ],
+        [
+          "4",
+          "MP_TX_RS232",
+          "passive"
+        ],
+        [
+          "5",
+          "NC",
+          "passive"
+        ],
+        [
+          "6",
+          "MP_RX_RS232",
+          "passive"
+        ],
+        [
+          "7",
+          "NC",
+          "passive"
+        ],
+        [
+          "8",
+          "NC",
+          "passive"
+        ],
+        [
+          "9",
+          "GND",
+          "passive"
+        ],
+        [
+          "10",
+          "GND",
+          "passive"
+        ],
+        [
+          "11",
+          "NC",
+          "passive"
+        ],
+        [
+          "12",
+          "NC",
+          "passive"
+        ],
+        [
+          "13",
+          "NC",
+          "passive"
+        ],
+        [
+          "14",
+          "NC",
+          "passive"
+        ],
+        [
+          "15",
+          "NC",
+          "passive"
+        ],
+        [
+          "16",
+          "NC",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "4": "MP_TX_RS232",
+        "6": "MP_RX_RS232",
+        "9": "GND",
+        "10": "GND"
+      },
+      "sch": [
+        250,
+        75
+      ],
+      "pcb": [
+        150,
+        40
+      ],
+      "fp": "Header_16",
+      "id": "7dc72476-6564-4344-9a90-fe162ee8489d"
+    },
+    {
+      "ref": "J2",
+      "val": "MP01000 X3 POWER HARNESS",
+      "pins": [
+        [
+          "1",
+          "MODULE_VIN",
+          "passive"
+        ],
+        [
+          "2",
+          "MP_POWERDOWN",
+          "passive"
+        ],
+        [
+          "3",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MODULE_VIN",
+        "2": "MP_POWERDOWN",
+        "3": "GND"
+      },
+      "sch": [
+        330,
+        70
+      ],
+      "pcb": [
+        145,
+        90
+      ],
+      "fp": "Header_3",
+      "id": "5428bbc5-9fea-4e9e-be5e-d484a6a16254"
+    },
+    {
+      "ref": "J3",
+      "val": "MODULE INPUT / nominal 12V regulated bench supply",
+      "pins": [
+        [
+          "1",
+          "VIN_RAW",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_RAW",
+        "2": "GND"
+      },
+      "sch": [
+        330,
+        35
+      ],
+      "pcb": [
+        145,
+        78
+      ],
+      "fp": "Header_2",
+      "id": "aedf5a6f-0fe8-4ab0-ad74-9c6165db276c"
+    },
+    {
+      "ref": "F1",
+      "val": "PTC 0.5A hold preliminary",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_RAW",
+        "2": "VIN_FUSED"
+      },
+      "sch": [
+        280,
+        160
+      ],
+      "pcb": [
+        135,
+        78
+      ],
+      "fp": "Fuse1812",
+      "id": "89904a55-2208-4974-a85b-18b7867a1168"
+    },
+    {
+      "ref": "D1",
+      "val": "SS34 / 3A 40V reverse polarity candidate",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MODULE_VIN",
+        "2": "VIN_FUSED"
+      },
+      "sch": [
+        330,
+        160
+      ],
+      "pcb": [
+        135,
+        88
+      ],
+      "fp": "D_SMA",
+      "id": "5459132c-7eaf-4e80-91b9-be357a90fcb4"
+    },
+    {
+      "ref": "C1",
+      "val": "100n 16V X7R",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "CP1P",
+        "2": "CP1N"
+      },
+      "sch": [
+        130,
+        160
+      ],
+      "pcb": [
+        107,
+        52
+      ],
+      "fp": "C_0805",
+      "id": "f3410bf6-88a6-4628-952b-3badc83663ca"
+    },
+    {
+      "ref": "C2",
+      "val": "100n 16V X7R",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "CP2P",
+        "2": "CP2N"
+      },
+      "sch": [
+        175,
+        160
+      ],
+      "pcb": [
+        107,
+        62
+      ],
+      "fp": "C_0805",
+      "id": "46bb79a9-48c4-49c4-85ba-da246ea50f15"
+    },
+    {
+      "ref": "C3",
+      "val": "100n 16V X7R",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VP",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        190
+      ],
+      "pcb": [
+        123,
+        52
+      ],
+      "fp": "C_0805",
+      "id": "bde0debb-2c69-44c8-8e33-4638f76a27db"
+    },
+    {
+      "ref": "C4",
+      "val": "100n 16V X7R",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VN",
+        "2": "GND"
+      },
+      "sch": [
+        175,
+        190
+      ],
+      "pcb": [
+        123,
+        62
+      ],
+      "fp": "C_0805",
+      "id": "33e15938-855e-42e4-9805-037e9d93b86b"
+    },
+    {
+      "ref": "C5",
+      "val": "100n 16V X7R",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        220,
+        160
+      ],
+      "pcb": [
+        115,
+        72
+      ],
+      "fp": "C_0805",
+      "id": "58a47232-36c7-4d94-8904-90f0a6597ec7"
+    },
+    {
+      "ref": "C6",
+      "val": "10u 25V X7R input buffer / bias derating review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MODULE_VIN",
+        "2": "GND"
+      },
+      "sch": [
+        330,
+        195
+      ],
+      "pcb": [
+        141,
+        98
+      ],
+      "fp": "C_0805",
+      "id": "dfa5a116-72c1-49e3-ae67-09e9c0371b83"
+    },
+    {
+      "ref": "Q1",
+      "val": "2N7002 module power-down pull-low",
+      "pins": [
+        [
+          "1",
+          "G",
+          "input"
+        ],
+        [
+          "2",
+          "S",
+          "passive"
+        ],
+        [
+          "3",
+          "D",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OFF_GATE",
+        "2": "GND",
+        "3": "MP_POWERDOWN"
+      },
+      "sch": [
+        280,
+        220
+      ],
+      "pcb": [
+        131,
+        98
+      ],
+      "fp": "SOT-23",
+      "id": "5b1707ae-3b19-4234-b9cd-334c64f554c1"
+    },
+    {
+      "ref": "R1",
+      "val": "100 gate series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MODULE_OFF",
+        "2": "OFF_GATE"
+      },
+      "sch": [
+        230,
+        220
+      ],
+      "pcb": [
+        123,
+        95
+      ],
+      "fp": "R_0805",
+      "id": "0227afc8-840b-41e9-8c69-ea91d3f50782"
+    },
+    {
+      "ref": "R2",
+      "val": "100k default gate low",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OFF_GATE",
+        "2": "GND"
+      },
+      "sch": [
+        280,
+        250
+      ],
+      "pcb": [
+        123,
+        101
+      ],
+      "fp": "R_0805",
+      "id": "5435992e-3def-4720-8f3e-d450a9ba651c"
+    },
+    {
+      "ref": "J4",
+      "val": "SPI DISPLAY / connector order is project-defined",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SPI_SCK",
+          "passive"
+        ],
+        [
+          "4",
+          "SPI_MOSI",
+          "passive"
+        ],
+        [
+          "5",
+          "TFT_CS_N",
+          "passive"
+        ],
+        [
+          "6",
+          "TFT_DC",
+          "passive"
+        ],
+        [
+          "7",
+          "TFT_RESET_N",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SPI_SCK",
+        "4": "SPI_MOSI",
+        "5": "TFT_CS_N",
+        "6": "TFT_DC",
+        "7": "TFT_RESET_N"
+      },
+      "sch": [
+        70,
+        165
+      ],
+      "pcb": [
+        100,
+        90
+      ],
+      "fp": "Header_7",
+      "id": "aa26adb2-ddbf-4371-ac90-f47ecf932a75"
+    },
+    {
+      "ref": "J5",
+      "val": "SPI STORAGE / module selection pending",
+      "pins": [
+        [
+          "1",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "SPI_SCK",
+          "passive"
+        ],
+        [
+          "4",
+          "SPI_MOSI",
+          "passive"
+        ],
+        [
+          "5",
+          "SPI_MISO",
+          "passive"
+        ],
+        [
+          "6",
+          "SD_CS_N",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "SPI_SCK",
+        "4": "SPI_MOSI",
+        "5": "SPI_MISO",
+        "6": "SD_CS_N"
+      },
+      "sch": [
+        70,
+        220
+      ],
+      "pcb": [
+        115,
+        90
+      ],
+      "fp": "Header_6",
+      "id": "d49edaa0-f227-4a89-bf7b-44d0d61afa08"
+    },
+    {
+      "ref": "U3",
+      "val": "TPS3828-33DBVR reset watchdog",
+      "pins": [
+        [
+          "1",
+          "RESET_N",
+          "open_collector"
+        ],
+        [
+          "2",
+          "GND",
+          "power_in"
+        ],
+        [
+          "3",
+          "MR_N",
+          "input"
+        ],
+        [
+          "4",
+          "WDI",
+          "input"
+        ],
+        [
+          "5",
+          "VDD",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "EN_N",
+        "2": "GND",
+        "3": "MR_N",
+        "4": "WDI",
+        "5": "+3V3"
+      },
+      "sch": [
+        370,
+        110
+      ],
+      "pcb": [
+        100,
+        70
+      ],
+      "fp": "SOT-23-5",
+      "id": "38e6fe95-75bc-4db8-ab86-889d9e03db56"
+    },
+    {
+      "ref": "R3",
+      "val": "10k reset pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "EN_N"
+      },
+      "sch": [
+        365,
+        165
+      ],
+      "pcb": [
+        95,
+        63
+      ],
+      "fp": "R_0805",
+      "id": "c2544952-805a-4831-b5fe-f0f0a116e2c8"
+    },
+    {
+      "ref": "R4",
+      "val": "10k MR pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "MR_N"
+      },
+      "sch": [
+        365,
+        195
+      ],
+      "pcb": [
+        101,
+        80
+      ],
+      "fp": "R_0805",
+      "id": "2fe24e5b-383f-40bf-9a8f-1d99daf003da"
+    },
+    {
+      "ref": "R5",
+      "val": "100k WDI pulldown",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "WDI",
+        "2": "GND"
+      },
+      "sch": [
+        365,
+        225
+      ],
+      "pcb": [
+        95,
+        80
+      ],
+      "fp": "R_0805",
+      "id": "d068eeaa-423c-4eca-8038-7518d2ed1ab8"
+    },
+    {
+      "ref": "C7",
+      "val": "100n watchdog bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        220,
+        190
+      ],
+      "pcb": [
+        106,
+        70
+      ],
+      "fp": "C_0805",
+      "id": "f15af663-797b-48d5-9259-81ef83563b44"
+    },
+    {
+      "ref": "J6",
+      "val": "Reset jumper",
+      "pins": [
+        [
+          "1",
+          "MR_N",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MR_N",
+        "2": "GND"
+      },
+      "sch": [
+        365,
+        250
+      ],
+      "pcb": [
+        95,
+        95
+      ],
+      "fp": "Header_2",
+      "id": "d6ecd5f4-b4fc-4f85-ba0c-ed1df97fde03"
+    },
+    {
+      "ref": "J7",
+      "val": "ALARM DRIVER INTERFACE / not independent fallback",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "ALARM_ON",
+          "passive"
+        ],
+        [
+          "3",
+          "STATUS_LED",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "ALARM_ON",
+        "3": "STATUS_LED"
+      },
+      "sch": [
+        220,
+        245
+      ],
+      "pcb": [
+        130,
+        35
+      ],
+      "fp": "Header_3",
+      "id": "8b5e07b3-9e6d-4cb4-9de9-f69ce2d0b065"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "ALARM_ON": 2,
+    "CP1N": 3,
+    "CP1P": 4,
+    "CP2N": 5,
+    "CP2P": 6,
+    "EN_N": 7,
+    "GND": 8,
+    "HOST_RX": 9,
+    "HOST_TX": 10,
+    "MODULE_OFF": 11,
+    "MODULE_VIN": 12,
+    "MP_POWERDOWN": 13,
+    "MP_RX_RS232": 14,
+    "MP_TX_RS232": 15,
+    "MR_N": 16,
+    "OFF_GATE": 17,
+    "SD_CS_N": 18,
+    "SPI_MISO": 19,
+    "SPI_MOSI": 20,
+    "SPI_SCK": 21,
+    "STATUS_LED": 22,
+    "TFT_CS_N": 23,
+    "TFT_DC": 24,
+    "TFT_RESET_N": 25,
+    "VIN_FUSED": 26,
+    "VIN_RAW": 27,
+    "VN": 28,
+    "VP": 29,
+    "WDI": 30
+  }
+}

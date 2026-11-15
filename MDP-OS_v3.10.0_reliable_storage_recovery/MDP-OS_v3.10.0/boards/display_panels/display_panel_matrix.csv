@@ -1,0 +1,13 @@
+panel_id,panel_name,zephyr_compatible,interface,resolution,pixel_format,touch,shield_or_example,support_state,notes
+ssd1306_128x64,SSD1306 OLED 128x64,"solomon,ssd1306",I2C,128x64,MONO01,none,ssd1306_128x64,upstream_shield_example,Generic Zephyr SSD1306 shield; board needs Arduino connector and I2C alias
+sh1106_128x64,SH1106 OLED 128x64,"sinowealth,sh1106",I2C,128x64,MONO01,none,sh1106_128x64,upstream_shield_example,Generic Zephyr shield profile
+ssd1327_128x128,SSD1327 OLED,"solomon,ssd1327",I2C or MIPI-DBI,128x128,L8,none,,upstream_binding_only,"Exact bus node, panel geometry and overlay required"
+st7735r_128x160,ST7735R TFT,"sitronix,st7735r",MIPI-DBI,128x160,RGB565,none,,upstream_binding_only,"Panel initialization, offsets and color order are module-specific"
+st7789v_240x320,ST7789V TFT,"sitronix,st7789v",MIPI-DBI,240x320,RGB565,none,,upstream_binding_only,"Exact module resolution, offsets and pinctrl required"
+ili9341_320x240,ILI9341 TFT,"ilitek,ili9341",MIPI-DBI,320x240,RGB565,FT6206 or none,adafruit_2_8_tft_touch_v2,upstream_shield_example,Zephyr shield reference supported on nRF52840 DK and other compatible Arduino-header boards
+ili9488_320x480,ILI9488 TFT,"ilitek,ili9488",MIPI-DBI,320x480,RGB565,none,,upstream_binding_only,Exact module wiring and controller settings required
+st7796s_320x480,ST7796S TFT,"sitronix,st7796s",MIPI-DBI,320x480,RGB565,none,,upstream_binding_only,Exact module wiring and controller settings required
+rm67162_480x480,RM67162 AMOLED,"raydium,rm67162",MIPI-DSI,480x480,RGB888,varies,,upstream_binding_only,"Requires DSI host controller, PHY, lanes and board timing"
+st7701_custom,ST7701 LCD,"sitronix,st7701",MIPI-DSI,panel_specific,RGB888,varies,,upstream_binding_only,"Requires DSI host, panel timings and exact module data"
+it8951_epaper,IT8951 e-paper controller,"ite,it8951",SPI,panel_specific,L8,none,,upstream_binding_only,Requires exact e-paper panel and waveform/LUT support
+custom,Custom display,board_specific,varies,varies,varies,varies,,custom_driver_required,No automatic overlay or support assertion

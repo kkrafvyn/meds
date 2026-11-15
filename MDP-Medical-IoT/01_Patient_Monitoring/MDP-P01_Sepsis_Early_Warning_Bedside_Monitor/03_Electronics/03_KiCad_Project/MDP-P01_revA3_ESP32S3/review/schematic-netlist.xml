@@ -1,0 +1,1465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\ponk3\Desktop\meds\MDP-Medical-IoT\01_Patient_Monitoring\MDP-P01_Sepsis_Early_Warning_Bedside_Monitor\03_Electronics\03_KiCad_Project\MDP-P01_revA3_ESP32S3\MDP-P01.kicad_sch</source>
+    <date>2026-11-09T09:39:38</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>MDP-P01.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n ADC filter</value>
+      <footprint>MDP_P01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_C1" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5eb944cd-60d7-45b6-ae84-82a6ed88627c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u 10V X5R</value>
+      <footprint>MDP_P01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_C2" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66f3ba7e-5e81-4d66-9438-db43262720a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n 10V X7R</value>
+      <footprint>MDP_P01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_C3" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d2fc274-dd85-4804-a535-a7d7905ff6e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n watchdog bypass</value>
+      <footprint>MDP_P01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_C4" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54614e51-f36f-4d45-b531-87cce608da6a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>Red LED 0805</value>
+      <footprint>MDP_P01:LED_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:LED_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_D1" description="Light emitting diode"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9070ab67-139e-43d6-a5ed-a776b948901b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>PPG module / MAX30102 candidate</value>
+      <footprint>MDP_P01:Header_5</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J1" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbf361a5-a972-41d9-ae31-4339cb1684e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Temperature / MLX90614 Bxx candidate</value>
+      <footprint>MDP_P01:Header_4</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J2" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d1080d8-b92d-4988-b84b-c55c74bbdf84</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Respiration / ADXL355 module</value>
+      <footprint>MDP_P01:Header_5</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J3" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9b9e760a-e3ca-4d54-83b6-4ffc62776a3d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>ECG MODULE / SIMULATOR ONLY</value>
+      <footprint>MDP_P01:Header_6</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J4" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c494497f-8f72-41e3-989c-72a150d71dba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>Optional BMP390 module</value>
+      <footprint>MDP_P01:Header_4</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J5" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02ef3e56-46bf-45d3-9c7b-f698939af094</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>SPI TFT 3V3 logic, low power</value>
+      <footprint>MDP_P01:Header_7</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J6" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0108847c-ae1c-44ac-a86c-58c5d682b3ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>microSD breakout 3V3 native</value>
+      <footprint>MDP_P01:Header_6</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J7" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e0be46f-67e0-4e4a-94b9-84d3a86cb3b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>UART expansion 3V3 logic</value>
+      <footprint>MDP_P01:Header_4</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J8" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51ba29ff-eeb2-4991-a6e8-73694ab72dcd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>Active piezo 3V3 external &lt;=20mA</value>
+      <footprint>MDP_P01:Header_2</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J9" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a232cfed-ee02-4d6f-80e8-47826015d376</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>AUX ADC / simulator</value>
+      <footprint>MDP_P01:Header_2</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J10" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51fabacd-739c-4827-b308-545de8bf8e91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>Manual reset jumper</value>
+      <footprint>MDP_P01:Header_2</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:Header_2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_J11" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2a90714-c989-492f-963a-de1cf5488fb2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>2N7002 candidate G/S/D</value>
+      <footprint>MDP_P01:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_Q1" description="N-MOSFET transistor, gate/source/drain"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bc1d82e-c5b7-4a18-8e49-7d430282c95c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>4.7k SDA pullup</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R1" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51d0ef77-8066-482a-a50a-d18dbf5a11e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>4.7k SCL pullup</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R2" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4f8d255-1c7b-4109-a852-20d5a3b9f55c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>1k ADC series</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R3" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b9eefd0-676c-4630-aea9-c1fa252070b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k reset pullup</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R4" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbeea152-4291-47c5-a253-c453f35dae95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k MR pullup</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R5" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0045e66c-122a-49ec-a3fa-dcc7afc8cedd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100k WDI pulldown</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R6" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f173a406-fe0b-4ec0-965c-74819bb4df92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>100 gate series</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R7" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c6cd57c-3e18-4d21-baeb-f465d9c98ec1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>100k gate pulldown</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R8" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d14bc1f3-04ae-4aba-8162-369058c8b5bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>1k LED series</value>
+      <footprint>MDP_P01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_R9" description="Resistor"/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b20266c-45eb-440b-9ec5-89d1078467e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-S3-DevKitC-1 N8R8 / socket</value>
+      <footprint>MDP_P01:ESP32S3_DevKitC_Socket</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:ESP32S3_DevKitC_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_U1" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>167d1c5f-697e-4257-a257-9468765e674c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS3828-33DBVR watchdog</value>
+      <footprint>MDP_P01:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">MDP_P01:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_P01" part="Part_U2" description=""/>
+      <property name="Sheetname" value="MDP-P01"/>
+      <property name="Sheetfile" value="MDP-P01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44ca132b-df63-48d9-a62a-43e36374c6fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="MDP_P01" part="Part_C1">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_C2">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_C3">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_C4">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_P01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_D1">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint">MDP_P01:LED_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">PPG module / MAX30102 candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SDA0" type="passive"/>
+        <pin num="4" name="SCL0" type="passive"/>
+        <pin num="5" name="PPG_INT_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J10">
+      <fields>
+        <field name="Reference">J10</field>
+        <field name="Value">AUX ADC / simulator</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="AUX_ADC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J11">
+      <fields>
+        <field name="Reference">J11</field>
+        <field name="Value">Manual reset jumper</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MR_N" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">Temperature / MLX90614 Bxx candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SDA0" type="passive"/>
+        <pin num="4" name="SCL0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">Respiration / ADXL355 module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SDA0" type="passive"/>
+        <pin num="4" name="SCL0" type="passive"/>
+        <pin num="5" name="MOTION_INT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">ECG MODULE / SIMULATOR ONLY</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="ECG_IN" type="passive"/>
+        <pin num="4" name="ECG_LO_P" type="passive"/>
+        <pin num="5" name="ECG_LO_N" type="passive"/>
+        <pin num="6" name="ECG_SDN_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J5">
+      <fields>
+        <field name="Reference">J5</field>
+        <field name="Value">Optional BMP390 module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SDA0" type="passive"/>
+        <pin num="4" name="SCL0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J6">
+      <fields>
+        <field name="Reference">J6</field>
+        <field name="Value">SPI TFT 3V3 logic, low power</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SPI_SCK" type="passive"/>
+        <pin num="4" name="SPI_MOSI" type="passive"/>
+        <pin num="5" name="TFT_CS_N" type="passive"/>
+        <pin num="6" name="TFT_DC" type="passive"/>
+        <pin num="7" name="TFT_RESET_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J7">
+      <fields>
+        <field name="Reference">J7</field>
+        <field name="Value">microSD breakout 3V3 native</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SPI_SCK" type="passive"/>
+        <pin num="4" name="SPI_MOSI" type="passive"/>
+        <pin num="5" name="SD_MISO" type="passive"/>
+        <pin num="6" name="SD_CS_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J8">
+      <fields>
+        <field name="Reference">J8</field>
+        <field name="Value">UART expansion 3V3 logic</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="UART_TX" type="passive"/>
+        <pin num="4" name="UART_RX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_J9">
+      <fields>
+        <field name="Reference">J9</field>
+        <field name="Value">Active piezo 3V3 external &lt;=20mA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+3V3" type="passive"/>
+        <pin num="2" name="BUZZ_LOW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_Q1">
+      <description>N-MOSFET transistor, gate/source/drain</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NMOS_GSD</field>
+        <field name="Footprint">MDP_P01:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description">N-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R1">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R2">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R3">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R4">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R5">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R6">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R7">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R8">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_R9">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_P01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">ESP32-S3-DevKitC-1 N8R8 / socket</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="power_out"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="EN" type="bidirectional"/>
+        <pin num="4" name="IO4" type="bidirectional"/>
+        <pin num="5" name="IO5" type="bidirectional"/>
+        <pin num="6" name="IO6" type="bidirectional"/>
+        <pin num="7" name="IO7" type="bidirectional"/>
+        <pin num="8" name="IO15" type="bidirectional"/>
+        <pin num="9" name="IO16" type="bidirectional"/>
+        <pin num="10" name="IO17" type="bidirectional"/>
+        <pin num="11" name="IO18" type="bidirectional"/>
+        <pin num="12" name="IO8" type="bidirectional"/>
+        <pin num="13" name="IO3" type="bidirectional"/>
+        <pin num="14" name="IO46" type="bidirectional"/>
+        <pin num="15" name="IO9" type="bidirectional"/>
+        <pin num="16" name="IO10" type="bidirectional"/>
+        <pin num="17" name="IO11" type="bidirectional"/>
+        <pin num="18" name="IO12" type="bidirectional"/>
+        <pin num="19" name="IO13" type="bidirectional"/>
+        <pin num="20" name="IO14" type="bidirectional"/>
+        <pin num="21" name="5V" type="bidirectional"/>
+        <pin num="22" name="GND" type="power_in"/>
+        <pin num="23" name="GND" type="power_in"/>
+        <pin num="24" name="IO43" type="bidirectional"/>
+        <pin num="25" name="IO44" type="bidirectional"/>
+        <pin num="26" name="IO1" type="bidirectional"/>
+        <pin num="27" name="IO2" type="bidirectional"/>
+        <pin num="28" name="IO42" type="bidirectional"/>
+        <pin num="29" name="IO41" type="bidirectional"/>
+        <pin num="30" name="IO40" type="bidirectional"/>
+        <pin num="31" name="IO39" type="bidirectional"/>
+        <pin num="32" name="IO38" type="bidirectional"/>
+        <pin num="33" name="IO37" type="bidirectional"/>
+        <pin num="34" name="IO36" type="bidirectional"/>
+        <pin num="35" name="IO35" type="bidirectional"/>
+        <pin num="36" name="IO0" type="bidirectional"/>
+        <pin num="37" name="IO45" type="bidirectional"/>
+        <pin num="38" name="IO48" type="bidirectional"/>
+        <pin num="39" name="IO47" type="bidirectional"/>
+        <pin num="40" name="IO21" type="bidirectional"/>
+        <pin num="41" name="IO20" type="bidirectional"/>
+        <pin num="42" name="IO19" type="bidirectional"/>
+        <pin num="43" name="GND" type="power_in"/>
+        <pin num="44" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_P01" part="Part_U2">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">TPS3828-33DBVR watchdog</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET_N" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR_N" type="input"/>
+        <pin num="4" name="WDI" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="MDP_P01">
+      <uri>${KIPRJMOD}/MDP_P01.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="+3V3_1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="3V3_1" pintype="power_out"/>
+      <node ref="U1" pin="2" pinfunction="3V3_2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+    </net>
+    <net code="2" name="/ALARM_LED" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="IO21_40" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="/ALARM_PWM" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="IO16_9" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/AUX_ADC" class="Default">
+      <node ref="J10" pin="2" pinfunction="AUX_ADC_2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="IO5_5" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="/BUZZ_GATE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/BUZZ_LOW" class="Default">
+      <node ref="J9" pin="2" pinfunction="BUZZ_LOW_2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="7" name="/ECG_ADC" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="IO4_4" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/ECG_IN" class="Default">
+      <node ref="J4" pin="3" pinfunction="ECG_IN_3" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/ECG_LO_N" class="Default">
+      <node ref="J4" pin="5" pinfunction="ECG_LO_N_5" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IO7_7" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/ECG_LO_P" class="Default">
+      <node ref="J4" pin="4" pinfunction="ECG_LO_P_4" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IO6_6" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/ECG_SDN_N" class="Default">
+      <node ref="J4" pin="6" pinfunction="ECG_SDN_N_6" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="IO8_12" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/EN_N" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="EN_3" pintype="bidirectional"/>
+      <node ref="U2" pin="1" pinfunction="RESET_N_1" pintype="open_collector"/>
+    </net>
+    <net code="13" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J10" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J11" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="GND_22" pintype="power_in"/>
+      <node ref="U1" pin="23" pinfunction="GND_23" pintype="power_in"/>
+      <node ref="U1" pin="43" pinfunction="GND_43" pintype="power_in"/>
+      <node ref="U1" pin="44" pinfunction="GND_44" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="14" name="/LED_A" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="15" name="/MOTION_INT" class="Default">
+      <node ref="J3" pin="5" pinfunction="MOTION_INT_5" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="IO9_15" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/MR_N" class="Default">
+      <node ref="J11" pin="1" pinfunction="MR_N_1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="MR_N_3" pintype="input"/>
+    </net>
+    <net code="17" name="/PPG_INT_N" class="Default">
+      <node ref="J1" pin="5" pinfunction="PPG_INT_N_5" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="IO14_20" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/SCL0" class="Default">
+      <node ref="J1" pin="4" pinfunction="SCL0_4" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="SCL0_4" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="SCL0_4" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="SCL0_4" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="IO2_27" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/SDA0" class="Default">
+      <node ref="J1" pin="3" pinfunction="SDA0_3" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="SDA0_3" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="SDA0_3" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="SDA0_3" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="IO1_26" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/SD_CS_N" class="Default">
+      <node ref="J7" pin="6" pinfunction="SD_CS_N_6" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="IO10_16" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/SD_MISO" class="Default">
+      <node ref="J7" pin="5" pinfunction="SD_MISO_5" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="IO13_19" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/SPI_MOSI" class="Default">
+      <node ref="J6" pin="4" pinfunction="SPI_MOSI_4" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="SPI_MOSI_4" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="IO11_17" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/SPI_SCK" class="Default">
+      <node ref="J6" pin="3" pinfunction="SPI_SCK_3" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="SPI_SCK_3" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="IO12_18" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/TFT_CS_N" class="Default">
+      <node ref="J6" pin="5" pinfunction="TFT_CS_N_5" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="IO39_31" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/TFT_DC" class="Default">
+      <node ref="J6" pin="6" pinfunction="TFT_DC_6" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="IO40_30" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/TFT_RESET_N" class="Default">
+      <node ref="J6" pin="7" pinfunction="TFT_RESET_N_7" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="IO41_29" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/UART_RX" class="Default">
+      <node ref="J8" pin="4" pinfunction="UART_RX_4" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="IO18_11" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/UART_TX" class="Default">
+      <node ref="J8" pin="3" pinfunction="UART_TX_3" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="IO17_10" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/WDI" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="IO15_8" pintype="bidirectional"/>
+      <node ref="U2" pin="4" pinfunction="WDI_4" pintype="input"/>
+    </net>
+    <net code="30" name="unconnected-(U1-5V-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="5V_21" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(U1-IO0-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="IO0_36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(U1-IO3-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="IO3_13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U1-IO19-Pad42)" class="Default">
+      <node ref="U1" pin="42" pinfunction="IO19_42" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(U1-IO20-Pad41)" class="Default">
+      <node ref="U1" pin="41" pinfunction="IO20_41" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U1-IO35-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="IO35_35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U1-IO36-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="IO36_34" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U1-IO37-Pad33)" class="Default">
+      <node ref="U1" pin="33" pinfunction="IO37_33" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U1-IO38-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="IO38_32" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U1-IO42-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="IO42_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U1-IO43-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="IO43_24" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U1-IO44-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="IO44_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U1-IO45-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="IO45_37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U1-IO46-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="IO46_14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U1-IO47-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="IO47_39" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U1-IO48-Pad38)" class="Default">
+      <node ref="U1" pin="38" pinfunction="IO48_38" pintype="bidirectional+no_connect"/>
+    </net>
+  </nets>
+</export>

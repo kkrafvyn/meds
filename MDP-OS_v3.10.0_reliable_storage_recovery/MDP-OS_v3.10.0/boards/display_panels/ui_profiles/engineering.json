@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "profile_id": "engineering",
+  "title": "Engineering / Development",
+  "status": "engineering_template_unvalidated",
+  "intended_use_note": "Layout specification only. This file is not a validated clinical user interface and does not define alarm limits, clinical algorithms, drug dosing, or treatment recommendations.",
+  "layout": "single_column",
+  "zones": [
+    {
+      "id": "system_header",
+      "purpose": "profile and device identity",
+      "priority": "normal"
+    },
+    {
+      "id": "sensor_summary",
+      "purpose": "registered sensors and diagnostics",
+      "priority": "normal"
+    },
+    {
+      "id": "network_summary",
+      "purpose": "communication state",
+      "priority": "normal"
+    },
+    {
+      "id": "alarm_output_status",
+      "purpose": "independent alarm hardware availability",
+      "priority": "high"
+    },
+    {
+      "id": "engineering_log",
+      "purpose": "non-clinical diagnostics",
+      "priority": "low"
+    }
+  ],
+  "waveform_channels": [],
+  "controls": [
+    "configuration",
+    "diagnostics"
+  ],
+  "accessibility": {
+    "minimum_touch_target_px": 44,
+    "color_independent_alarm_cues": true,
+    "priority_text_and_symbol_required": true,
+    "large_text_supported": true,
+    "reduced_motion_default": true,
+    "visible_units_and_timestamps": true,
+    "visible_signal_quality_and_stale_state": true,
+    "screen_reader_labels_required": true
+  },
+  "validation_gates": [
+    "IEC 62366-1 usability engineering as applicable",
+    "IEC 60601-1-8 alarm systems and signals as applicable",
+    "IEC 62304 software lifecycle evidence as applicable",
+    "ISO 14971 risk controls and alarm hazard analysis",
+    "representative-user formative and summative usability studies",
+    "display readability, viewing angle, brightness and ambient-light verification",
+    "touch target, accidental activation and glove-use verification",
+    "alarm priority, acknowledgement, silence, latching and loss-of-display testing"
+  ]
+}

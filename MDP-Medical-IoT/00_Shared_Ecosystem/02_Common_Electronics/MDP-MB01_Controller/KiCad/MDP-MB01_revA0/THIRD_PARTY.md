@@ -1,0 +1,5 @@
+# Third-party library attribution
+
+Footprint geometry derives from the official KiCad footprint libraries, release9.0.0: https://gitlab.com/kicad/libraries/kicad-footprints/-/tree/9.0.0 . Conventional symbol geometry derives from Device and Transistor_FET in the official KiCad symbol libraries, release9.0.0: https://gitlab.com/kicad/libraries/kicad-symbols/-/tree/9.0.0 . Copyright belongs to the KiCad library contributors.
+
+License: Creative Commons Attribution-ShareAlike4.0 International with the KiCad library exception. License and exception: https://www.kicad.org/libraries/license/ ; CC license: https://creativecommons.org/licenses/by-sa/4.0/ . These project-local copies have renamed symbols/footprints, project pin mappings, adjusted reference fields and unique instance identifiers. The controller footprint thermal drill was increased to0.3mm. See the actual board files and manifests for modifications. Component/OEM names identify preliminary supplied parts; no endorsement is implied.

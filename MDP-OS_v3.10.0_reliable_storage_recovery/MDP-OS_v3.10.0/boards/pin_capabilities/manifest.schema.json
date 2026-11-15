@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mdp-os.dev/schemas/pin-capability-manifest-v1.json",
+  "title": "MDP-OS Board Pin Capability Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "board_id",
+    "board_target",
+    "vendor",
+    "family",
+    "soc",
+    "validation_level",
+    "routing_model",
+    "pins"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "board_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "board_target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "board_name": {
+      "type": "string"
+    },
+    "vendor": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string"
+    },
+    "soc": {
+      "type": "string"
+    },
+    "package": {
+      "type": "string"
+    },
+    "validation_level": {
+      "enum": [
+        "soc_datasheet_reference",
+        "upstream_board_dts_reference",
+        "upstream_board_documentation_reference",
+        "upstream_board_documentation_partial_routes",
+        "manufacturer_reference",
+        "custom_unverified"
+      ]
+    },
+    "routing_model": {
+      "enum": [
+        "fixed_alternate_function",
+        "dynamic_psel",
+        "function_select_and_pio",
+        "gpio_matrix",
+        "manifest_defined",
+        "custom"
+      ]
+    },
+    "max_logic_voltage_without_level_shifter_v": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 5.5
+    },
+    "pins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "number",
+          "name",
+          "capabilities"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65535
+          },
+          "name": {
+            "type": "string"
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "restrictions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimable": {
+            "type": "boolean"
+          },
+          "header_exposure": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "pin",
+          "function",
+          "controller",
+          "signal"
+        ],
+        "properties": {
+          "pin": {
+            "type": "string"
+          },
+          "function": {
+            "type": "string"
+          },
+          "controller": {
+            "type": "string"
+          },
+          "signal": {
+            "type": "string"
+          },
+          "route_kind": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "route_policy": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  },
+  "additionalProperties": true
+}

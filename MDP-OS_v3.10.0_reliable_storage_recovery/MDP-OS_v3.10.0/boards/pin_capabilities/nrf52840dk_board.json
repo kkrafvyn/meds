@@ -1,0 +1,1159 @@
+{
+  "schema_version": 1,
+  "board_id": "nordic_nrf52840dk_nrf52840",
+  "board_target": "nrf52840dk/nrf52840",
+  "board_name": "Nordic nRF52840 DK",
+  "vendor": "Nordic Semiconductor",
+  "family": "nRF52",
+  "soc": "nRF52840",
+  "package": "nRF52840-QIAA",
+  "validation_level": "upstream_board_dts_reference",
+  "routing_model": "dynamic_psel",
+  "logic_voltage_options_v": [
+    1.8,
+    3.0,
+    3.3
+  ],
+  "max_logic_voltage_without_level_shifter_v": 3.3,
+  "route_policy": {
+    "HW_I2C": "dynamic_peripheral_psel",
+    "HW_SPI": "dynamic_peripheral_psel",
+    "HW_UART": "dynamic_peripheral_psel",
+    "I2S": "dynamic_peripheral_psel"
+  },
+  "pins": [
+    {
+      "id": "P0.00",
+      "number": 0,
+      "name": "P0.00",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.01",
+      "number": 1,
+      "name": "P0.01",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.02",
+      "number": 2,
+      "name": "P0.02",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 0,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.03",
+      "number": 3,
+      "name": "P0.03",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 1,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.04",
+      "number": 4,
+      "name": "P0.04",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 2,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.05",
+      "number": 5,
+      "name": "P0.05",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [
+        "console_or_uart_default"
+      ],
+      "claimable": true,
+      "analog_channel": 3,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.06",
+      "number": 6,
+      "name": "P0.06",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "console_or_uart_default"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.07",
+      "number": 7,
+      "name": "P0.07",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "console_or_uart_default"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.08",
+      "number": 8,
+      "name": "P0.08",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "console_or_uart_default"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.09",
+      "number": 9,
+      "name": "P0.09",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "nfc_function_may_be_enabled"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.10",
+      "number": 10,
+      "name": "P0.10",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "nfc_function_may_be_enabled"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.11",
+      "number": 11,
+      "name": "P0.11",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.12",
+      "number": 12,
+      "name": "P0.12",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.13",
+      "number": 13,
+      "name": "P0.13",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.14",
+      "number": 14,
+      "name": "P0.14",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.15",
+      "number": 15,
+      "name": "P0.15",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.16",
+      "number": 16,
+      "name": "P0.16",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.17",
+      "number": 17,
+      "name": "P0.17",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.18",
+      "number": 18,
+      "name": "P0.18",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.19",
+      "number": 19,
+      "name": "P0.19",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.20",
+      "number": 20,
+      "name": "P0.20",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.21",
+      "number": 21,
+      "name": "P0.21",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.22",
+      "number": 22,
+      "name": "P0.22",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.23",
+      "number": 23,
+      "name": "P0.23",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "hard_reserved"
+      ],
+      "claimable": false,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.24",
+      "number": 24,
+      "name": "P0.24",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.25",
+      "number": 25,
+      "name": "P0.25",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "onboard_button_or_led"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.26",
+      "number": 26,
+      "name": "P0.26",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.27",
+      "number": 27,
+      "name": "P0.27",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.28",
+      "number": 28,
+      "name": "P0.28",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 4,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.29",
+      "number": 29,
+      "name": "P0.29",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 5,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.30",
+      "number": 30,
+      "name": "P0.30",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 6,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P0.31",
+      "number": 31,
+      "name": "P0.31",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm",
+        "adc",
+        "analog"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": 7,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.00",
+      "number": 256,
+      "name": "P1.00",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "not_labeled_on_arduino_header"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.01",
+      "number": 257,
+      "name": "P1.01",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.02",
+      "number": 258,
+      "name": "P1.02",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.03",
+      "number": 259,
+      "name": "P1.03",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.04",
+      "number": 260,
+      "name": "P1.04",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.05",
+      "number": 261,
+      "name": "P1.05",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.06",
+      "number": 262,
+      "name": "P1.06",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.07",
+      "number": 263,
+      "name": "P1.07",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.08",
+      "number": 264,
+      "name": "P1.08",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.09",
+      "number": 265,
+      "name": "P1.09",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [
+        "not_labeled_on_arduino_header"
+      ],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.10",
+      "number": 266,
+      "name": "P1.10",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.11",
+      "number": 267,
+      "name": "P1.11",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.12",
+      "number": 268,
+      "name": "P1.12",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.13",
+      "number": 269,
+      "name": "P1.13",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.14",
+      "number": 270,
+      "name": "P1.14",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    },
+    {
+      "id": "P1.15",
+      "number": 271,
+      "name": "P1.15",
+      "capabilities": [
+        "gpio_input",
+        "gpio_output",
+        "open_drain",
+        "interrupt",
+        "wake_input",
+        "pwm",
+        "hardware_i2c",
+        "hardware_spi",
+        "hardware_uart",
+        "hardware_i2s",
+        "hardware_pdm"
+      ],
+      "restrictions": [],
+      "claimable": true,
+      "analog_channel": null,
+      "header_exposure": "see Zephyr nRF52840 DK Arduino-header gpio-map and line names"
+    }
+  ],
+  "routes": [],
+  "notes": [
+    "GPIO0 reserved ranges follow the Zephyr board DTS: P0.00-P0.01 and P0.17-P0.23 are hard-reserved in this board baseline.",
+    "Some lines are assigned to onboard LEDs, buttons, NFC and console UART; restrictions require review/acknowledgement.",
+    "Hardware peripheral signal selection is routed through Nordic PSEL/pinctrl, and concurrent peripheral-instance constraints still apply.",
+    "The DK profile is board-specific and must not be copied to nRF5340, nRF54, nRF9160 or other Nordic boards."
+  ],
+  "provenance": [
+    "https://github.com/zephyrproject-rtos/zephyr/blob/main/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts",
+    "https://docs.zephyrproject.org/latest/boards/nordic/nrf52840dk/doc/index.html"
+  ]
+}

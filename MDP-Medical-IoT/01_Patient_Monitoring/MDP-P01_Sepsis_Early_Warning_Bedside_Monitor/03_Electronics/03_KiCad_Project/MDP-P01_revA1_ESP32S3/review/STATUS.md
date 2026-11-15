@@ -1,0 +1,1 @@
+ESP32-S3 A1 schematic ERC: 0 errors / 0 warnings in KiCad10. PCB: 9 track segments, 79 unconnected items; other DRC findings: {"lib_footprint_mismatch": 28, "silk_overlap": 2, "silk_over_copper": 3, "unconnected_items": 79}. Partial layout only. KiCad9 runtime untested. No electrical verification or fabrication readiness claimed.

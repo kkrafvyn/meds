@@ -1,0 +1,11 @@
+Reference,Preliminary value / candidate,Footprint,Status
+J1,MAIN IF-DISP v0.1 / GH14,MDP_UI01:GH14,Draft; selection/assembly review pending
+J2,DFR0669 GDI M1 / CHECK FFC CONTACT ORIENTATION,MDP_UI01:FPC18,Draft; selection/assembly review pending
+R1,22 series clock / tune after measurement,MDP_UI01:R_0805,Draft; selection/assembly review pending
+R2,22 series MOSI / tune after measurement,MDP_UI01:R_0805,Draft; selection/assembly review pending
+R3,47k hold onboard SD deselected,MDP_UI01:R_0805,Draft; selection/assembly review pending
+R4,1k backlight default off,MDP_UI01:R_0805,Draft; selection/assembly review pending
+C1,10u 10V local supply / DC bias review,MDP_UI01:C_0805,Draft; selection/assembly review pending
+C2,100n 10V local bypass,MDP_UI01:C_0805,Draft; selection/assembly review pending
+R5,2.2k power LED series,MDP_UI01:R_0805,Draft; selection/assembly review pending
+D1,Green LED 0805,MDP_UI01:LED_0805,Draft; selection/assembly review pending

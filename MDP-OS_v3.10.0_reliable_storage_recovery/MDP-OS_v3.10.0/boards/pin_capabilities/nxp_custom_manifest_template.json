@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "board_id": "nxp_custom",
+  "board_target": "<exact-zephyr-board-target>",
+  "board_name": "Replace with exact board and revision",
+  "vendor": "NXP",
+  "family": "MCX/i.MX",
+  "soc": "<exact-nxp-part>",
+  "validation_level": "custom_unverified",
+  "routing_model": "custom",
+  "max_logic_voltage_without_level_shifter_v": 3.3,
+  "pins": [],
+  "routes": [],
+  "route_policy": {},
+  "notes": [
+    "Template only. Do not use for wiring until exact package pins, connector exposure, reserved resources, voltage limits and peripheral routes are verified."
+  ],
+  "provenance": []
+}

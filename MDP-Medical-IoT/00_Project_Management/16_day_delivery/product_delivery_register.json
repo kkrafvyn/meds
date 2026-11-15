@@ -1,0 +1,1777 @@
+[
+  {
+    "product_id": "MDP-P01",
+    "name": "Sepsis Early Warning Bedside Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P01_Sepsis_Early_Warning_Bedside_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "p01_sepsis",
+    "proposed_measurement_roles": [
+      "ecg",
+      "ppg",
+      "temperature",
+      "respiratory_motion",
+      "ambient_pressure"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "I2C",
+      "SPI"
+    ],
+    "specific_open_work": "Signal quality and model inputs; patient interface; optical and temperature calibration",
+    "hardware_status": "Pico A0 superseded; ESP revision in progress",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P02",
+    "name": "Multiparameter Patient Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P02_Multiparameter_Patient_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "ecg",
+      "ppg",
+      "temperature",
+      "blood_pressure",
+      "respiration"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "specific_open_work": "Exact multiparameter modules and synchronized acquisition",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P03",
+    "name": "Wearable Patient Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P03_Wearable_Patient_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "ecg",
+      "ppg",
+      "temperature",
+      "motion"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "I2C",
+      "SPI"
+    ],
+    "specific_open_work": "Wearable power budget; electrode and optical mechanics",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P04",
+    "name": "Portable ECG Holter Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P04_Portable_ECG_Holter_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "ecg",
+      "motion"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "ECG channel count; recorder duration; calibrated ECG AFE",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P05",
+    "name": "Connected Blood Pressure Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P05_Connected_Blood_Pressure_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "cuff_pressure",
+      "pump_state",
+      "valve_state"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "GPIO",
+      "PWM"
+    ],
+    "specific_open_work": "Oscillometric module; pneumatic limits; independent pressure cutoff",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P06",
+    "name": "Fingertip Pulse Oximeter",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P06_Fingertip_Pulse_Oximeter",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "ppg"
+    ],
+    "proposed_interfaces": [
+      "I2C"
+    ],
+    "specific_open_work": "Optical geometry; pulse/SpO2 calibration and signal quality",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P07",
+    "name": "Connected Respiratory Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P07_Connected_Respiratory_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "respiratory_flow",
+      "airway_pressure"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "ADC1"
+    ],
+    "specific_open_work": "Flow transducer; breathing circuit; measurement targets",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P08",
+    "name": "12 Lead ECG Machine",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P08_12_Lead_ECG_Machine",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "ecg_multichannel",
+      "lead_off"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "GPIO"
+    ],
+    "specific_open_work": "Simultaneous multichannel AFE; lead protection and isolation",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P09",
+    "name": "Capnograph",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P09_Capnograph",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "co2",
+      "respiratory_flow"
+    ],
+    "proposed_interfaces": [
+      "UART",
+      "I2C"
+    ],
+    "specific_open_work": "Sidestream/mainstream CO2 module; calibration gas and sampling path",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P10",
+    "name": "Ambulatory Blood Pressure Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P10_Ambulatory_Blood_Pressure_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "cuff_pressure",
+      "pump_state",
+      "valve_state",
+      "motion"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "I2C",
+      "PWM"
+    ],
+    "specific_open_work": "Ambulatory cuff scheduling; power budget and pneumatic protection",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P11",
+    "name": "Continuous Glucose Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P11_Continuous_Glucose_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "glucose_electrochemistry",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Sensor chemistry and transmitter; potentiostat and calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P12",
+    "name": "Sleep Apnea Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P12_Sleep_Apnea_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "ppg",
+      "respiratory_flow",
+      "motion"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "UART"
+    ],
+    "specific_open_work": "Sleep study channels; sensor placement; quality gating",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P13",
+    "name": "Transcutaneous CO2 Monitor",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P13_Transcutaneous_CO2_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "transcutaneous_co2",
+      "probe_temperature"
+    ],
+    "proposed_interfaces": [
+      "UART",
+      "ADC1"
+    ],
+    "specific_open_work": "Qualified heated probe; temperature control and independent cutoff",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-P14",
+    "name": "Cerebral Oximeter",
+    "division": "01_Patient_Monitoring",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P14_Cerebral_Oximeter",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "patient_monitor",
+    "proposed_measurement_roles": [
+      "optical_nirs",
+      "motion"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "NIRS optical geometry; emitter timing; tissue calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D01",
+    "name": "Digital Stethoscope",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D01_Digital_Stethoscope",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "audio"
+    ],
+    "proposed_interfaces": [
+      "I2S"
+    ],
+    "specific_open_work": "Acoustic transducer; frequency response and noise target",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D02",
+    "name": "Connected Spirometer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D02_Connected_Spirometer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "differential_pressure",
+      "respiratory_flow"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "ADC1"
+    ],
+    "specific_open_work": "Flow head; dead space; traceable volume/flow calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D03",
+    "name": "Connected Glucose Meter",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D03_Connected_Glucose_Meter",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "glucose_electrochemistry",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Strip chemistry; potentiostat; calibration controls",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D04",
+    "name": "Digital Thermometers",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D04_Digital_Thermometers",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "SPI"
+    ],
+    "specific_open_work": "Contact/IR modality; range; response time and traceable calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D05",
+    "name": "Hemoglobinometer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D05_Hemoglobinometer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "optical_absorbance",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Hemoglobin assay and optical path; reference standards",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D06",
+    "name": "HbA1c Analyzer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D06_HbA1c_Analyzer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "assay_optics",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "HbA1c assay cartridge; reagent handling and reference method",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D07",
+    "name": "Blood Gas Electrolyte Analyzer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D07_Blood_Gas_Electrolyte_Analyzer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "electrochemistry",
+      "pressure",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Blood gas cartridge; sensor chemistry; calibration and sampling",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D08",
+    "name": "Lactate Meter",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D08_Lactate_Meter",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "lactate_electrochemistry",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Lactate strips and electrochemical method; calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D09",
+    "name": "Coagulation INR Analyzer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D09_Coagulation_INR_Analyzer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "coagulation_optics",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "INR assay; timing endpoint and temperature control",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D10",
+    "name": "Automated Urinalysis Analyzer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D10_Automated_Urinalysis_Analyzer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "colorimetry",
+      "cartridge_position"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "GPIO"
+    ],
+    "specific_open_work": "Urine strip transport; illuminant; chemistry calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D11",
+    "name": "Multipurpose Rapid Test Reader",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D11_Multipurpose_Rapid_Test_Reader",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "assay_optics",
+      "cartridge_id"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Supported cartridges; excitation/emission filters and reference controls",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D12",
+    "name": "CRP Procalcitonin Analyzer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D12_CRP_Procalcitonin_Analyzer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "assay_optics",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "CRP/PCT assay chemistry; dynamic range and calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D13",
+    "name": "Portable Ultrasound Scanner",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D13_Portable_Ultrasound_Scanner",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "ultrasound_receive",
+      "ultrasound_timing"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "high_speed_external"
+    ],
+    "specific_open_work": "Dedicated ultrasound pulser/AFE/FPGA; ESP is a supervisor only",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D14",
+    "name": "Portable Hematology Analyzer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D14_Portable_Hematology_Analyzer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "cell_count",
+      "flow",
+      "pressure"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Cytometry method; fluidics; reagents and counting reference",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D15",
+    "name": "Portable Clinical Chemistry Analyzer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D15_Portable_Clinical_Chemistry_Analyzer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "spectrophotometry",
+      "temperature",
+      "fluidics"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Assay menu; reagent fluidics; optical path and temperature",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D16",
+    "name": "Digital Otoscope",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D16_Digital_Otoscope",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "image",
+      "illumination"
+    ],
+    "proposed_interfaces": [
+      "camera",
+      "GPIO"
+    ],
+    "specific_open_work": "Camera module; optical head; illumination exposure",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D17",
+    "name": "Digital Ophthalmoscope Fundus Camera",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D17_Digital_Ophthalmoscope_Fundus_Camera",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "retinal_image",
+      "illumination"
+    ],
+    "proposed_interfaces": [
+      "camera",
+      "GPIO"
+    ],
+    "specific_open_work": "Retinal optics; illumination exposure; camera processing platform",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D18",
+    "name": "Digital Dermatoscope",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D18_Digital_Dermatoscope",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "skin_image",
+      "illumination"
+    ],
+    "proposed_interfaces": [
+      "camera",
+      "GPIO"
+    ],
+    "specific_open_work": "Polarization; optical magnification and reproducible illumination",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D19",
+    "name": "Handheld Bilirubinometer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D19_Handheld_Bilirubinometer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "optical_reflectance"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Bilirubin optical wavelengths; skin calibration reference",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-D20",
+    "name": "Audiometer Tympanometer",
+    "division": "02_Medical_Diagnostics_Laboratory",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\02_Medical_Diagnostics_Laboratory\\MDP-D20_Audiometer_Tympanometer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "portable_diagnostics",
+    "proposed_measurement_roles": [
+      "audio_stimulus",
+      "audio_response",
+      "ear_pressure"
+    ],
+    "proposed_interfaces": [
+      "I2S",
+      "I2C"
+    ],
+    "specific_open_work": "Calibrated transducers; sound levels; tympanometry pneumatic limits",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M01",
+    "name": "Maternal Fetal Monitor",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M01_Maternal_Fetal_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "fetal_heart",
+      "uterine_activity",
+      "maternal_pulse"
+    ],
+    "proposed_interfaces": [
+      "UART",
+      "SPI"
+    ],
+    "specific_open_work": "Fetal ultrasound module; uterine transducer; modality selection",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M02",
+    "name": "Neonatal Patient Monitor",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M02_Neonatal_Patient_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "ecg",
+      "ppg",
+      "temperature",
+      "respiration"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C",
+      "UART"
+    ],
+    "specific_open_work": "Neonatal probes; signal range; alarm policy and isolation",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M03",
+    "name": "Smart Incubator Monitor",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M03_Smart_Incubator_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "air_temperature",
+      "humidity",
+      "oxygen",
+      "door_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "GPIO"
+    ],
+    "specific_open_work": "Incubator monitoring points; alarms; no heater control in monitor",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M04",
+    "name": "Neonatal Phototherapy Monitor",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M04_Neonatal_Phototherapy_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "irradiance",
+      "temperature"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "ADC1"
+    ],
+    "specific_open_work": "Spectral response and phototherapy irradiance calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M05",
+    "name": "Handheld Fetal Doppler",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M05_Handheld_Fetal_Doppler",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "doppler_audio",
+      "ultrasound_status"
+    ],
+    "proposed_interfaces": [
+      "I2S",
+      "UART"
+    ],
+    "specific_open_work": "Qualified ultrasound module; acoustic output and transducer",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M06",
+    "name": "Neonatal Radiant Warmer",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M06_Neonatal_Radiant_Warmer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "skin_temperature",
+      "heater_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "GPIO",
+      "PWM"
+    ],
+    "specific_open_work": "Independent heater cutoff; probe disconnection and thermal model",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M07",
+    "name": "Neonatal Transport Incubator",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M07_Neonatal_Transport_Incubator",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "air_temperature",
+      "skin_temperature",
+      "humidity",
+      "battery_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "ADC1",
+      "GPIO"
+    ],
+    "specific_open_work": "Transport thermal control; backup power and independent limits",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M08",
+    "name": "Neonatal Apnea Monitor",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M08_Neonatal_Apnea_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "respiratory_motion",
+      "ppg"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Apnea sensing modality; motion rejection and alarm criteria",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M09",
+    "name": "Neonatal Phototherapy System",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M09_Neonatal_Phototherapy_System",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "irradiance",
+      "temperature",
+      "emitter_state"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "I2C",
+      "PWM"
+    ],
+    "specific_open_work": "Emitter spectrum/dose; thermal controls and independent limits",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-M10",
+    "name": "Newborn Hearing Screener",
+    "division": "03_Maternal_Neonatal_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\03_Maternal_Neonatal_Care\\MDP-M10_Newborn_Hearing_Screener",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "maternal_neonatal",
+    "proposed_measurement_roles": [
+      "audio_stimulus",
+      "audio_response"
+    ],
+    "proposed_interfaces": [
+      "I2S"
+    ],
+    "specific_open_work": "OAE/ABR modality; electrode/front-end or acoustic probe selection",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-H01",
+    "name": "Fall Detection Device",
+    "division": "04_Home_Wearable_Healthcare",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\04_Home_Wearable_Healthcare\\MDP-H01_Fall_Detection_Device",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "motion"
+    ],
+    "proposed_interfaces": [
+      "I2C"
+    ],
+    "specific_open_work": "Wear position; fall detection validation; battery runtime",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-H02",
+    "name": "Smart Medication Dispenser",
+    "division": "04_Home_Wearable_Healthcare",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\04_Home_Wearable_Healthcare\\MDP-H02_Smart_Medication_Dispenser",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "position",
+      "door_state",
+      "dispense_feedback"
+    ],
+    "proposed_interfaces": [
+      "GPIO",
+      "I2C"
+    ],
+    "specific_open_work": "Medication mechanism; jam detection; dispense verification",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-H03",
+    "name": "Connected Weighing Scale",
+    "division": "04_Home_Wearable_Healthcare",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\04_Home_Wearable_Healthcare\\MDP-H03_Connected_Weighing_Scale",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "load_cell"
+    ],
+    "proposed_interfaces": [
+      "SPI"
+    ],
+    "specific_open_work": "Load cell capacity; bridge ADC; mechanical calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-H04",
+    "name": "Home Remote Patient Monitoring Kit",
+    "division": "04_Home_Wearable_Healthcare",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\04_Home_Wearable_Healthcare\\MDP-H04_Home_Remote_Patient_Monitoring_Kit",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "external_vitals",
+      "connectivity"
+    ],
+    "proposed_interfaces": [
+      "BLE",
+      "UART"
+    ],
+    "specific_open_work": "Exact external devices; transport interoperability; pairing policy",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-E01",
+    "name": "Automated External Defibrillator",
+    "division": "05_Emergency_Respiratory_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\05_Emergency_Respiratory_Care\\MDP-E01_Automated_External_Defibrillator",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "ecg",
+      "capacitor_voltage",
+      "shock_state"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "isolated_IO"
+    ],
+    "specific_open_work": "Dedicated defibrillation energy/safety architecture; ESP supervision only",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-E02",
+    "name": "Critical Care Transport Ventilator",
+    "division": "05_Emergency_Respiratory_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\05_Emergency_Respiratory_Care\\MDP-E02_Critical_Care_Transport_Ventilator",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "airway_pressure",
+      "respiratory_flow",
+      "oxygen",
+      "valve_state"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C",
+      "PWM"
+    ],
+    "specific_open_work": "Ventilation controls; independent pressure limits; pneumatic design",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-E03",
+    "name": "CPAP BiPAP Device",
+    "division": "05_Emergency_Respiratory_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\05_Emergency_Respiratory_Care\\MDP-E03_CPAP_BiPAP_Device",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "airway_pressure",
+      "respiratory_flow",
+      "blower_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "PWM"
+    ],
+    "specific_open_work": "Pneumatic/closed-loop design; pressure cutoff and alarms",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-E04",
+    "name": "Medical Oxygen Concentrator",
+    "division": "05_Emergency_Respiratory_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\05_Emergency_Respiratory_Care\\MDP-E04_Medical_Oxygen_Concentrator",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "oxygen",
+      "pressure",
+      "flow",
+      "compressor_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "GPIO"
+    ],
+    "specific_open_work": "Sieve beds; valves; oxygen purity and pneumatic controls",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-E05",
+    "name": "Portable Medical Suction Machine",
+    "division": "05_Emergency_Respiratory_Care",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\05_Emergency_Respiratory_Care\\MDP-E05_Portable_Medical_Suction_Machine",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "home_emergency",
+    "proposed_measurement_roles": [
+      "vacuum_pressure",
+      "canister_state",
+      "pump_state"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "GPIO",
+      "PWM"
+    ],
+    "specific_open_work": "Vacuum limits; overflow cutoff; pump and fluid path",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-T01",
+    "name": "Volumetric Infusion Pump",
+    "division": "06_Surgical_Infusion_Therapy",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\06_Surgical_Infusion_Therapy\\MDP-T01_Volumetric_Infusion_Pump",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "infusion_surgical",
+    "proposed_measurement_roles": [
+      "infusion_flow",
+      "infusion_pressure",
+      "air_in_line",
+      "door_state"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C",
+      "GPIO"
+    ],
+    "specific_open_work": "Pump mechanics; independent dose/occlusion controls",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-T02",
+    "name": "Syringe Infusion Pump",
+    "division": "06_Surgical_Infusion_Therapy",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\06_Surgical_Infusion_Therapy\\MDP-T02_Syringe_Infusion_Pump",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "infusion_surgical",
+    "proposed_measurement_roles": [
+      "plunger_position",
+      "force",
+      "syringe_id"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C",
+      "GPIO"
+    ],
+    "specific_open_work": "Syringe mechanics; dose accuracy; drive cutoff",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-T03",
+    "name": "Patient Controlled Analgesia Pump",
+    "division": "06_Surgical_Infusion_Therapy",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\06_Surgical_Infusion_Therapy\\MDP-T03_Patient_Controlled_Analgesia_Pump",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "infusion_surgical",
+    "proposed_measurement_roles": [
+      "infusion_flow",
+      "pressure",
+      "patient_button"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "GPIO"
+    ],
+    "specific_open_work": "PCA lockout/dose policy; independent dose cutoff",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-T04",
+    "name": "Blood Fluid Warmer",
+    "division": "06_Surgical_Infusion_Therapy",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\06_Surgical_Infusion_Therapy\\MDP-T04_Blood_Fluid_Warmer",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "infusion_surgical",
+    "proposed_measurement_roles": [
+      "fluid_temperature",
+      "heater_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "PWM"
+    ],
+    "specific_open_work": "Independent overtemperature cutoff; fluid path and thermal model",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-T05",
+    "name": "Anesthesia Workstation",
+    "division": "06_Surgical_Infusion_Therapy",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\06_Surgical_Infusion_Therapy\\MDP-T05_Anesthesia_Workstation",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "infusion_surgical",
+    "proposed_measurement_roles": [
+      "airway_pressure",
+      "flow",
+      "oxygen",
+      "agent_concentration"
+    ],
+    "proposed_interfaces": [
+      "UART",
+      "SPI"
+    ],
+    "specific_open_work": "Dedicated anesthesia delivery/pneumatic architecture; ESP supervision only",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-T06",
+    "name": "Electrosurgical Generator",
+    "division": "06_Surgical_Infusion_Therapy",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\06_Surgical_Infusion_Therapy\\MDP-T06_Electrosurgical_Generator",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "infusion_surgical",
+    "proposed_measurement_roles": [
+      "rf_voltage",
+      "rf_current",
+      "return_electrode_state"
+    ],
+    "proposed_interfaces": [
+      "isolated_IO",
+      "SPI"
+    ],
+    "specific_open_work": "Dedicated RF generator/safety architecture; ESP supervision only",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-T07",
+    "name": "Connected Insulin Pump",
+    "division": "06_Surgical_Infusion_Therapy",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\06_Surgical_Infusion_Therapy\\MDP-T07_Connected_Insulin_Pump",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "infusion_surgical",
+    "proposed_measurement_roles": [
+      "dose_position",
+      "occlusion",
+      "battery_state"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Insulin delivery mechanics; independent dose cutoff; drug compatibility",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-R01",
+    "name": "TENS NMES Therapy Unit",
+    "division": "07_Rehabilitation_Assistive_Technology",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\07_Rehabilitation_Assistive_Technology\\MDP-R01_TENS_NMES_Therapy_Unit",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "rehab_assistive",
+    "proposed_measurement_roles": [
+      "stimulus_current",
+      "electrode_state"
+    ],
+    "proposed_interfaces": [
+      "isolated_IO",
+      "SPI"
+    ],
+    "specific_open_work": "Dedicated limited-current stimulator; waveform/charge limits",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-R02",
+    "name": "Smart Prosthetic Hand",
+    "division": "07_Rehabilitation_Assistive_Technology",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\07_Rehabilitation_Assistive_Technology\\MDP-R02_Smart_Prosthetic_Hand",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "rehab_assistive",
+    "proposed_measurement_roles": [
+      "emg",
+      "position",
+      "force"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "EMG acquisition; grip mechanics; motor limits",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-R03",
+    "name": "Smart Orthosis",
+    "division": "07_Rehabilitation_Assistive_Technology",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\07_Rehabilitation_Assistive_Technology\\MDP-R03_Smart_Orthosis",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "rehab_assistive",
+    "proposed_measurement_roles": [
+      "position",
+      "force",
+      "motion"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "SPI"
+    ],
+    "specific_open_work": "Orthosis mechanics; torque limits and independent stop",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-R04",
+    "name": "Gait Balance Assessment System",
+    "division": "07_Rehabilitation_Assistive_Technology",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\07_Rehabilitation_Assistive_Technology\\MDP-R04_Gait_Balance_Assessment_System",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "rehab_assistive",
+    "proposed_measurement_roles": [
+      "motion",
+      "plantar_force"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "SPI"
+    ],
+    "specific_open_work": "Wearable placement; force mats; gait calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-R05",
+    "name": "Connected Wheelchair",
+    "division": "07_Rehabilitation_Assistive_Technology",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\07_Rehabilitation_Assistive_Technology\\MDP-R05_Connected_Wheelchair",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "rehab_assistive",
+    "proposed_measurement_roles": [
+      "joystick",
+      "wheel_speed",
+      "battery_state",
+      "obstacle"
+    ],
+    "proposed_interfaces": [
+      "ADC1",
+      "GPIO",
+      "CAN"
+    ],
+    "specific_open_work": "Drive controller interface; brakes; independent emergency stop",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I01",
+    "name": "Infusion Equipment Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I01_Infusion_Equipment_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "external_infusion_state"
+    ],
+    "proposed_interfaces": [
+      "UART",
+      "GPIO"
+    ],
+    "specific_open_work": "Read-only equipment interface; no therapy-control path",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I02",
+    "name": "Oxygen Equipment Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I02_Oxygen_Equipment_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "oxygen",
+      "pressure",
+      "equipment_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "UART"
+    ],
+    "specific_open_work": "Exact oxygen equipment interfaces; purity/flow targets",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I03",
+    "name": "Smart Cold Chain Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I03_Smart_Cold_Chain_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "temperature",
+      "humidity",
+      "door_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "GPIO"
+    ],
+    "specific_open_work": "Probe placement; excursion rules; cold-chain calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I04",
+    "name": "Medical Equipment Tracking System",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I04_Medical_Equipment_Tracking_System",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "location",
+      "asset_id",
+      "battery_state"
+    ],
+    "proposed_interfaces": [
+      "BLE",
+      "I2C"
+    ],
+    "specific_open_work": "Location technology; anchors; accuracy and battery budget",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I05",
+    "name": "Smart Autoclave Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I05_Smart_Autoclave_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "temperature",
+      "pressure",
+      "door_state"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "High-temperature rated probes; no sterilization-cycle control",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I06",
+    "name": "Blood Bank Storage Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I06_Blood_Bank_Storage_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "temperature",
+      "door_state",
+      "power_state"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "GPIO"
+    ],
+    "specific_open_work": "Storage temperature accuracy; redundant sensing and excursion alerts",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I07",
+    "name": "Medical Gas Pipeline Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I07_Medical_Gas_Pipeline_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "gas_pressure",
+      "gas_identity"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "ADC1"
+    ],
+    "specific_open_work": "Gas-compatible transducers; manifold interfaces and alarms",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I08",
+    "name": "Dialysis Water Quality Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I08_Dialysis_Water_Quality_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "conductivity",
+      "temperature",
+      "water_pressure"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "I2C"
+    ],
+    "specific_open_work": "Water probes; disinfection compatibility and calibration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I09",
+    "name": "Smart Hospital Bed",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I09_Smart_Hospital_Bed",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "occupancy",
+      "bed_position",
+      "rail_state"
+    ],
+    "proposed_interfaces": [
+      "SPI",
+      "GPIO"
+    ],
+    "specific_open_work": "Bed mechanics; pressure/load sensing; control boundaries",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I10",
+    "name": "Intelligent Nurse Call System",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I10_Intelligent_Nurse_Call_System",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "call_button",
+      "acknowledge_state",
+      "link_state"
+    ],
+    "proposed_interfaces": [
+      "GPIO",
+      "UART"
+    ],
+    "specific_open_work": "Wired/wireless call network; latching and fault detection",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I11",
+    "name": "Operating Theatre Environment Monitor",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I11_Operating_Theatre_Environment_Monitor",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "temperature",
+      "humidity",
+      "differential_pressure",
+      "air_quality"
+    ],
+    "proposed_interfaces": [
+      "I2C",
+      "SPI"
+    ],
+    "specific_open_work": "Room sensor locations; calibration and facility integration",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I12",
+    "name": "Surgical Instrument Tracking System",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I12_Surgical_Instrument_Tracking_System",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "instrument_id",
+      "reader_state"
+    ],
+    "proposed_interfaces": [
+      "UART",
+      "SPI"
+    ],
+    "specific_open_work": "RFID/barcode technology; metal compatibility and traceability",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  },
+  {
+    "product_id": "MDP-I13",
+    "name": "Laboratory Equipment Monitoring System",
+    "division": "08_Hospital_Medical_Infrastructure",
+    "path": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\08_Hospital_Medical_Infrastructure\\MDP-I13_Laboratory_Equipment_Monitoring_System",
+    "platform": "esp32s3_devkitc/esp32s3/procpu",
+    "family_profile": "hospital_infra",
+    "proposed_measurement_roles": [
+      "equipment_state",
+      "temperature",
+      "power_state"
+    ],
+    "proposed_interfaces": [
+      "UART",
+      "I2C"
+    ],
+    "specific_open_work": "Read-only equipment protocols; electrical measurement isolation",
+    "hardware_status": "no schematic or PCB yet",
+    "firmware_status": "family/profile source exists; product integration not verified",
+    "device_design_complete": false,
+    "target_build_verified": false,
+    "bench_tested": false
+  }
+]

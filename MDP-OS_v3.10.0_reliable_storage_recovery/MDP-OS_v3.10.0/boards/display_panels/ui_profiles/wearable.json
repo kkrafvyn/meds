@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "profile_id": "wearable",
+  "title": "Wearable / Compact",
+  "status": "engineering_template_unvalidated",
+  "intended_use_note": "Layout specification only. This file is not a validated clinical user interface and does not define alarm limits, clinical algorithms, drug dosing, or treatment recommendations.",
+  "layout": "compact_vertical",
+  "zones": [
+    {
+      "id": "alarm_status",
+      "purpose": "high-priority status and alarm summary",
+      "priority": "highest"
+    },
+    {
+      "id": "primary_measurements",
+      "purpose": "small set of validated current measurements",
+      "priority": "high"
+    },
+    {
+      "id": "trend_sparkline",
+      "purpose": "compact trend preview",
+      "priority": "normal"
+    },
+    {
+      "id": "battery_link",
+      "purpose": "battery and connectivity state",
+      "priority": "normal"
+    }
+  ],
+  "waveform_channels": [
+    "Pleth",
+    "PPG Red",
+    "PPG Infrared"
+  ],
+  "controls": [
+    "single-action acknowledgement only when permitted"
+  ],
+  "accessibility": {
+    "minimum_touch_target_px": 44,
+    "color_independent_alarm_cues": true,
+    "priority_text_and_symbol_required": true,
+    "large_text_supported": true,
+    "reduced_motion_default": true,
+    "visible_units_and_timestamps": true,
+    "visible_signal_quality_and_stale_state": true,
+    "screen_reader_labels_required": true
+  },
+  "validation_gates": [
+    "IEC 62366-1 usability engineering as applicable",
+    "IEC 60601-1-8 alarm systems and signals as applicable",
+    "IEC 62304 software lifecycle evidence as applicable",
+    "ISO 14971 risk controls and alarm hazard analysis",
+    "representative-user formative and summative usability studies",
+    "display readability, viewing angle, brightness and ambient-light verification",
+    "touch target, accidental activation and glove-use verification",
+    "alarm priority, acknowledgement, silence, latching and loss-of-display testing"
+  ]
+}

@@ -1,0 +1,39 @@
+/*
+ * MDP-P01 MAX30102 development overlay for ESP32-S3 DevKitC PROCPU.
+ *
+ * Requires the base ESP32-S3 DevKitC overlay, which enables I2C0 using the
+ * Zephyr v4.5.0 board pinctrl: SDA=GPIO1, SCL=GPIO2.
+ *
+ * I2C address 0x57 is the common MAX30102 address. Confirm the module's
+ * address and exact wiring before using this overlay on physical hardware.
+ * No IRQ pin is assigned because the carrier/module wiring is not yet frozen.
+ * The MDP FIFO stream service can be polled from a thread; no IRQ-driven
+ * watermark path is declared by this overlay.
+ */
+
+#include <zephyr/dt-bindings/i2c/i2c.h>
+
+&i2c0 {
+    status = "okay";
+
+    max30102_sensor: max30102@57 {
+        compatible = "maxim,max30102";
+        reg = <0x57>;
+        status = "okay";
+
+        acq-mode = "spo2";
+        smp-ave = <1>;
+        smp-sr = <100>;
+        adc-rge = <8192>;
+        led-pw = <69>;
+        fifo-rollover-en;
+
+        /*
+         * Initial low-current engineering setting: 0x10 per LED is about
+         * 3.0-3.2 mA typical per the MAX30102 datasheet table. Actual current
+         * varies by part. Reassess with the actual sensor/module and optical
+         * fixture; this is not a clinical calibration setting.
+         */
+        led-pa = [0x10 0x10];
+    };
+};

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "profile_id": "diagnostics",
+  "title": "Portable Diagnostics",
+  "status": "engineering_template_unvalidated",
+  "intended_use_note": "Layout specification only. This file is not a validated clinical user interface and does not define alarm limits, clinical algorithms, drug dosing, or treatment recommendations.",
+  "layout": "diagnostic_tabs",
+  "zones": [
+    {
+      "id": "test_status",
+      "purpose": "test status and operator instructions",
+      "priority": "high"
+    },
+    {
+      "id": "measurement_result",
+      "purpose": "test-specific result, units, quality and limitations",
+      "priority": "high"
+    },
+    {
+      "id": "trace_region",
+      "purpose": "raw or processed signal trace with explicit scaling",
+      "priority": "normal"
+    },
+    {
+      "id": "service_diagnostics",
+      "purpose": "sensor and device fault details",
+      "priority": "normal"
+    }
+  ],
+  "waveform_channels": [
+    "ECG I",
+    "ECG II",
+    "PPG Red",
+    "PPG Infrared",
+    "Auxiliary"
+  ],
+  "controls": [
+    "test selection",
+    "calibration/service tools"
+  ],
+  "accessibility": {
+    "minimum_touch_target_px": 44,
+    "color_independent_alarm_cues": true,
+    "priority_text_and_symbol_required": true,
+    "large_text_supported": true,
+    "reduced_motion_default": true,
+    "visible_units_and_timestamps": true,
+    "visible_signal_quality_and_stale_state": true,
+    "screen_reader_labels_required": true
+  },
+  "validation_gates": [
+    "IEC 62366-1 usability engineering as applicable",
+    "IEC 60601-1-8 alarm systems and signals as applicable",
+    "IEC 62304 software lifecycle evidence as applicable",
+    "ISO 14971 risk controls and alarm hazard analysis",
+    "representative-user formative and summative usability studies",
+    "display readability, viewing angle, brightness and ambient-light verification",
+    "touch target, accidental activation and glove-use verification",
+    "alarm priority, acknowledgement, silence, latching and loss-of-display testing"
+  ]
+}

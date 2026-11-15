@@ -1,0 +1,14 @@
+Reference,Preliminary value / candidate,Footprint,Status
+U1,AP63205WU-7 fixed 5V BUCK,MDP_PWR01:TSOT26,Draft; selection/assembly review pending
+J1,POWER INPUT 12V nominal / BM02B-GHS-TBT,MDP_PWR01:GH2,Draft; selection/assembly review pending
+J2,SYSTEM OUTPUT / BM06B-GHS-TBT,MDP_PWR01:GH6,Draft; selection/assembly review pending
+F1,PTC 0.75A hold provisional,MDP_PWR01:Fuse1812,Draft; selection/assembly review pending
+D1,SS34 candidate / K=1 A=2,MDP_PWR01:D_SMA,Draft; selection/assembly review pending
+C1,10u 25V X7R / bias derating review,MDP_PWR01:C1210,Draft; selection/assembly review pending
+C2,100n 50V X7R input bypass,MDP_PWR01:C_0805,Draft; selection/assembly review pending
+C3,100n 16V X7R bootstrap,MDP_PWR01:C_0805,Draft; selection/assembly review pending
+L1,4.7uH shielded Isat>=3A / exact MPN pending,MDP_PWR01:L633,Draft; selection/assembly review pending
+C4,22u 16V X7R / bias derating review,MDP_PWR01:C1210,Draft; selection/assembly review pending
+C5,22u 16V X7R / bias derating review,MDP_PWR01:C1210,Draft; selection/assembly review pending
+R1,2.2k indicator series,MDP_PWR01:R_0805,Draft; selection/assembly review pending
+D2,Green LED 0805,MDP_PWR01:LED_0805,Draft; selection/assembly review pending

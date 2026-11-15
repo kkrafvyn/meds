@@ -1,0 +1,509 @@
+mainmenu "MDP-OS Configuration"
+
+menu "MDP-OS Sensor Framework"
+
+config MDP_SENSOR_MAX_PROBES
+    int "Maximum safe sensor identity probes"
+    range 1 64
+    default 32
+    help
+      Maximum number of board-approved sensor identity probes. The discovery
+      service does not perform an unrestricted I2C address sweep.
+
+config MDP_CONFIG_SHELL
+    bool "Enable USB/UART configuration and diagnostic shell commands"
+    depends on SHELL && I2C
+    default n
+    help
+      Adds `mdp sensor scan`, which reports read-only sensor identity probes
+      as machine-readable MDP_JSON lines for the desktop Configurator.
+
+config MDP_SENSOR_MAX_DEVICES
+    int "Maximum registered sensor devices"
+    range 1 32
+    default 24
+    help
+      Maximum number of statically allocated sensor descriptors in the MDP registry.
+
+config MDP_STREAM_QUEUE_DEPTH
+    int "Waveform frame queue depth"
+    range 2 64
+    default 8
+    help
+      Number of waveform frames that can be buffered between acquisition and processing.
+
+config MDP_STREAM_MAX_SAMPLES
+    int "Maximum samples per waveform frame"
+    range 4 128
+    default 32
+    help
+      Maximum number of signed 32-bit samples in one MDP waveform frame.
+
+endmenu
+
+
+menu "MDP-OS Core Services"
+
+config MDP_STORAGE_MAX_PAYLOAD
+    int "Maximum local storage record payload (bytes)"
+    range 16 1024
+    default 192
+    help
+      Maximum bounded payload size for a single MDP storage record.
+      Choose a size that fits the configured backend and RAM budget.
+
+endmenu
+
+
+menu "MDP-OS Safety Services"
+
+config MDP_ALARM_MAX
+    int "Maximum registered alarm definitions"
+    range 1 64
+    default 16
+    help
+      Maximum number of statically allocated alarm definitions per device profile.
+
+config MDP_SAFETY_MAX_TASKS
+    int "Maximum monitored safety tasks"
+    range 1 32
+    default 12
+    help
+      Maximum number of task heartbeat entries monitored by the safety supervisor.
+
+config MDP_SAFETY_RUNTIME_POLL_MS
+    int "Safety supervisor polling interval (milliseconds)"
+    range 50 2000
+    default 250
+    help
+      Period between alarm evaluation, fallback supervision and watchdog permission checks.
+
+config MDP_SAFETY_MAIN_HEARTBEAT_MS
+    int "Main application heartbeat deadline (milliseconds)"
+    range 500 30000
+    default 3000
+    help
+      Maximum permitted interval between completed main-loop health heartbeats.
+
+config MDP_SAFETY_WATCHDOG_TIMEOUT_MS
+    int "Hardware watchdog timeout (milliseconds)"
+    range 1000 120000
+    default 10000
+    help
+      Timeout installed on the watchdog0 Devicetree alias when one is present.
+
+endmenu
+
+
+menu "MDP-OS AI Framework"
+
+config MDP_AI_MAX_MODELS
+    int "Maximum registered AI models"
+    range 1 32
+    default 8
+    help
+      Maximum number of statically registered model manifests.
+
+config MDP_AI_MAX_FEATURES
+    int "Maximum AI input features"
+    range 1 256
+    default 64
+    help
+      Maximum input vector length accepted by the shared inference interface.
+
+config MDP_AI_MAX_OUTPUTS
+    int "Maximum AI model outputs"
+    range 1 32
+    default 8
+    help
+      Maximum output vector length supported by the shared inference interface.
+
+endmenu
+
+
+
+menu "MDP-OS Pin Multiplexing and GPIO Interfaces"
+
+config MDP_PINMUX
+    bool "Enable pin capability and assignment manager"
+    default y
+    help
+      Enables a board-provided pin capability registry and checks assignments
+      for missing capabilities, conflicting claims, restricted pins, external
+      pull-up requirements and explicitly experimental GPIO bit-banging. This
+      validates a pin plan; Zephyr pinctrl/Devicetree remains responsible for
+      applying the actual peripheral mux and electrical configuration.
+
+config MDP_PINMUX_MAX_PINS
+    int "Maximum board pins in the capability registry"
+    depends on MDP_PINMUX
+    range 1 128
+    default 64
+
+config MDP_PINMUX_MAX_CLAIMS
+    int "Maximum simultaneous pin assignments"
+    depends on MDP_PINMUX
+    range 1 128
+    default 64
+
+endmenu
+
+menu "MDP-OS Connectivity"
+
+config MDP_COMM
+    bool "Enable common MDP communication-link manager"
+    default y
+    help
+      Enables a bounded registry for multiple communication links such as Wi-Fi,
+      Ethernet, BLE, Thread, cellular, LoRaWAN, USB, serial, CAN, NFC and UWB.
+      Physical drivers and protocol stacks remain platform-specific.
+
+config MDP_COMM_MAX_LINKS
+    int "Maximum registered communication links"
+    depends on MDP_COMM
+    range 1 24
+    default 12
+
+config MDP_COMM_MAX_FRAME_SIZE
+    int "Maximum communication frame accepted by MDP"
+    depends on MDP_COMM
+    range 32 1500
+    default 512
+
+config MDP_MATTER
+    bool "Enable Matter platform bridge"
+    depends on MDP_COMM && NETWORKING
+    default n
+    help
+      Enables the MDP C bridge for an externally supplied ConnectedHomeIP/Matter
+      platform integration. This option does not fetch or compile the Matter SDK.
+      MDP exposes only device-operational metadata through its default API.
+
+config MDP_ZIGBEE
+    bool "Enable Zigbee platform bridge"
+    depends on MDP_COMM
+    default n
+    help
+      Enables the MDP C bridge for an externally supplied Zigbee stack such as
+      ZBOSS in nRF Connect SDK, Silicon Labs EmberZNet, TI Z-Stack or ESP Zigbee.
+      A compatible IEEE 802.15.4 radio and stack integration are still required.
+
+config MDP_THREAD
+    bool "Enable Thread integration profile"
+    depends on MDP_COMM
+    default n
+    help
+      Enables the Thread integration profile. Configure Zephyr OpenThread and
+      an IEEE 802.15.4 radio for the selected target separately.
+
+config MDP_BLE
+    bool "Enable Bluetooth LE integration profile"
+    depends on MDP_COMM && BT && BT_PERIPHERAL
+    default n
+
+config MDP_BLE_GATT
+    bool "Enable MDP maintenance/status GATT service"
+    depends on MDP_BLE && BT_GATT
+    default n
+    help
+      Implements a real Zephyr GATT service exposing non-clinical device
+      maintenance metadata only. It does not expose patient measurements.
+
+config MDP_WIFI_RECONNECT
+    bool "Enable Wi-Fi reconnect supervisor"
+    depends on MDP_WIFI && NETWORKING
+    default n
+    help
+      Enables bounded exponential reconnect attempts using a product-provided
+      credential callback. Credentials are not retained by the supervisor.
+
+config MDP_WIFI_RECONNECT_INITIAL_S
+    int "Initial Wi-Fi reconnect delay (seconds)"
+    depends on MDP_WIFI_RECONNECT
+    range 1 60
+    default 2
+
+config MDP_WIFI_RECONNECT_MAX_S
+    int "Maximum Wi-Fi reconnect delay (seconds)"
+    depends on MDP_WIFI_RECONNECT
+    range 2 3600
+    default 300
+
+config MDP_BLE_MESH
+    bool "Enable Bluetooth Mesh integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_ETHERNET
+    bool "Enable Ethernet integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_CELLULAR
+    bool "Enable cellular modem integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_LORAWAN
+    bool "Enable LoRaWAN integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_USB_CDC
+    bool "Enable USB CDC service interface profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_SERIAL
+    bool "Enable UART/RS-232/RS-485 serial integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_MODBUS
+    bool "Enable Modbus RTU/TCP integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_CAN
+    bool "Enable CAN/CAN-FD integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_NFC
+    bool "Enable NFC provisioning interface profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_UWB
+    bool "Enable UWB ranging integration profile"
+    depends on MDP_COMM
+    default n
+
+config MDP_WIFI
+    bool "Enable MDP Wi-Fi interface manager"
+    depends on NETWORKING && NET_L2_WIFI_MGMT
+    default n
+    help
+      Enables the hardware-independent MDP Wi-Fi station manager. A Zephyr
+      Wi-Fi driver and board-specific bus/devicetree configuration are still
+      required for each radio module.
+
+config MDP_WIFI_AP
+    bool "Enable always-on SoftAP + AP+STA recovery hotspot"
+    depends on MDP_WIFI && NET_DHCPV4_SERVER
+    default n
+    help
+      Starts an open SoftAP named {product_id}-XXXXXX at 192.168.4.1 for
+      Wi-Fi provisioning, bedside app access, and offline recovery.
+
+config MDP_HTTP_PORTAL
+    bool "Enable captive portal and local HTTP JSON APIs"
+    depends on MDP_WIFI_AP && NET_SOCKETS
+    default y
+    help
+      Serves setup UI and /api/config /api/devices /api/gpio /api/live on the
+      SoftAP (and STA when associated).
+
+config MDP_NET_OUTBOX_DEPTH
+    int "Bounded outbound message queue depth"
+    range 1 64
+    default 8
+    help
+      Number of outbound telemetry messages buffered in RAM. This is not
+      power-loss-persistent storage.
+
+config MDP_NET_TOPIC_MAX
+    int "Maximum outbound topic length"
+    range 16 128
+    default 64
+
+config MDP_NET_PAYLOAD_MAX
+    int "Maximum outbound payload size"
+    range 16 512
+    default 128
+
+endmenu
+
+
+
+
+# Load Zephyr's root configuration tree after declaring MDP-owned options.
+source "Kconfig.zephyr"
+
+config MDP_PINMUX_MAX_ROUTES
+    int "Maximum verified pin routes"
+    depends on MDP_PINMUX
+    default 128
+    range 1 512
+
+
+
+menu "MDP-OS Display and Local UI"
+
+config MDP_DISPLAY
+    bool "Enable MDP display service"
+    depends on DISPLAY
+    default n
+    help
+      Uses Zephyr's display driver API through the zephyr,display chosen node.
+      The display controller, transport, pins, resolution and power controls
+      must be described by an exact board/shield Devicetree configuration.
+
+config MDP_DISPLAY_TOUCH
+    bool "Enable MDP touchscreen event bridge"
+    depends on MDP_DISPLAY && INPUT
+    default n
+    help
+      Receives touchscreen, button and pointer events from Zephyr Input. A
+      touchscreen is a separate input device and is not inferred from the
+      display panel model. Enable only when the board has an Input device.
+
+config MDP_UI_LVGL
+    bool "Enable MDP local LVGL status UI"
+    depends on MDP_DISPLAY && LVGL
+    default n
+    help
+      Adds a minimal engineering status screen. Product-specific clinical
+      screens must be built and validated separately. Enable the Zephyr LVGL
+      workqueue/mutex integration when using this option.
+
+config MDP_DISPLAY_DIAGNOSTICS
+    bool "Enable display diagnostics and capability logging"
+    depends on MDP_DISPLAY
+    default y
+    help
+      Logs selected display dimensions, pixel formats, orientation and e-paper
+      capability. It does not perform panel optical or touch calibration.
+
+config MDP_DISPLAY_MAX_INSTANCES
+    int "Maximum independent display devices"
+    depends on MDP_DISPLAY
+    range 1 8
+    default 5
+    help
+      Static multi-display registry size. Additional devices must be registered
+      by an exact board adapter using their Zephyr device objects.
+
+config MDP_DISPLAY_POWER
+    bool "Enable display dimming, sleep and wake policy"
+    depends on MDP_DISPLAY
+    default y
+    help
+      Applies configured idle dim/sleep policy. Active UI alarms override the
+      idle policy and request full brightness/unblank. This is not a substitute
+      for independent audible/visual/hardware alarm annunciation.
+
+config MDP_DISPLAY_ACCELERATION
+    bool "Enable board display DMA/accelerator extension hooks"
+    depends on MDP_DISPLAY
+    default y
+    help
+      Allows exact board/display providers to register synchronous blit/DMA
+      backends and cache maintenance callbacks. No hardware acceleration is
+      inferred from the MCU family or enabled automatically.
+
+config MDP_WAVEFORM_VIEW
+    bool "Enable bounded physiological waveform display buffer"
+    depends on MDP_DISPLAY
+    default y
+    help
+      Maintains bounded ECG/PPG/respiration sample histories and an RGB565
+      software renderer. It displays supplied samples only; it does not perform
+      diagnostic interpretation or clinical alarm detection.
+
+config MDP_WAVEFORM_VIEW_POINTS
+    int "Waveform history points per channel"
+    depends on MDP_WAVEFORM_VIEW
+    range 64 1024
+    default 256
+
+config MDP_UI_WAVEFORM
+    bool "Enable LVGL waveform page"
+    depends on MDP_UI_LVGL && MDP_WAVEFORM_VIEW
+    default y
+    help
+      Adds an optional LVGL chart page. Acquisition threads submit samples to a
+      bounded buffer; chart refresh is deferred to a work item.
+
+config MDP_UI_WAVEFORM_REFRESH_MS
+    int "Waveform UI refresh interval (milliseconds)"
+    depends on MDP_UI_WAVEFORM
+    range 20 1000
+    default 40
+    help
+      Refresh interval for the display task only. It does not change sensor
+      sampling frequency, data acquisition timing or alarm evaluation timing.
+
+config MDP_UI_ALARM_OVERLAY
+    bool "Enable LVGL top-layer alarm presentation"
+    depends on MDP_UI_LVGL
+    default y
+    help
+      Keeps a text-labelled alarm overlay above normal LVGL screens. The screen
+      is a secondary annunciator only; independent alarm hardware is mandatory
+      where required by the product risk controls.
+
+config MDP_UI_ACCESSIBILITY
+    bool "Enable accessibility controls in local UI"
+    depends on MDP_UI_LVGL
+    default y
+
+config MDP_UI_PRODUCT_LAYOUTS
+    bool "Enable product UI layout profiles"
+    depends on MDP_UI_LVGL
+    default y
+
+endmenu
+
+menu "MDP-OS production integration backends"
+
+config MDP_ZEPHYR_DMA_STREAM
+    bool "Enable Zephyr peripheral-to-memory DMA streaming adapter"
+    depends on DMA
+    default n
+    help
+      Enables a bounded one-block-at-a-time adapter over Zephyr's generic DMA
+      API. A board provider must still configure the peripheral request slot,
+      trigger cadence, register address, DMA-capable memory and cache policy.
+      This option does not create a universal ADC/DMA driver or guarantee a
+      deterministic sample rate.
+
+config MDP_NVS_BACKEND
+    bool "Enable Zephyr NVS persistent storage/configuration backend"
+    depends on FLASH_MAP && NVS
+    default n
+    help
+      Uses the fixed partition node labelled storage_partition. The partition
+      size, erase geometry, wear budget and protection must be validated for
+      each exact board before enabling this option.
+
+config MDP_AI_ACCELERATOR_HOOKS
+    bool "Enable optional optimized AI kernel adapter hooks"
+    default y
+    help
+      Allows a target-specific CMSIS-NN, vendor DSP, or NPU adapter to register
+      a bounded dense-layer kernel. The built-in scalar int8 implementation
+      remains the fallback. Enabling this option does not add an accelerator.
+
+config MDP_AI_MICRO_MAX_LAYERS
+    int "Maximum layers in the built-in int8 dense inference runtime"
+    range 1 8
+    default 4
+
+config MDP_REQUIRE_PRODUCTION_SECURITY
+    bool "Fail closed when production security evidence is incomplete"
+    default n
+    help
+      Enables the product policy that blocks operation when board-provided
+      secure boot, key storage, signed update and rollback evidence is absent.
+
+endmenu
+
+config MDP_PSA_CREDENTIALS
+    bool "Enable PSA persistent AES-GCM credential key provisioning"
+    depends on PSA_CRYPTO_CLIENT
+    default n
+    help
+      Imports AES-256 keys into PSA persistent key storage. The selected PSA
+      implementation must use protected storage appropriate to the target.
+      This is not a general TLS certificate vault or proof of hardware isolation.

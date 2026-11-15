@@ -1,0 +1,9 @@
+{
+  "checked_contacts": 31,
+  "mismatches": [],
+  "connection_requirement": "Pin-number preserving harnesses; physical contact side and mechanical keying not yet verified",
+  "reserved_contacts": {
+    "power_to_main": "7/8 raw module rail intentionally NC on main",
+    "main_to_display": "3 host5V intentionally NC on UI adapter"
+  }
+}

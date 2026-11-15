@@ -1,0 +1,16 @@
+{
+  "product": "MDP-P02",
+  "components": 29,
+  "nets": 31,
+  "assigned_pin_connections": 116,
+  "netlist_mismatches": [],
+  "drc_categories": {
+    "lib_footprint_mismatch": 29,
+    "silk_overlap": 2,
+    "silk_over_copper": 3,
+    "unconnected_items": 82
+  },
+  "patient_ready": false,
+  "pcb_routing_complete": false,
+  "firmware_changed": false
+}

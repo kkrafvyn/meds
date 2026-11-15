@@ -1,0 +1,13 @@
+Reference,Preliminary value / candidate,Footprint,Status
+J1,MAIN IF-ALARM v0.1,MDP_ALM01:GH4,Draft; selection/assembly review pending
+J2,External active 5V sounder / <=40mA candidate,MDP_ALM01:GH2,Draft; selection/assembly review pending
+Q1,AO3400A 3V3 gate driver candidate,MDP_ALM01:SOT-23,Draft; selection/assembly review pending
+R1,100 gate series,MDP_ALM01:R_0805,Draft; selection/assembly review pending
+R2,100k gate default off,MDP_ALM01:R_0805,Draft; selection/assembly review pending
+D1,SS14 inductive clamp / K1 A2,MDP_ALM01:D_SMA,Draft; selection/assembly review pending
+R3,100k feedback divider top,MDP_ALM01:R_0805,Draft; selection/assembly review pending
+R4,150k feedback divider bottom,MDP_ALM01:R_0805,Draft; selection/assembly review pending
+R5,1k local red indicator series,MDP_ALM01:R_0805,Draft; selection/assembly review pending
+D2,Red LED 0805,MDP_ALM01:LED_0805,Draft; selection/assembly review pending
+C1,10u 10V local supply,MDP_ALM01:C_0805,Draft; selection/assembly review pending
+C2,100n 10V bypass,MDP_ALM01:C_0805,Draft; selection/assembly review pending

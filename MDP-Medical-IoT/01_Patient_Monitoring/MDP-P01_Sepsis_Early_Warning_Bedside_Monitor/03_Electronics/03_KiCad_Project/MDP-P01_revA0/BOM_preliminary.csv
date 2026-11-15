@@ -1,0 +1,29 @@
+Reference,Preliminary value / candidate,Footprint,Status
+U1,Raspberry Pi Pico RP2040 (socketed),MDP_P01:Pico_Socket,Draft; selection/assembly review pending
+J1,PPG module / MAX30102 candidate,MDP_P01:Header_5,Draft; selection/assembly review pending
+J2,Temperature / MLX90614 Bxx candidate,MDP_P01:Header_4,Draft; selection/assembly review pending
+J3,Respiration / ADXL355 module,MDP_P01:Header_5,Draft; selection/assembly review pending
+J4,ECG MODULE / SIMULATOR ONLY,MDP_P01:Header_6,Draft; selection/assembly review pending
+J5,Optional BMP390 module,MDP_P01:Header_4,Draft; selection/assembly review pending
+J6,"SPI TFT 3V3 logic, low power",MDP_P01:Header_7,Draft; selection/assembly review pending
+J7,microSD breakout 3V3 native,MDP_P01:Header_6,Draft; selection/assembly review pending
+J8,UART expansion 3V3 logic,MDP_P01:Header_4,Draft; selection/assembly review pending
+J9,Active piezo 3V3 external <=20mA,MDP_P01:Header_2,Draft; selection/assembly review pending
+J10,AUX ADC / simulator,MDP_P01:Header_2,Draft; selection/assembly review pending
+R1,4.7k SDA pullup,MDP_P01:R_0805,Draft; selection/assembly review pending
+R2,4.7k SCL pullup,MDP_P01:R_0805,Draft; selection/assembly review pending
+R3,1k ADC series,MDP_P01:R_0805,Draft; selection/assembly review pending
+C1,100n ADC filter,MDP_P01:C_0805,Draft; selection/assembly review pending
+C2,10u 10V X5R,MDP_P01:C_0805,Draft; selection/assembly review pending
+C3,100n 10V X7R,MDP_P01:C_0805,Draft; selection/assembly review pending
+U2,TPS3828-33DBVR watchdog,MDP_P01:SOT-23-5,Draft; selection/assembly review pending
+R4,10k reset pullup,MDP_P01:R_0805,Draft; selection/assembly review pending
+R5,10k MR pullup,MDP_P01:R_0805,Draft; selection/assembly review pending
+R6,100k WDI pulldown,MDP_P01:R_0805,Draft; selection/assembly review pending
+C4,100n watchdog bypass,MDP_P01:C_0805,Draft; selection/assembly review pending
+J11,Manual reset jumper,MDP_P01:Header_2,Draft; selection/assembly review pending
+Q1,2N7002 candidate G/S/D,MDP_P01:SOT-23,Draft; selection/assembly review pending
+R7,100 gate series,MDP_P01:R_0805,Draft; selection/assembly review pending
+R8,100k gate pulldown,MDP_P01:R_0805,Draft; selection/assembly review pending
+R9,1k LED series,MDP_P01:R_0805,Draft; selection/assembly review pending
+D1,Red LED 0805,MDP_P01:LED_0805,Draft; selection/assembly review pending

@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\ponk3\Desktop\meds\MDP-Medical-IoT\00_Shared_Ecosystem\02_Common_Electronics\MDP-BAT01_Battery_Source_Selector\KiCad\MDP-BAT01_revA0\MDP-BAT01.kicad_sch</source>
+    <date>2026-11-10T08:27:39</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>MDP-BAT01 / MODULAR BATTERY SYSTEM</title>
+        <company/>
+        <rev>A0</rev>
+        <date>2026-11-10</date>
+        <source>MDP-BAT01.kicad_sch</source>
+        <comment number="1" value="ENGINEERING DRAFT / 8H TARGET UNVERIFIED / NOT FOR PATIENT USE"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10u25V X7R input1 / DC bias review</value>
+      <footprint>MDP_BAT01:C1210</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_C1" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7799a61-56ed-4e8e-82c8-8319918c42fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u25V X7R input2 / DC bias review</value>
+      <footprint>MDP_BAT01:C1210</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_C2" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81ea22d7-c637-43d3-aa72-4595874c03d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>22u25V X7R output / DC bias review</value>
+      <footprint>MDP_BAT01:C1210</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_C3" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17215a55-707f-49ed-98e7-a6194e8bbd78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>470u25V SMD Al bulk / exact case and ESR pending</value>
+      <footprint>MDP_BAT01:CP10</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:CP10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_C4" description="Polarized capacitor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a1241bf-018b-428f-905c-69a95112cbe7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n25V local bypass1</value>
+      <footprint>MDP_BAT01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_C5" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>772c10ff-33a0-471b-bf83-cd2c3393feda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n25V local bypass2</value>
+      <footprint>MDP_BAT01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_C6" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4407d901-31cd-4029-abf7-9fee0e3d666f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100n16V slew capacitor</value>
+      <footprint>MDP_BAT01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_C7" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6227f6f9-ce0c-461e-802d-fbb777f6cb95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>PTC1.5A hold / exact MPN pending</value>
+      <footprint>MDP_BAT01:Fuse1812</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:Fuse1812</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_F1" description="Resettable fuse, polymeric positive temperature coefficient"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>545cbc10-632b-4096-90a3-1938dcc0dff3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F2">
+      <value>PTC1.5A hold / exact MPN pending</value>
+      <footprint>MDP_BAT01:Fuse1812</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:Fuse1812</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_F2" description="Resettable fuse, polymeric positive temperature coefficient"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d62e64d-909c-408f-a74a-3e5b3523ec18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>PMM1 APPLICATION OUTPUT / CUSTOM HARNESS</value>
+      <footprint>MDP_BAT01:GH4</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:GH4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_J1" description=""/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4446de1-8acb-49e5-b4c6-db742a843fce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>PMM2 APPLICATION OUTPUT / CUSTOM HARNESS</value>
+      <footprint>MDP_BAT01:GH4</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:GH4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_J2" description=""/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d694d01d-7387-4ec7-8c40-f4c9dfa40cb2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>RAW 9..15V TO EN01 / NOT TO OEM</value>
+      <footprint>MDP_BAT01:GH4</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:GH4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_J3" description=""/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8cc54753-4c2c-4f6a-864e-15310c1b46b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>BMON STATUS / IF-SRC v0.1</value>
+      <footprint>MDP_BAT01:GH3</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:GH3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_J4" description=""/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d37ab441-f7f9-4509-956a-6499b1b73b3f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>160k1% OV1 upper</value>
+      <footprint>MDP_BAT01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_R1" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c19f555-739d-4113-9c53-e81616ae3065</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k1% OV1 lower</value>
+      <footprint>MDP_BAT01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_R2" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d870d74-c478-4459-9509-02ad0c852743</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>160k1% OV2 upper</value>
+      <footprint>MDP_BAT01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_R3" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48432ad7-677e-420f-843a-83bd5e05c294</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k1% OV2 lower</value>
+      <footprint>MDP_BAT01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_R4" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5af69ac-c8c5-437f-878b-142ae071bec2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>56.2k1% current limit / approx2.04A typical</value>
+      <footprint>MDP_BAT01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_R5" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dab5f1db-7fd8-40b6-b0ea-baa5aba088a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k status pullup</value>
+      <footprint>MDP_BAT01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_R6" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fdcef89a-7e86-41ad-a02f-e7686d562d8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>TPS2121RUXR dual PMM source selector</value>
+      <footprint>MDP_BAT01:QFN12</footprint>
+      <fields>
+        <field name="Footprint">MDP_BAT01:QFN12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BAT01" part="Part_U1" description=""/>
+      <property name="Sheetname" value="MDP-BAT01"/>
+      <property name="Sheetfile" value="MDP-BAT01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7a4ce794-211d-406f-bad2-9ee2ffb41034</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="MDP_BAT01" part="Part_C1">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BAT01:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_C2">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BAT01:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_C3">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BAT01:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_C4">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint">MDP_BAT01:CP10</field>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_C5">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BAT01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_C6">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BAT01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_C7">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BAT01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_F1">
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse</field>
+        <field name="Footprint">MDP_BAT01:Fuse1812</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_F2">
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse</field>
+        <field name="Footprint">MDP_BAT01:Fuse1812</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">PMM1 APPLICATION OUTPUT / CUSTOM HARNESS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="PMM1_RAW" type="passive"/>
+        <pin num="4" name="PMM1_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">PMM2 APPLICATION OUTPUT / CUSTOM HARNESS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="PMM2_RAW" type="passive"/>
+        <pin num="4" name="PMM2_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">RAW 9..15V TO EN01 / NOT TO OEM</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="V_RAW" type="passive"/>
+        <pin num="4" name="V_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">BMON STATUS / IF-SRC v0.1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="+3V3" type="power_out"/>
+        <pin num="3" name="ENERGY_SRC1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_R1">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_R2">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_R3">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_R4">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_R5">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_R6">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BAT01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BAT01" part="Part_U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">TPS2121RUXR dual PMM source selector</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="passive"/>
+        <pin num="2" name="IN2" type="passive"/>
+        <pin num="3" name="CP2" type="passive"/>
+        <pin num="4" name="OV2" type="passive"/>
+        <pin num="5" name="OV1" type="passive"/>
+        <pin num="6" name="PR1" type="passive"/>
+        <pin num="7" name="IN1" type="passive"/>
+        <pin num="8" name="OUT" type="passive"/>
+        <pin num="9" name="ST" type="passive"/>
+        <pin num="10" name="ILM" type="passive"/>
+        <pin num="11" name="SS" type="passive"/>
+        <pin num="12" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="MDP_BAT01">
+      <uri>${KIPRJMOD}/MDP_BAT01.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="J4" pin="2" pinfunction="+3V3_2" pintype="power_out"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/ENERGY_SRC1" class="Default">
+      <node ref="J4" pin="3" pinfunction="ENERGY_SRC1_3" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="ST_9" pintype="passive"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="GND_12" pintype="power_in"/>
+      <node ref="U1" pin="3" pinfunction="CP2_3" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="PR1_6" pintype="passive"/>
+    </net>
+    <net code="4" name="/ILIM" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="ILM_10" pintype="passive"/>
+    </net>
+    <net code="5" name="/OV1" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="OV1_5" pintype="passive"/>
+    </net>
+    <net code="6" name="/OV2" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="OV2_4" pintype="passive"/>
+    </net>
+    <net code="7" name="/PMM1_FUSED" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IN1_7" pintype="passive"/>
+    </net>
+    <net code="8" name="/PMM1_RAW" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="PMM1_RAW_3" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="PMM1_RAW_4" pintype="passive"/>
+    </net>
+    <net code="9" name="/PMM2_FUSED" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="F2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="IN2_2" pintype="passive"/>
+    </net>
+    <net code="10" name="/PMM2_RAW" class="Default">
+      <node ref="F2" pin="1" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="PMM2_RAW_3" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="PMM2_RAW_4" pintype="passive"/>
+    </net>
+    <net code="11" name="/SOFTSTART" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="SS_11" pintype="passive"/>
+    </net>
+    <net code="12" name="/V_RAW" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="V_RAW_3" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="V_RAW_4" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="OUT_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="OUT_8" pintype="passive"/>
+    </net>
+  </nets>
+</export>

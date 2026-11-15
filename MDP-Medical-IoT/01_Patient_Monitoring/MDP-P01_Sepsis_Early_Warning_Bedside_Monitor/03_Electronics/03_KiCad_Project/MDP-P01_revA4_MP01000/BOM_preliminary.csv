@@ -1,0 +1,26 @@
+Reference,Preliminary value / candidate,Footprint,Status
+U1,ESP32-S3-DevKitC-1 N8R8 socket,MDP_P01:ESP32S3_Socket,Draft; selection/assembly review pending
+U2,TI MAX3232EIDR 3V3 RS232,MDP_P01:SOIC16,Draft; selection/assembly review pending
+J1,MP01000 X2 HOST HARNESS / verify cable orientation,MDP_P01:Header_16,Draft; selection/assembly review pending
+J2,MP01000 X3 POWER HARNESS,MDP_P01:Header_3,Draft; selection/assembly review pending
+J3,MODULE INPUT / nominal 12V regulated bench supply,MDP_P01:Header_2,Draft; selection/assembly review pending
+F1,PTC 0.5A hold preliminary,MDP_P01:Fuse1812,Draft; selection/assembly review pending
+D1,SS34 / 3A 40V reverse polarity candidate,MDP_P01:D_SMA,Draft; selection/assembly review pending
+C1,100n 16V X7R,MDP_P01:C_0805,Draft; selection/assembly review pending
+C2,100n 16V X7R,MDP_P01:C_0805,Draft; selection/assembly review pending
+C3,100n 16V X7R,MDP_P01:C_0805,Draft; selection/assembly review pending
+C4,100n 16V X7R,MDP_P01:C_0805,Draft; selection/assembly review pending
+C5,100n 16V X7R,MDP_P01:C_0805,Draft; selection/assembly review pending
+C6,10u 25V X7R input buffer / bias derating review,MDP_P01:C_0805,Draft; selection/assembly review pending
+Q1,2N7002 module power-down pull-low,MDP_P01:SOT-23,Draft; selection/assembly review pending
+R1,100 gate series,MDP_P01:R_0805,Draft; selection/assembly review pending
+R2,100k default gate low,MDP_P01:R_0805,Draft; selection/assembly review pending
+J4,SPI DISPLAY / connector order is project-defined,MDP_P01:Header_7,Draft; selection/assembly review pending
+J5,SPI STORAGE / module selection pending,MDP_P01:Header_6,Draft; selection/assembly review pending
+U3,TPS3828-33DBVR reset watchdog,MDP_P01:SOT-23-5,Draft; selection/assembly review pending
+R3,10k reset pullup,MDP_P01:R_0805,Draft; selection/assembly review pending
+R4,10k MR pullup,MDP_P01:R_0805,Draft; selection/assembly review pending
+R5,100k WDI pulldown,MDP_P01:R_0805,Draft; selection/assembly review pending
+C7,100n watchdog bypass,MDP_P01:C_0805,Draft; selection/assembly review pending
+J6,Reset jumper,MDP_P01:Header_2,Draft; selection/assembly review pending
+J7,ALARM DRIVER INTERFACE / not independent fallback,MDP_P01:Header_3,Draft; selection/assembly review pending

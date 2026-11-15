@@ -1,0 +1,15 @@
+Reference,Preliminary value / candidate,Footprint,Status
+U1,TI MAX3232EIDR SMD,MDP_MEA01:SOIC16,Draft; selection/assembly review pending
+J1,MAIN BOARD / IF-MEAS v0.1,MDP_MEA01:GH5,Draft; selection/assembly review pending
+J2,MP01000 X2 HARNESS / only system side,MDP_MEA01:GH3,Draft; selection/assembly review pending
+J3,MP01000 X3 HARNESS / custom order GND VIN OFF,MDP_MEA01:GH4,Draft; selection/assembly review pending
+J4,POWER CARD VIN_PROT BRANCH,MDP_MEA01:GH2,Draft; selection/assembly review pending
+C1,100n 16V X7R pump,MDP_MEA01:C_0805,Draft; selection/assembly review pending
+C2,100n 16V X7R pump,MDP_MEA01:C_0805,Draft; selection/assembly review pending
+C3,100n 16V X7R reservoir,MDP_MEA01:C_0805,Draft; selection/assembly review pending
+C4,100n 16V X7R reservoir,MDP_MEA01:C_0805,Draft; selection/assembly review pending
+C5,100n 10V bypass,MDP_MEA01:C_0805,Draft; selection/assembly review pending
+C6,10u 25V module buffer / transient review,MDP_MEA01:C_0805,Draft; selection/assembly review pending
+Q1,2N7002 module OFF pull-down,MDP_MEA01:SOT-23,Draft; selection/assembly review pending
+R1,100 gate series,MDP_MEA01:R_0805,Draft; selection/assembly review pending
+R2,100k default released,MDP_MEA01:R_0805,Draft; selection/assembly review pending

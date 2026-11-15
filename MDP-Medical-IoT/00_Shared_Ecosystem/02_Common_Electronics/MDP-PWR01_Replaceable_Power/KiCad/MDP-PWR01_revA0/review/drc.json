@@ -1,0 +1,2092 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-09T17:55:46",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 53.0
+                    },
+                    "uuid": "5ec08c34-9e93-4f12-aceb-ec9ce750d033"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 53.0
+                    },
+                    "uuid": "cb75611f-4ca8-4983-8eb7-d89be6a7088b"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 82.0
+                    },
+                    "uuid": "a2fc7780-0d53-419f-a48a-7a53a21b1eca"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 53.0
+                    },
+                    "uuid": "cb75611f-4ca8-4983-8eb7-d89be6a7088b"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 82.0
+                    },
+                    "uuid": "fab952d4-52f9-4bde-9a92-2d9be5374c4e"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 53.0
+                    },
+                    "uuid": "cb75611f-4ca8-4983-8eb7-d89be6a7088b"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Pad net (VIN_PROT) doesn't match net given by schematic (/VIN_PROT)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_PROT) doesn't match net given by schematic (/VIN_PROT)",
+            "items": [
+                {
+                    "description": "Pad 1 [BST] of C3 on F.Cu",
+                    "pos": {
+                        "x": 83.05,
+                        "y": 69.0
+                    },
+                    "uuid": "8fcab996-2ba6-4e37-8313-be9ac1a3cf10"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 2 [SW] of C3 on F.Cu",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 69.0
+                    },
+                    "uuid": "1e36b295-7e96-456f-a51a-a71b62e7b4c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (BST) doesn't match net given by schematic (/BST)",
+            "items": [
+                {
+                    "description": "Pad 1 [BST] of C3 on F.Cu",
+                    "pos": {
+                        "x": 83.05,
+                        "y": 69.0
+                    },
+                    "uuid": "8fcab996-2ba6-4e37-8313-be9ac1a3cf10"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (SW) doesn't match net given by schematic (/SW)",
+            "items": [
+                {
+                    "description": "Pad 2 [SW] of C3 on F.Cu",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 69.0
+                    },
+                    "uuid": "1e36b295-7e96-456f-a51a-a71b62e7b4c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (+5V) doesn't match net given by schematic (/+5V)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (+5V) doesn't match net given by schematic (/+5V)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_PROT) doesn't match net given by schematic (/VIN_PROT)",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_PROT] of D1 on F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 65.0
+                    },
+                    "uuid": "e092a9e8-b915-4f8c-82db-96bdde4366ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_FUSED) doesn't match net given by schematic (/VIN_FUSED)",
+            "items": [
+                {
+                    "description": "Pad 2 [VIN_FUSED] of D1 on F.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 65.0
+                    },
+                    "uuid": "7c00314a-7875-4f2e-ac99-32554d25fcd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of D2 on F.Cu",
+                    "pos": {
+                        "x": 104.0625,
+                        "y": 75.0
+                    },
+                    "uuid": "1b93e654-ec11-4f3e-b338-e1eb7d65f3ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (LED_A) doesn't match net given by schematic (/LED_A)",
+            "items": [
+                {
+                    "description": "Pad 2 [LED_A] of D2 on F.Cu",
+                    "pos": {
+                        "x": 105.9375,
+                        "y": 75.0
+                    },
+                    "uuid": "3ee78eb6-7330-4969-9c8c-cca05bb6f23e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_RAW) doesn't match net given by schematic (/VIN_RAW)",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_RAW] of F1 on F.Cu",
+                    "pos": {
+                        "x": 67.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "0fa0ef3b-a818-4956-92a3-9d3468164575"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_FUSED) doesn't match net given by schematic (/VIN_FUSED)",
+            "items": [
+                {
+                    "description": "Pad 2 [VIN_FUSED] of F1 on F.Cu",
+                    "pos": {
+                        "x": 72.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "77fdca82-18c5-42c7-b525-1ad163c85f18"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_RAW) doesn't match net given by schematic (/VIN_RAW)",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_RAW] of J1 on F.Cu",
+                    "pos": {
+                        "x": 64.375,
+                        "y": 66.95
+                    },
+                    "uuid": "e9d80ce5-9b8a-450f-8a40-da6df46d2475"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 65.625,
+                        "y": 66.95
+                    },
+                    "uuid": "f713e40e-905f-46eb-9a0b-6110cc6a1546"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 100.875,
+                        "y": 66.95
+                    },
+                    "uuid": "3d46cb6e-e65d-49fb-a241-9adcbe5905c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 102.125,
+                        "y": 66.95
+                    },
+                    "uuid": "d8adfcd0-7842-43f0-b970-8fa09346f36c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (+5V) doesn't match net given by schematic (/+5V)",
+            "items": [
+                {
+                    "description": "Pad 3 [+5V] of J2 on F.Cu",
+                    "pos": {
+                        "x": 103.375,
+                        "y": 66.95
+                    },
+                    "uuid": "bb1bdd99-f2b1-4256-baa8-ac30528b93fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (+5V) doesn't match net given by schematic (/+5V)",
+            "items": [
+                {
+                    "description": "Pad 4 [+5V] of J2 on F.Cu",
+                    "pos": {
+                        "x": 104.625,
+                        "y": 66.95
+                    },
+                    "uuid": "c3477076-b2eb-4e49-9afc-6c859b61bc65"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_PROT) doesn't match net given by schematic (/VIN_PROT)",
+            "items": [
+                {
+                    "description": "Pad 5 [VIN_PROT] of J2 on F.Cu",
+                    "pos": {
+                        "x": 105.875,
+                        "y": 66.95
+                    },
+                    "uuid": "94a91103-8aa5-4188-81ac-459de02f29c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_PROT) doesn't match net given by schematic (/VIN_PROT)",
+            "items": [
+                {
+                    "description": "Pad 6 [VIN_PROT] of J2 on F.Cu",
+                    "pos": {
+                        "x": 107.125,
+                        "y": 66.95
+                    },
+                    "uuid": "a0f6ea6d-0ed4-4ea5-aed2-80cc7a3e928e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (SW) doesn't match net given by schematic (/SW)",
+            "items": [
+                {
+                    "description": "Pad 1 [SW] of L1 on F.Cu",
+                    "pos": {
+                        "x": 88.25,
+                        "y": 65.0
+                    },
+                    "uuid": "560373e3-8d14-4aa6-a1a0-39f4d5a427d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (+5V) doesn't match net given by schematic (/+5V)",
+            "items": [
+                {
+                    "description": "Pad 2 [+5V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 93.75,
+                        "y": 65.0
+                    },
+                    "uuid": "53b4beeb-baec-484e-bd54-18f897331687"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (+5V) doesn't match net given by schematic (/+5V)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of R1 on F.Cu",
+                    "pos": {
+                        "x": 99.0875,
+                        "y": 75.0
+                    },
+                    "uuid": "9702d628-9b91-4d58-9130-9271bd872f5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (LED_A) doesn't match net given by schematic (/LED_A)",
+            "items": [
+                {
+                    "description": "Pad 2 [LED_A] of R1 on F.Cu",
+                    "pos": {
+                        "x": 100.9125,
+                        "y": 75.0
+                    },
+                    "uuid": "1ad1544b-7ba3-4927-93fd-ab9c0a8dba06"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (+5V) doesn't match net given by schematic (/+5V)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 64.05
+                    },
+                    "uuid": "dc88dd84-9bd7-4f1b-b596-de86a4567b9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_PROT) doesn't match net given by schematic (/VIN_PROT)",
+            "items": [
+                {
+                    "description": "Pad 2 [VIN_PROT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "67cfa732-5c5e-4b30-952a-d23708bcc8a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (VIN_PROT) doesn't match net given by schematic (/VIN_PROT)",
+            "items": [
+                {
+                    "description": "Pad 3 [VIN_PROT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 65.95
+                    },
+                    "uuid": "0db19833-9101-4a03-8864-9a2d643f8d83"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (GND) doesn't match net given by schematic (/GND)",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 65.95
+                    },
+                    "uuid": "bdd7f202-9d5a-4c6e-ac47-38e7457441c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (SW) doesn't match net given by schematic (/SW)",
+            "items": [
+                {
+                    "description": "Pad 5 [SW] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "c7c609dc-24ea-45c8-880f-99a88ecb0382"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (BST) doesn't match net given by schematic (/BST)",
+            "items": [
+                {
+                    "description": "Pad 6 [BST] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 64.05
+                    },
+                    "uuid": "fc321111-6b0b-4e05-90bc-0652a37b7661"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 53.0
+                    },
+                    "uuid": "cb75611f-4ca8-4983-8eb7-d89be6a7088b"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 53.0
+                    },
+                    "uuid": "5ec08c34-9e93-4f12-aceb-ec9ce750d033"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 82.0
+                    },
+                    "uuid": "a2fc7780-0d53-419f-a48a-7a53a21b1eca"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 82.0
+                    },
+                    "uuid": "fab952d4-52f9-4bde-9a92-2d9be5374c4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "MDP-PWR01.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+5V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 93.75,
+                        "y": 65.0
+                    },
+                    "uuid": "53b4beeb-baec-484e-bd54-18f897331687"
+                },
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+5V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 93.75,
+                        "y": 65.0
+                    },
+                    "uuid": "53b4beeb-baec-484e-bd54-18f897331687"
+                },
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+5V] of L1 on F.Cu",
+                    "pos": {
+                        "x": 93.75,
+                        "y": 65.0
+                    },
+                    "uuid": "53b4beeb-baec-484e-bd54-18f897331687"
+                },
+                {
+                    "description": "Pad 1 [+5V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 64.05
+                    },
+                    "uuid": "dc88dd84-9bd7-4f1b-b596-de86a4567b9f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                },
+                {
+                    "description": "Pad 3 [+5V] of J2 on F.Cu",
+                    "pos": {
+                        "x": 103.375,
+                        "y": 66.95
+                    },
+                    "uuid": "bb1bdd99-f2b1-4256-baa8-ac30528b93fa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of R1 on F.Cu",
+                    "pos": {
+                        "x": 99.0875,
+                        "y": 75.0
+                    },
+                    "uuid": "9702d628-9b91-4d58-9130-9271bd872f5b"
+                },
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [+5V] of J2 on F.Cu",
+                    "pos": {
+                        "x": 104.625,
+                        "y": 66.95
+                    },
+                    "uuid": "c3477076-b2eb-4e49-9afc-6c859b61bc65"
+                },
+                {
+                    "description": "Pad 3 [+5V] of J2 on F.Cu",
+                    "pos": {
+                        "x": 103.375,
+                        "y": 66.95
+                    },
+                    "uuid": "bb1bdd99-f2b1-4256-baa8-ac30528b93fa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [BST] of C3 on F.Cu",
+                    "pos": {
+                        "x": 83.05,
+                        "y": 69.0
+                    },
+                    "uuid": "8fcab996-2ba6-4e37-8313-be9ac1a3cf10"
+                },
+                {
+                    "description": "Pad 6 [BST] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 64.05
+                    },
+                    "uuid": "fc321111-6b0b-4e05-90bc-0652a37b7661"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                },
+                {
+                    "description": "Pad 2 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 65.625,
+                        "y": 66.95
+                    },
+                    "uuid": "f713e40e-905f-46eb-9a0b-6110cc6a1546"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [SW] of C3 on F.Cu",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 69.0
+                    },
+                    "uuid": "1e36b295-7e96-456f-a51a-a71b62e7b4c1"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 65.95
+                    },
+                    "uuid": "bdd7f202-9d5a-4c6e-ac47-38e7457441c4"
+                },
+                {
+                    "description": "Pad 2 [SW] of C3 on F.Cu",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 69.0
+                    },
+                    "uuid": "1e36b295-7e96-456f-a51a-a71b62e7b4c1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                },
+                {
+                    "description": "Pad 2 [SW] of C3 on F.Cu",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 69.0
+                    },
+                    "uuid": "1e36b295-7e96-456f-a51a-a71b62e7b4c1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                },
+                {
+                    "description": "Pad 1 [GND] of D2 on F.Cu",
+                    "pos": {
+                        "x": 104.0625,
+                        "y": 75.0
+                    },
+                    "uuid": "1b93e654-ec11-4f3e-b338-e1eb7d65f3ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 100.875,
+                        "y": 66.95
+                    },
+                    "uuid": "3d46cb6e-e65d-49fb-a241-9adcbe5905c6"
+                },
+                {
+                    "description": "Pad 2 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 102.125,
+                        "y": 66.95
+                    },
+                    "uuid": "d8adfcd0-7842-43f0-b970-8fa09346f36c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 100.875,
+                        "y": 66.95
+                    },
+                    "uuid": "3d46cb6e-e65d-49fb-a241-9adcbe5905c6"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 100.875,
+                        "y": 66.95
+                    },
+                    "uuid": "3d46cb6e-e65d-49fb-a241-9adcbe5905c6"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [LED_A] of R1 on F.Cu",
+                    "pos": {
+                        "x": 100.9125,
+                        "y": 75.0
+                    },
+                    "uuid": "1ad1544b-7ba3-4927-93fd-ab9c0a8dba06"
+                },
+                {
+                    "description": "Pad 2 [LED_A] of D2 on F.Cu",
+                    "pos": {
+                        "x": 105.9375,
+                        "y": 75.0
+                    },
+                    "uuid": "3ee78eb6-7330-4969-9c8c-cca05bb6f23e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [SW] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "c7c609dc-24ea-45c8-880f-99a88ecb0382"
+                },
+                {
+                    "description": "Pad 2 [SW] of C3 on F.Cu",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 69.0
+                    },
+                    "uuid": "1e36b295-7e96-456f-a51a-a71b62e7b4c1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [SW] of L1 on F.Cu",
+                    "pos": {
+                        "x": 88.25,
+                        "y": 65.0
+                    },
+                    "uuid": "560373e3-8d14-4aa6-a1a0-39f4d5a427d6"
+                },
+                {
+                    "description": "Pad 5 [SW] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "c7c609dc-24ea-45c8-880f-99a88ecb0382"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [VIN_FUSED] of F1 on F.Cu",
+                    "pos": {
+                        "x": 72.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "77fdca82-18c5-42c7-b525-1ad163c85f18"
+                },
+                {
+                    "description": "Pad 2 [VIN_FUSED] of D1 on F.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 65.0
+                    },
+                    "uuid": "7c00314a-7875-4f2e-ac99-32554d25fcd6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                },
+                {
+                    "description": "Pad 1 [VIN_PROT] of D1 on F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 65.0
+                    },
+                    "uuid": "e092a9e8-b915-4f8c-82db-96bdde4366ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [VIN_PROT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 65.95
+                    },
+                    "uuid": "0db19833-9101-4a03-8864-9a2d643f8d83"
+                },
+                {
+                    "description": "Pad 2 [VIN_PROT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "67cfa732-5c5e-4b30-952a-d23708bcc8a0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [VIN_PROT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 65.95
+                    },
+                    "uuid": "0db19833-9101-4a03-8864-9a2d643f8d83"
+                },
+                {
+                    "description": "Pad 5 [VIN_PROT] of J2 on F.Cu",
+                    "pos": {
+                        "x": 105.875,
+                        "y": 66.95
+                    },
+                    "uuid": "94a91103-8aa5-4188-81ac-459de02f29c6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [BST] of C3 on F.Cu",
+                    "pos": {
+                        "x": 83.05,
+                        "y": 69.0
+                    },
+                    "uuid": "8fcab996-2ba6-4e37-8313-be9ac1a3cf10"
+                },
+                {
+                    "description": "Pad 2 [VIN_PROT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "67cfa732-5c5e-4b30-952a-d23708bcc8a0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [BST] of C3 on F.Cu",
+                    "pos": {
+                        "x": 83.05,
+                        "y": 69.0
+                    },
+                    "uuid": "8fcab996-2ba6-4e37-8313-be9ac1a3cf10"
+                },
+                {
+                    "description": "Pad 1 [+5V] of C5 on F.Cu",
+                    "pos": {
+                        "x": 95.525,
+                        "y": 69.0
+                    },
+                    "uuid": "3f8fd7e9-61c1-4fa9-92f6-762298e161d8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [VIN_PROT] of J2 on F.Cu",
+                    "pos": {
+                        "x": 105.875,
+                        "y": 66.95
+                    },
+                    "uuid": "94a91103-8aa5-4188-81ac-459de02f29c6"
+                },
+                {
+                    "description": "Pad 6 [VIN_PROT] of J2 on F.Cu",
+                    "pos": {
+                        "x": 107.125,
+                        "y": 66.95
+                    },
+                    "uuid": "a0f6ea6d-0ed4-4ea5-aed2-80cc7a3e928e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_RAW] of J1 on F.Cu",
+                    "pos": {
+                        "x": 64.375,
+                        "y": 66.95
+                    },
+                    "uuid": "e9d80ce5-9b8a-450f-8a40-da6df46d2475"
+                },
+                {
+                    "description": "Pad 1 [VIN_RAW] of F1 on F.Cu",
+                    "pos": {
+                        "x": 67.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "0fa0ef3b-a818-4956-92a3-9d3468164575"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] of J2 on F.Cu",
+                    "pos": {
+                        "x": 99.025,
+                        "y": 63.6
+                    },
+                    "uuid": "8922631f-b83c-43e5-a6a7-55358b9f277b"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 67.475,
+                        "y": 63.6
+                    },
+                    "uuid": "b9ffc62e-b73e-42c6-aa9b-b136e4def113"
+                },
+                {
+                    "description": "Pad 1 [VIN_RAW] of F1 on F.Cu",
+                    "pos": {
+                        "x": 67.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "0fa0ef3b-a818-4956-92a3-9d3468164575"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [VIN_FUSED] of F1 on F.Cu",
+                    "pos": {
+                        "x": 72.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "77fdca82-18c5-42c7-b525-1ad163c85f18"
+                },
+                {
+                    "description": "Pad 1 [VIN_PROT] of D1 on F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 65.0
+                    },
+                    "uuid": "e092a9e8-b915-4f8c-82db-96bdde4366ac"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 69.0
+                    },
+                    "uuid": "1406167f-1eff-4deb-b95e-c180534743b9"
+                },
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 65.0
+                    },
+                    "uuid": "aa0e827c-0d54-4736-b39c-23ace4716ec0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 69.0
+                    },
+                    "uuid": "1406167f-1eff-4deb-b95e-c180534743b9"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 65.0
+                    },
+                    "uuid": "c1eebcb4-1564-417d-8229-ee09f9d91776"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 65.0
+                    },
+                    "uuid": "15331707-97fa-41bc-bd96-0f9e1e4a5902"
+                },
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 65.0
+                    },
+                    "uuid": "36745536-41b1-406b-8126-fcb6d6d08f8a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 65.0
+                    },
+                    "uuid": "15331707-97fa-41bc-bd96-0f9e1e4a5902"
+                },
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 62.0
+                    },
+                    "uuid": "bef97197-6196-4b33-b6f1-a2d4decda165"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 61.0
+                    },
+                    "uuid": "1f4de9e0-f497-4fed-bdc1-501779329b1e"
+                },
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 65.0
+                    },
+                    "uuid": "aa0e827c-0d54-4736-b39c-23ace4716ec0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 61.0
+                    },
+                    "uuid": "1f4de9e0-f497-4fed-bdc1-501779329b1e"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 65.0
+                    },
+                    "uuid": "c1eebcb4-1564-417d-8229-ee09f9d91776"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 65.0
+                    },
+                    "uuid": "36745536-41b1-406b-8126-fcb6d6d08f8a"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 65.0
+                    },
+                    "uuid": "6dbf24f8-3b4b-4e6f-b241-a7f8ccac8437"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 65.0
+                    },
+                    "uuid": "6de78cf5-901b-4c5e-b02b-77ce68521ad7"
+                },
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 62.0
+                    },
+                    "uuid": "bef97197-6196-4b33-b6f1-a2d4decda165"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] of J2 on F.Cu",
+                    "pos": {
+                        "x": 99.025,
+                        "y": 63.6
+                    },
+                    "uuid": "8922631f-b83c-43e5-a6a7-55358b9f277b"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 98.475,
+                        "y": 69.0
+                    },
+                    "uuid": "584ba531-83e4-40ff-a284-a4520b8b7d41"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 67.475,
+                        "y": 63.6
+                    },
+                    "uuid": "b9ffc62e-b73e-42c6-aa9b-b136e4def113"
+                },
+                {
+                    "description": "Pad 1 [VIN_RAW] of F1 on F.Cu",
+                    "pos": {
+                        "x": 67.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "0fa0ef3b-a818-4956-92a3-9d3468164575"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Footprint 'TSOT26' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 65.0
+                    },
+                    "uuid": "6de78cf5-901b-4c5e-b02b-77ce68521ad7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'GH2' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 65.0
+                    },
+                    "uuid": "6dbf24f8-3b4b-4e6f-b241-a7f8ccac8437"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'GH6' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 65.0
+                    },
+                    "uuid": "c1eebcb4-1564-417d-8229-ee09f9d91776"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Fuse1812' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 65.0
+                    },
+                    "uuid": "36745536-41b1-406b-8126-fcb6d6d08f8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_SMA' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 65.0
+                    },
+                    "uuid": "15331707-97fa-41bc-bd96-0f9e1e4a5902"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C1210' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 62.0
+                    },
+                    "uuid": "bef97197-6196-4b33-b6f1-a2d4decda165"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 61.0
+                    },
+                    "uuid": "3b7bc40e-a80a-4479-b53e-1512beb9a00c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 69.0
+                    },
+                    "uuid": "35acd539-28ac-475c-b030-c91225f6491e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L633' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 65.0
+                    },
+                    "uuid": "aa0e827c-0d54-4736-b39c-23ace4716ec0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C1210' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 61.0
+                    },
+                    "uuid": "1f4de9e0-f497-4fed-bdc1-501779329b1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C1210' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 69.0
+                    },
+                    "uuid": "1406167f-1eff-4deb-b95e-c180534743b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 75.0
+                    },
+                    "uuid": "eeda53b1-d350-4c26-8866-cd8abf297c29"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_0805' does not match copy in library 'MDP_PWR01'",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 75.0
+                    },
+                    "uuid": "c12df181-f3d3-4229-be11-360f88f03104"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 62.0
+                    },
+                    "uuid": "1b72fda6-3f32-4e59-bfa7-9e2809ece84a"
+                },
+                {
+                    "description": "Segment of C3 on f.silkscreen",
+                    "pos": {
+                        "x": 83.738748,
+                        "y": 69.735
+                    },
+                    "uuid": "a1537c18-e148-4e80-abe3-76952c047734"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J1 on f.silkscreen",
+                    "pos": {
+                        "x": 63.285,
+                        "y": 62.39
+                    },
+                    "uuid": "4723d154-cac5-43c8-b08e-6cc45f19c927"
+                },
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 62.0
+                    },
+                    "uuid": "6728540f-8a00-454e-a3a9-85e005427ccf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.0
+                    },
+                    "uuid": "3c3908b3-6d63-4675-a8ab-76b2ebca9e60"
+                },
+                {
+                    "description": "Segment of U1 on f.silkscreen",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.56
+                    },
+                    "uuid": "ef84f33d-c216-46b9-b131-57a41f75957c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.0
+                    },
+                    "uuid": "3c3908b3-6d63-4675-a8ab-76b2ebca9e60"
+                },
+                {
+                    "description": "Segment of U1 on f.silkscreen",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.56
+                    },
+                    "uuid": "44904b03-40fd-4592-a54d-27d497b8a458"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of L1 on f.silkscreen",
+                    "pos": {
+                        "x": 87.7,
+                        "y": 61.8
+                    },
+                    "uuid": "0f6b2886-e6ad-44e2-8aa5-64ffc8819384"
+                },
+                {
+                    "description": "Reference field of L1",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 62.0
+                    },
+                    "uuid": "3fc4f123-0575-4c54-9aea-a672219053e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 62.0
+                    },
+                    "uuid": "5e453748-ff40-4f77-827c-aaecb2345d06"
+                },
+                {
+                    "description": "Segment of J2 on f.silkscreen",
+                    "pos": {
+                        "x": 99.785,
+                        "y": 62.39
+                    },
+                    "uuid": "ab3a667d-8af4-4f10-a15b-b360ab502ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 62.0
+                    },
+                    "uuid": "1b72fda6-3f32-4e59-bfa7-9e2809ece84a"
+                },
+                {
+                    "description": "Pad 1 [BST] of C3 on F.Cu",
+                    "pos": {
+                        "x": 83.05,
+                        "y": 69.0
+                    },
+                    "uuid": "8fcab996-2ba6-4e37-8313-be9ac1a3cf10"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 62.0
+                    },
+                    "uuid": "1b72fda6-3f32-4e59-bfa7-9e2809ece84a"
+                },
+                {
+                    "description": "Pad 2 [SW] of C3 on F.Cu",
+                    "pos": {
+                        "x": 84.95,
+                        "y": 69.0
+                    },
+                    "uuid": "1e36b295-7e96-456f-a51a-a71b62e7b4c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J1 on f.silkscreen",
+                    "pos": {
+                        "x": 67.985,
+                        "y": 65.26
+                    },
+                    "uuid": "8042985c-699d-4b7e-a2c4-ff2e569d9d3a"
+                },
+                {
+                    "description": "Pad 1 [VIN_RAW] of F1 on F.Cu",
+                    "pos": {
+                        "x": 67.8625,
+                        "y": 65.0
+                    },
+                    "uuid": "0fa0ef3b-a818-4956-92a3-9d3468164575"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of D1 on f.silkscreen",
+                    "pos": {
+                        "x": 72.49,
+                        "y": 63.35
+                    },
+                    "uuid": "da16a37e-07f2-4567-a6c8-ff0f60acb412"
+                },
+                {
+                    "description": "Pad 2 [VIN_FUSED] of F1 on F.Cu",
+                    "pos": {
+                        "x": 72.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "77fdca82-18c5-42c7-b525-1ad163c85f18"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of D1 on f.silkscreen",
+                    "pos": {
+                        "x": 72.49,
+                        "y": 63.35
+                    },
+                    "uuid": "53fd5ede-59c7-4c1a-a238-96e9dddba307"
+                },
+                {
+                    "description": "Pad 2 [VIN_FUSED] of F1 on F.Cu",
+                    "pos": {
+                        "x": 72.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "77fdca82-18c5-42c7-b525-1ad163c85f18"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of D1 on f.silkscreen",
+                    "pos": {
+                        "x": 72.49,
+                        "y": 66.65
+                    },
+                    "uuid": "dff34e10-67ca-4b77-95c8-838244782165"
+                },
+                {
+                    "description": "Pad 2 [VIN_FUSED] of F1 on F.Cu",
+                    "pos": {
+                        "x": 72.1375,
+                        "y": 65.0
+                    },
+                    "uuid": "77fdca82-18c5-42c7-b525-1ad163c85f18"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.0
+                    },
+                    "uuid": "3c3908b3-6d63-4675-a8ab-76b2ebca9e60"
+                },
+                {
+                    "description": "Pad 3 [VIN_PROT] of U1 on F.Cu",
+                    "pos": {
+                        "x": 82.8625,
+                        "y": 65.95
+                    },
+                    "uuid": "0db19833-9101-4a03-8864-9a2d643f8d83"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.0
+                    },
+                    "uuid": "3c3908b3-6d63-4675-a8ab-76b2ebca9e60"
+                },
+                {
+                    "description": "Pad 4 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 85.1375,
+                        "y": 65.95
+                    },
+                    "uuid": "bdd7f202-9d5a-4c6e-ac47-38e7457441c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

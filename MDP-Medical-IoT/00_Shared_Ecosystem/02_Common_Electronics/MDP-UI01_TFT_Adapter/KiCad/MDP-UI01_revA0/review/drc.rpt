@@ -1,0 +1,122 @@
+** Drc report for MDP-UI01.kicad_pcb **
+** Created on 2026-11-09T17:49:28 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 26 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.1250 mm, 66.9500 mm): Pad 2 [+3V3] of J1 on F.Cu
+    @(80.0500 mm, 88.0000 mm): Pad 1 [+3V3] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.0500 mm, 88.0000 mm): Pad 1 [+3V3] of C1 on F.Cu
+    @(80.0875 mm, 95.0000 mm): Pad 1 [+3V3] of R5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.0500 mm, 88.0000 mm): Pad 1 [+3V3] of C2 on F.Cu
+    @(80.0500 mm, 88.0000 mm): Pad 1 [+3V3] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.0875 mm, 80.0000 mm): Pad 1 [+3V3] of R3 on F.Cu
+    @(86.0500 mm, 88.0000 mm): Pad 1 [+3V3] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.0875 mm, 80.0000 mm): Pad 1 [+3V3] of R3 on F.Cu
+    @(97.7500 mm, 63.1500 mm): Pad 1 [+3V3] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.0875 mm, 86.0000 mm): Pad 1 [BACKLIGHT_PWM] of R4 on F.Cu
+    @(98.2500 mm, 63.1500 mm): Pad 2 [BACKLIGHT_PWM] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.2500 mm, 63.1500 mm): Pad 2 [BACKLIGHT_PWM] of J2 on F.Cu
+    @(77.1250 mm, 66.9500 mm): Pad 10 [BACKLIGHT_PWM] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.9125 mm, 79.0000 mm): Pad 2 [DISP_MOSI] of R2 on F.Cu
+    @(99.7500 mm, 63.1500 mm): Pad 5 [DISP_MOSI] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.9125 mm, 72.0000 mm): Pad 2 [DISP_SCK] of R1 on F.Cu
+    @(99.2500 mm, 63.1500 mm): Pad 4 [DISP_SCK] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6250 mm, 66.9500 mm): Pad 12 [GND] of J1 on F.Cu
+    @(65.8750 mm, 66.9500 mm): Pad 1 [GND] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.6250 mm, 66.9500 mm): Pad 12 [GND] of J1 on F.Cu
+    @(81.9500 mm, 88.0000 mm): Pad 2 [GND] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(87.9500 mm, 88.0000 mm): Pad 2 [GND] of C2 on F.Cu
+    @(81.9500 mm, 88.0000 mm): Pad 2 [GND] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(89.0625 mm, 95.0000 mm): Pad 1 [GND] of D1 on F.Cu
+    @(87.9500 mm, 88.0000 mm): Pad 2 [GND] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.7500 mm, 63.1500 mm): Pad 3 [GND] of J2 on F.Cu
+    @(79.6250 mm, 66.9500 mm): Pad 12 [GND] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.9125 mm, 86.0000 mm): Pad 2 [GND] of R4 on F.Cu
+    @(87.9500 mm, 88.0000 mm): Pad 2 [GND] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.1250 mm, 66.9500 mm): Pad 14 [I2C_SCL] of J1 on F.Cu
+    @(103.7500 mm, 63.1500 mm): Pad 13 [I2C_SCL] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.8750 mm, 66.9500 mm): Pad 13 [I2C_SDA] of J1 on F.Cu
+    @(104.2500 mm, 63.1500 mm): Pad 14 [I2C_SDA] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.3750 mm, 66.9500 mm): Pad 7 [LCD_CS_N] of J1 on F.Cu
+    @(101.7500 mm, 63.1500 mm): Pad 9 [LCD_CS_N] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(74.6250 mm, 66.9500 mm): Pad 8 [LCD_DC] of J1 on F.Cu
+    @(100.7500 mm, 63.1500 mm): Pad 7 [LCD_DC] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(75.8750 mm, 66.9500 mm): Pad 9 [LCD_RESET_N] of J1 on F.Cu
+    @(101.2500 mm, 63.1500 mm): Pad 8 [LCD_RESET_N] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.9125 mm, 95.0000 mm): Pad 2 [LED_A] of R5 on F.Cu
+    @(90.9375 mm, 95.0000 mm): Pad 2 [LED_A] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.9125 mm, 80.0000 mm): Pad 2 [SD_CS_DISABLED] of R3 on F.Cu
+    @(102.2500 mm, 63.1500 mm): Pad 10 [SD_CS_DISABLED] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.1250 mm, 66.9500 mm): Pad 6 [SPI_MISO] of J1 on F.Cu
+    @(100.2500 mm, 63.1500 mm): Pad 6 [SPI_MISO] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.8750 mm, 66.9500 mm): Pad 5 [SPI_MOSI] of J1 on F.Cu
+    @(85.0875 mm, 79.0000 mm): Pad 1 [SPI_MOSI] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.6250 mm, 66.9500 mm): Pad 4 [SPI_SCK] of J1 on F.Cu
+    @(85.0875 mm, 72.0000 mm): Pad 1 [SPI_SCK] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.3750 mm, 66.9500 mm): Pad 11 [TOUCH_IRQ] of J1 on F.Cu
+    @(104.7500 mm, 63.1500 mm): Pad 15 [TOUCH_IRQ] of J2 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

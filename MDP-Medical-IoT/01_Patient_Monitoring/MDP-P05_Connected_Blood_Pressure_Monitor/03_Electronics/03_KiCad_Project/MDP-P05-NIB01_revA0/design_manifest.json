@@ -1,0 +1,486 @@
+{
+  "root_uuid": "8dd54e5e-da67-4896-8e4c-12508f64e279",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "SN74LVC2G125DCTR CMOS UART BUFFER",
+      "pins": [
+        [
+          "1",
+          "1OE_N",
+          "passive"
+        ],
+        [
+          "2",
+          "1A",
+          "passive"
+        ],
+        [
+          "3",
+          "2Y",
+          "passive"
+        ],
+        [
+          "4",
+          "GND",
+          "power_in"
+        ],
+        [
+          "5",
+          "2A",
+          "passive"
+        ],
+        [
+          "6",
+          "1Y",
+          "passive"
+        ],
+        [
+          "7",
+          "2OE_N",
+          "passive"
+        ],
+        [
+          "8",
+          "VCC",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "MEAS_TX",
+        "3": "HOST_RX_BUF",
+        "4": "GND",
+        "5": "OEM_TX_CMOS",
+        "6": "OEM_RX_BUF",
+        "7": "GND",
+        "8": "+3V3"
+      },
+      "sch": [
+        180,
+        85
+      ],
+      "pcb": [
+        85,
+        76
+      ],
+      "fp": "SOT238",
+      "id": "b40efab9-a0a9-47a9-aa68-e5620165929e"
+    },
+    {
+      "ref": "J1",
+      "val": "MAIN IF-MEAS v0.1",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "power_out"
+        ],
+        [
+          "3",
+          "MEAS_TX",
+          "passive"
+        ],
+        [
+          "4",
+          "MEAS_RX",
+          "passive"
+        ],
+        [
+          "5",
+          "MODULE_OFF",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "MEAS_TX",
+        "4": "MEAS_RX",
+        "5": "MODULE_OFF"
+      },
+      "sch": [
+        70,
+        70
+      ],
+      "pcb": [
+        69,
+        65
+      ],
+      "fp": "GH5",
+      "id": "d50d5007-b30d-4792-a254-c1cabcd66ba6"
+    },
+    {
+      "ref": "J2",
+      "val": "CUSTOM NIBScan JP1 HARNESS / NOT DIRECT MATE",
+      "pins": [
+        [
+          "1",
+          "VIN_PROT",
+          "passive"
+        ],
+        [
+          "2",
+          "VIN_PROT",
+          "passive"
+        ],
+        [
+          "3",
+          "VIN_PROT",
+          "passive"
+        ],
+        [
+          "4",
+          "GND",
+          "passive"
+        ],
+        [
+          "5",
+          "GND",
+          "passive"
+        ],
+        [
+          "6",
+          "GND",
+          "passive"
+        ],
+        [
+          "7",
+          "NC",
+          "passive"
+        ],
+        [
+          "8",
+          "OEM_ENABLE",
+          "passive"
+        ],
+        [
+          "9",
+          "OEM_RX_CMOS",
+          "passive"
+        ],
+        [
+          "10",
+          "OEM_TX_CMOS",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "VIN_PROT",
+        "3": "VIN_PROT",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND",
+        "8": "OEM_ENABLE",
+        "9": "OEM_RX_CMOS",
+        "10": "OEM_TX_CMOS"
+      },
+      "sch": [
+        295,
+        80
+      ],
+      "pcb": [
+        102,
+        65
+      ],
+      "fp": "GH10",
+      "id": "632f17c6-67fc-4f66-a24c-b79511cd4b80"
+    },
+    {
+      "ref": "J3",
+      "val": "PWR VIN_PROT BRANCH",
+      "pins": [
+        [
+          "1",
+          "VIN_PROT",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        70,
+        125
+      ],
+      "pcb": [
+        69,
+        85
+      ],
+      "fp": "GH2",
+      "id": "adddc46f-1a5d-4222-916f-c1f14bdb2cb2"
+    },
+    {
+      "ref": "R1",
+      "val": "100 host RX series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "HOST_RX_BUF",
+        "2": "MEAS_RX"
+      },
+      "sch": [
+        130,
+        165
+      ],
+      "pcb": [
+        78,
+        76
+      ],
+      "fp": "R_0805",
+      "id": "90bcd1e8-1e8c-4fe1-ba06-a07da312ce01"
+    },
+    {
+      "ref": "R2",
+      "val": "100 OEM RX series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OEM_RX_BUF",
+        "2": "OEM_RX_CMOS"
+      },
+      "sch": [
+        180,
+        165
+      ],
+      "pcb": [
+        92,
+        76
+      ],
+      "fp": "R_0805",
+      "id": "d9b08150-f855-46ae-94aa-427f19ab3d6d"
+    },
+    {
+      "ref": "R3",
+      "val": "100k host TX idle pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "MEAS_TX"
+      },
+      "sch": [
+        235,
+        165
+      ],
+      "pcb": [
+        78,
+        83
+      ],
+      "fp": "R_0805",
+      "id": "1712c9ab-3460-4c2a-958d-f675ef52671a"
+    },
+    {
+      "ref": "C1",
+      "val": "100n 10V X7R bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        210
+      ],
+      "pcb": [
+        85,
+        83
+      ],
+      "fp": "C_0805",
+      "id": "2903be17-d077-4aa7-8ea2-2f3741cd69cb"
+    },
+    {
+      "ref": "C2",
+      "val": "10u 25V module buffer / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        180,
+        210
+      ],
+      "pcb": [
+        98,
+        90
+      ],
+      "fp": "C_0805",
+      "id": "6cef5ab2-0461-49b5-a1cd-d424db4795ab"
+    },
+    {
+      "ref": "Q1",
+      "val": "2N7002 OEM OFF pull-down",
+      "pins": [
+        [
+          "1",
+          "G",
+          "input"
+        ],
+        [
+          "2",
+          "S",
+          "passive"
+        ],
+        [
+          "3",
+          "D",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OFF_GATE",
+        "2": "GND",
+        "3": "OEM_ENABLE"
+      },
+      "sch": [
+        295,
+        210
+      ],
+      "pcb": [
+        86,
+        94
+      ],
+      "fp": "SOT-23",
+      "id": "855646cb-5298-41eb-ac05-4555d7d23bc2"
+    },
+    {
+      "ref": "R4",
+      "val": "100 gate series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MODULE_OFF",
+        "2": "OFF_GATE"
+      },
+      "sch": [
+        130,
+        250
+      ],
+      "pcb": [
+        78,
+        94
+      ],
+      "fp": "R_0805",
+      "id": "9a3c028d-65ac-478b-861f-8d52b6381486"
+    },
+    {
+      "ref": "R5",
+      "val": "100k default OEM enable released",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OFF_GATE",
+        "2": "GND"
+      },
+      "sch": [
+        180,
+        250
+      ],
+      "pcb": [
+        86,
+        100
+      ],
+      "fp": "R_0805",
+      "id": "f9048130-6d9b-4b3b-8909-a38865e31fa2"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "GND": 2,
+    "HOST_RX_BUF": 3,
+    "MEAS_RX": 4,
+    "MEAS_TX": 5,
+    "MODULE_OFF": 6,
+    "OEM_ENABLE": 7,
+    "OEM_RX_BUF": 8,
+    "OEM_RX_CMOS": 9,
+    "OEM_TX_CMOS": 10,
+    "OFF_GATE": 11,
+    "VIN_PROT": 12
+  }
+}

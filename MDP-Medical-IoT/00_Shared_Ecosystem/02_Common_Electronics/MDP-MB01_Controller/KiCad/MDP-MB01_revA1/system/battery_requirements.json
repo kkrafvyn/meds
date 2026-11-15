@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-10",
+  "target_backup_hours": 8,
+  "target_scope": "P01 adult hospital-ward bedside monitor; P02 shared platform provisional",
+  "pack_count": 2,
+  "pack_candidate": "RRC2040-2 / P/N1005590 / DS_L",
+  "nominal_energy_Wh_each_min": 73.44,
+  "charger_candidate": "2xRRC-PMM20 /110269",
+  "adapter_candidate": "GSM160B15-R7B /15V9.6A144W",
+  "load_budget_W_assumed": 10,
+  "aging_factor": 0.8,
+  "usable_reserve_factor": 0.9,
+  "conversion_distribution_efficiency_assumed": 0.8,
+  "estimated_usable_Wh": 84.60288000000001,
+  "estimated_runtime_hours": 8.460288000000002,
+  "eight_hours_measured": false,
+  "firmware": "paused",
+  "harness_release": "blocked pending PMM20 application note and pinout",
+  "patient_ready": false,
+  "fabrication_released": false
+}

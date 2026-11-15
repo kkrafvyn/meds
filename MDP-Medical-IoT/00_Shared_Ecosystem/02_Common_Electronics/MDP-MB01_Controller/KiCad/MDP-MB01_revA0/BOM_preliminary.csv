@@ -1,0 +1,18 @@
+Reference,Preliminary value / candidate,Footprint,Status
+U1,ESP32-S3-WROOM-1-N8R8 SMD module,MDP_MB01:ESP32S3_WROOM1,Draft; selection/assembly review pending
+J1,POWER CARD INPUT / IF-PWR v0.2,MDP_MB01:GH8,Draft; selection/assembly review pending
+J2,TFT + TOUCH CARD / IF-DISP v0.1,MDP_MB01:GH14,Draft; selection/assembly review pending
+J3,MEASUREMENT ADAPTER / host-side 3V3 UART,MDP_MB01:GH5,Draft; selection/assembly review pending
+J4,DEBUG ADAPTER / no USB power injection,MDP_MB01:GH6,Draft; selection/assembly review pending
+J5,ALARM CARD / separate driver and feedback,MDP_MB01:GH4,Draft; selection/assembly review pending
+R1,10k EN pullup,MDP_MB01:R_0805,Draft; selection/assembly review pending
+C1,1u 10V EN timing,MDP_MB01:C_0805,Draft; selection/assembly review pending
+R2,10k BOOT pullup,MDP_MB01:R_0805,Draft; selection/assembly review pending
+C2,10u 10V local rail / DC bias review,MDP_MB01:C_0805,Draft; selection/assembly review pending
+C3,100n 10V local bypass,MDP_MB01:C_0805,Draft; selection/assembly review pending
+R3,1k green status LED series,MDP_MB01:R_0805,Draft; selection/assembly review pending
+R4,1k red fault LED series,MDP_MB01:R_0805,Draft; selection/assembly review pending
+D1,Green LED 0805,MDP_MB01:LED_0805,Draft; selection/assembly review pending
+D2,Red LED 0805,MDP_MB01:LED_0805,Draft; selection/assembly review pending
+SW1,BOOT button SMT,MDP_MB01:SW_SMD,Draft; selection/assembly review pending
+SW2,RESET button SMT,MDP_MB01:SW_SMD,Draft; selection/assembly review pending

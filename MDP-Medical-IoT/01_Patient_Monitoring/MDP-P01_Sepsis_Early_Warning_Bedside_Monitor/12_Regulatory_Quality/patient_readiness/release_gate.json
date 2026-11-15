@@ -1,0 +1,125 @@
+{
+  "product_id": "MDP-P01",
+  "date": "2026-11-09",
+  "patient_use_release": "BLOCKED",
+  "clinical_validation_complete": false,
+  "independent_safety_review_complete": false,
+  "bench_testing_complete": false,
+  "items": [
+    {
+      "id": "PR01",
+      "area": "Intended use",
+      "gap": "Population, operators, environment, claimed clinical function and target market are not defined.",
+      "required_evidence": "Approved intended-use and user-needs specification.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR02",
+      "area": "Electrical architecture",
+      "gap": "Current board connects patient-signal module ground directly to USB/computer ground.",
+      "required_evidence": "Reviewed applied-part architecture, complete power/data isolation boundaries and all external connection scenarios; laboratory evidence against the selected requirements.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR03",
+      "area": "ECG front end",
+      "gap": "Only a simulator input/filter exists; electrode protection and patient interface are absent.",
+      "required_evidence": "Exact ECG module/probe, input protection and isolation design with input overload, lead-off, leakage and signal-performance evidence.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR04",
+      "area": "Optical measurements",
+      "gap": "PPG header and a candidate optical IC do not implement a calibrated SpO2 system.",
+      "required_evidence": "Exact sensor/optics/probe, calibration method and performance evidence across the intended population and conditions.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR05",
+      "area": "Temperature",
+      "gap": "IR target temperature has not been related to the intended clinical measurement.",
+      "required_evidence": "Selected clinical temperature method, site, sensor/probe and traceable accuracy/response evidence.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR06",
+      "area": "Respiration",
+      "gap": "Respiratory motion proxy is unvalidated.",
+      "required_evidence": "Selected respiratory measurement method and validated detection/quality/failure performance.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR07",
+      "area": "Sepsis function",
+      "gap": "No approved scoring specification, validated model or clinical-performance package exists.",
+      "required_evidence": "Defined use claim, input/quality requirements, clinical evaluation and independent review of performance and failure cases.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR08",
+      "area": "Alarm architecture",
+      "gap": "MCU-dependent buzzer/LED and reset watchdog are incomplete alarm controls.",
+      "required_evidence": "Documented alarm priorities, latching/acknowledgement, feedback, fallback, sensor-loss behavior and independent fault tests.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR09",
+      "area": "Power and battery",
+      "gap": "USB supply only; no verified budget, backup or power-failure behavior.",
+      "required_evidence": "Worst-case transient/thermal budget, selected supply/backup architecture and tested fault/recovery performance.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR10",
+      "area": "Layout",
+      "gap": "No finalized RF keepout, ground plane, isolation layout or manufacturing review.",
+      "required_evidence": "Reviewed stackup, antenna/return-path design, isolation geometry where applicable, mechanical fit and manufacturing constraints.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR11",
+      "area": "Enclosure and probes",
+      "gap": "No enclosure, patient probe material selection, cleaning or mounting evidence.",
+      "required_evidence": "Mechanical/environmental/cleanability/usability evidence and biological evaluation where contact requires it.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR12",
+      "area": "Firmware and data",
+      "gap": "Existing source is separate; firmware work is currently paused and board integration is unverified.",
+      "required_evidence": "Board-specific implemented software, traceability, fault tests, secure data handling and software validation evidence.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR13",
+      "area": "System testing",
+      "gap": "No assembled-unit electrical, EMC, environmental or functional testing has been performed.",
+      "required_evidence": "Qualified test plans, representative assembled hardware, measured reports and resolution of failures.",
+      "status": "OPEN",
+      "evidence_present": false
+    },
+    {
+      "id": "PR14",
+      "area": "Release review",
+      "gap": "No independent clinical, safety, quality or market-access review has authorized patient use.",
+      "required_evidence": "Responsible qualified reviewers approve the complete evidence package and applicable authorization path.",
+      "status": "OPEN",
+      "evidence_present": false
+    }
+  ],
+  "confirmed_population": "Adults",
+  "confirmed_setting": "Hospital ward",
+  "module_selection": "Medlab MP01000 preferred; current integration configuration pending"
+}

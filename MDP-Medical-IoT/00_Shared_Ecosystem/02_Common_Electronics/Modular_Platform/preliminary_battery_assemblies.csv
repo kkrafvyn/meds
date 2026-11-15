@@ -1,0 +1,6 @@
+Assembly,Quantity,Preliminary selection,Status
+Battery pack,2,RRC2040-2 P/N1005590 DS_L,Exact current revision and qualification pending
+Embedded charger/power module,2,RRC-PMM20 P/N110269,Detailed connector/application/configuration data pending
+External adapter,1,GSM160B15-R7B /15V9.6A144W,"System compatibility, connector and current distribution review pending"
+PMM power and communication harness,2,Vendor-approved mating harness / part number pending,Pin numbering not released
+Adapter branch harness,1,Off-board15V charging-power distribution / part number pending,"Fusing, current limits and conductor sizing pending"

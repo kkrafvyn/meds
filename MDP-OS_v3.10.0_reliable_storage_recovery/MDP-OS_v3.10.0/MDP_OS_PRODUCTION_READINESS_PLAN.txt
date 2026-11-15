@@ -1,0 +1,264 @@
+MDP-OS Production Readiness Plan
+================================
+
+Objective
+---------
+Take MDP-OS from the current embedded-platform foundation to a production-ready medical-device operating platform capable of supporting a broad portfolio of medical IoT products, with the final target of MDP-OS 4.0.0 Production Release.
+
+The operating principle is:
+- MDP-OS provides the common operating foundation.
+- Each medical product implements a separately controlled device application on top of the platform.
+- The platform supports many product lines without creating many unrelated operating systems.
+- Product-specific safety, security, regulatory, and validation evidence remain separate from platform readiness.
+
+1. Baseline and control before release work
+-------------------------------------------
+
+Before 3.11.0 begins, establish the source baseline and release control process.
+
+Required actions:
+1. Confirm the exact source package and version for the current baseline.
+2. Record the exact extracted source tree and version provenance.
+3. Freeze v3.10.0 as the baseline release record.
+4. Record the current build environment, including:
+   - Zephyr version
+   - West version
+   - ESP32-S3 board target
+   - Zephyr SDK and toolchain versions
+   - build status and generated artifacts
+5. Record the current implementation changes made to meet Zephyr 4.5.0 compatibility.
+6. Set up a traceability register containing:
+   - requirement ID
+   - subsystem
+   - release target
+   - implementation status
+   - verification method
+   - evidence artifact
+
+Exit criteria:
+- A single frozen baseline exists for v3.10.0.
+- Every new release is tied to a requirement and evidence record.
+- No future release is treated as complete based on capability claims alone.
+
+2. Phase 1 — Security foundation (3.11.0 to 3.13.0)
+------------------------------------------------------
+
+This is the first engineering block because trustworthy firmware and update paths are required before later release work.
+
+3.11.0 — Secure device foundation
+- Secure boot architecture
+- Signed firmware validation
+- Protected credential storage
+- Device identity and provisioning model
+- Debug-port restriction and manufacturing configuration
+- Security event logging baseline
+
+3.12.0 — Firmware lifecycle and anti-rollback
+- A/B update support
+- Secure OTA flow
+- Interrupted-update recovery
+- Rollback prevention
+- Recovery boot paths
+- Signed manifest validation
+
+3.13.0 — Key management and cryptographic services
+- Hardware-backed key storage where available
+- Key rotation and revocation
+- Cryptographic service interfaces
+- Security audit trail
+- Security boundary definitions across platform and product application layers
+
+Release gate:
+- Verified boot and update chain passes negative tests:
+  - invalid signature
+  - rollback attempt
+  - interrupted update
+  - tampered persistent configuration
+  - failed key validation
+
+3. Phase 2 — Connectivity and transport (3.14.0 to 3.20.0)
+-----------------------------------------------------------
+
+Each transport must be implemented and qualified as a real interface, not as a generic network capability.
+
+3.14.0 — Wi-Fi and secure provisioning
+3.15.0 — BLE and GATT services
+3.16.0 — Ethernet and network management
+3.17.0 — Cellular and modem management
+3.18.0 — CAN and RS-485
+3.19.0 — LoRaWAN, Zigbee, Thread and Matter integration
+3.20.0 — Unified connectivity manager
+
+Required evidence:
+- qualified board support
+- reconnect and recovery behavior
+- secure credential handling
+- offline data buffering
+- transport failure simulation
+- diagnostics and telemetry
+
+Critical rule:
+A transport is not complete because it compiles. It is complete only after connection loss, credential rotation, offline recovery, and transport-level fault testing are passed.
+
+4. Phase 3 — AI and intelligent services (3.21.0 to 3.25.0)
+--------------------------------------------------------------
+
+AI must be constrained and non-authoritative for safety-critical medical control.
+
+3.21.0 — Embedded AI runtime interface
+3.22.0 — CMSIS-NN or acceleration backend support
+3.23.0 — Sensor preprocessing and feature extraction
+3.24.0 — Model deployment, integrity and rollback
+3.25.0 — Resource monitoring and AI safety controls
+
+Required controls:
+- model signature verification
+- input validation and schema checks
+- output limits and confidence gating
+- fallback behavior when unavailable
+- no AI override of alarm or fail-safe logic
+- product-specific validation for each model
+
+5. Phase 4 — Safety, reliability and fault containment (3.26.0 to 3.32.0)
+--------------------------------------------------------------------------
+
+This is the production safety block.
+
+3.26.0 — Independent safety supervisor architecture
+3.27.0 — Hardware watchdog and external supervisor integration
+3.28.0 — Fault containment and safe states
+3.29.0 — Sensor plausibility and redundancy
+3.30.0 — Brownout and power-failure recovery
+3.31.0 — Self-test and health monitoring
+3.32.0 — Safety event recording and traceability
+
+Required evidence:
+- fault injection testing
+- watchdog trigger tests
+- power-loss and brownout recovery
+- sensor failure containment
+- alarm escalation and event recording proof
+
+6. Phase 5 — Product profiles and application frameworks (3.33.0 to 3.40.0)
+----------------------------------------------------------------------------
+
+This is where the platform turns into a product platform rather than a generic OS.
+
+3.33.0 — patient monitoring profiles
+3.34.0 — diagnostic and lab device profiles
+3.35.0 — maternal and neonatal profiles
+3.36.0 — home and wearable healthcare profiles
+3.37.0 — emergency and respiratory profiles
+3.38.0 — surgical and infusion profiles
+3.39.0 — rehab and assistive technology profiles
+3.40.0 — hospital and infrastructure profiles
+
+Rules for each profile:
+- separate requirements and hardware configuration
+- independent safety constraints
+- alarm logic and fault handling
+- product-specific validation evidence
+- risk assessment and regulatory considerations
+
+This is not "78 products = 78 config files." It is "78 products = 78 regulated device applications with evidence."
+
+7. Phase 6 — Production engineering and platform stabilization (3.41.0 to 3.48.0)
+---------------------------------------------------------------------------------
+
+3.41.0 — unified device configuration and provisioning
+3.42.0 — manufacturing test interfaces and factory diagnostics
+3.43.0 — device identity, calibration and production traceability
+3.44.0 — remote device management and fleet monitoring
+3.45.0 — backend integration and secure medical-data transport
+3.46.0 — firmware lifecycle management and release infrastructure
+3.47.0 — resource optimization, memory and power profiling
+3.48.0 — cross-platform compatibility and API stabilization
+
+Exit criteria:
+- stable platform API
+- verified board support matrix
+- reproducible factory images
+- signed release artifacts
+- traceable calibration and production metadata
+
+8. Phase 7 — Qualification releases (3.49.0 to 3.59.0)
+--------------------------------------------------------
+
+This is the quality and evidence layer before 4.0.0.
+
+3.49.0 — complete automated unit and integration testing
+3.50.0 — cross-board Zephyr compatibility testing
+3.51.0 — hardware-in-the-loop testing
+3.52.0 — fault injection, watchdog and recovery verification
+3.53.0 — security penetration testing and remediation
+3.54.0 — electrical, thermal, EMC and power verification
+3.55.0 — medical software lifecycle and risk-management evidence
+3.56.0 — usability, alarm and human-factors verification
+3.57.0 — manufacturing validation and production test procedures
+3.58.0 — design verification and validation evidence consolidation
+3.59.0 — release-candidate qualification and defect closure
+
+No release may proceed to 4.0.0 without successful qualification evidence.
+
+9. Final production release
+--------------------------
+
+MDP-OS 4.0.0
+Production Release
+
+Required release conditions:
+- stable, documented platform APIs
+- qualified supported MCU and board configurations
+- verified secure boot and update mechanisms
+- validated storage and recovery
+- qualified communication drivers
+- verified safety and fault-containment architecture
+- tested device profiles
+- manufacturing and calibration procedures
+- complete software verification and traceability evidence
+- device-specific regulatory and clinical evidence where applicable
+
+Post-release maintenance:
+- 4.0.1 — first production maintenance release
+- 4.0.2 — subsequent verified defect corrections
+- 4.1.0 — first approved feature expansion
+- 4.2.0 — additional device and hardware support
+- 4.x — long-term maintenance and platform evolution
+
+10. Release gate model
+---------------------
+
+Use these release gates for every version:
+- G1 — Architecture
+- G2 — Functionality
+- G3 — Hardware
+- G4 — Security
+- G5 — Safety
+- G6 — Reliability
+- G7 — Interoperability
+- G8 — Manufacturing
+- G9 — Quality
+- G10 — Release approval
+
+A successful compile is not a release gate.
+
+11. Execution order for next steps
+----------------------------------
+
+1. Freeze the baseline and build evidence.
+2. Create the requirements register and architecture decision records.
+3. Define and approve 3.11.0 security requirements.
+4. Begin 3.11.0 through 3.13.0 as the first production block.
+5. Only after security gates pass, continue with 3.14.0 through 3.20.0.
+6. Do not begin product profile work before transport and safety maturity is proven.
+7. Tie every release to objective evidence and release notes.
+
+12. Fundamental architecture rule
+---------------------------------
+
+MDP-OS is the shared platform foundation. Each medical product is a separate product application with its own:
+- hardware configuration
+- safety profile
+- security posture
+- compliance path
+- validation evidence

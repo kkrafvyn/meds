@@ -1,0 +1,28 @@
+category,link_or_protocol,radio_or_physical_interface,possible_stack_or_sdk,mdp_source_support,hardware_or_stack_requirement,medical_use_note
+link,Wi-Fi,IEEE 802.11,Zephyr Wi-Fi management and driver,Existing station manager plus generic link registry,Exact radio driver firmware bus and Devicetree,IP telemetry only with end-to-end security
+link,Ethernet,IEEE 802.3 MAC PHY RMII RGMII,Zephyr Ethernet network interface,Generic link type,MAC PHY clock reset pinctrl and PHY driver,Preferred wired IP path where available
+link,Bluetooth LE,BLE GATT L2CAP,Zephyr Bluetooth host/controller,Generic link type,Controller and GATT profile implementation,Local service and provisioning; authenticated pairing
+link,Bluetooth Mesh,BLE advertising bearer,Zephyr Bluetooth Mesh,Generic link type,Supported Bluetooth controller and mesh provisioning,Facility device status/control; no clinical data by default
+link,IEEE 802.15.4,2.4GHz or sub-GHz 802.15.4,Zephyr IEEE 802.15.4 radio drivers,Generic link type,Supported radio and board configuration,MAC/PHY only; select Thread or Zigbee stack above it
+link,Thread,IPv6 6LoWPAN over IEEE 802.15.4,Zephyr OpenThread,Generic link type and profile option,802.15.4 radio OpenThread config and border router for external IP,Low-power IP mesh; can carry Matter
+protocol,Matter,IPv6 over Wi-Fi Ethernet or Thread,ConnectedHomeIP Matter SDK,MDP C port bridge added; external Matter stack adapter required,Platform C++ bridge fabric storage commissioning and exact SDK integration,Restrict default mapping to non-clinical device-operational metadata
+protocol,Zigbee,Zigbee PRO over IEEE 802.15.4,ZBOSS EmberZNet TI Z-Stack ESP Zigbee,MDP C port bridge added; external Zigbee stack adapter required,Compatible vendor SDK stack license radio and endpoint/cluster mapping,Restrict default mapping to non-clinical device-operational metadata
+link,Cellular,LTE-M NB-IoT LTE Cat 1/4 5G modem,Zephyr modem subsystem PPP/socket drivers,Generic link type,Modem driver SIM/eSIM operator antenna and certification,Store-forward when network absent; do not rely on it for sole alarm path
+link,LoRaWAN,Regional sub-GHz LoRa,LoRaWAN stack and gateway,Generic link type,Regional frequency plan join credentials gateway and certified radio,Low-rate delay-tolerant status only; not urgent alarm path
+link,USB CDC,USB CDC-ACM,Zephyr USB device stack,Generic link type,USB controller descriptors and host driver,Controlled local service/diagnostics only
+link,UART RS-232,UART and level shifter,Zephyr UART API,Generic link type,UART and RS-232 line transceiver,Local peripheral/legacy integration; add protocol security as needed
+link,RS-485,UART plus RS-485 transceiver,Zephyr UART API,Zephyr UART + GPIO-DE transmit adapter added (no RX framing),Exact transceiver,DE timing,termination/bias and isolation; receive adapter remains,Industrial/facility integration; Modbus alone is not secure
+protocol,Modbus RTU,RS-485 or RS-232,Zephyr Modbus or external stack,Profile option declared,Serial driver and Modbus implementation,Segment and authenticate gateway; no direct patient-record use by default
+protocol,Modbus TCP,Ethernet or Wi-Fi IP,Zephyr Modbus or external stack,Profile option declared,IP driver and Modbus implementation,No native authentication/encryption; isolate and gateway
+link,CAN CAN-FD,CAN controller and transceiver,Zephyr CAN API,Zephyr CAN 2.0 adapter added (standard CAN frames),Exact controller driver/transceiver,bitrate and bus-off recovery; CAN-FD not claimed,Internal module/facility bus; separate network segmentation
+protocol,CANopen,CAN or CAN-FD,External CANopen stack,Profile documented,Dictionary and stack integration,Device control/status only after safety review
+link,NFC,ISO/IEC 14443 NFC,Zephyr NFC subsystem or vendor driver,Generic link type,NFC reader/tag controller and driver,Tap-to-provision/service; not continuous patient telemetry
+link,UWB,IEEE 802.15.4z ranging,Vendor UWB SDK/driver,Generic link type,Exact ranging radio antenna calibration and secure ranging,Location/ranging assistance only; not primary data link
+link,Sub-GHz proprietary,Regional ISM radio FSK/OOK,Vendor radio stack,Generic link type,Radio driver regional approval gateway and link security,Low-rate device-to-gateway telemetry
+link,Satellite NTN,Satellite IoT modem module,Vendor modem AT/PPP/IP stack,Generic link type,Modem service antenna subscription and driver,Delay-tolerant remote reporting only
+protocol,MQTT,MQTT over TCP/IP,Zephyr MQTT library,Persistent NVS outbox and reconnect supervisor added; authenticated MQTT/TLS transport backend still required,MQTT backend TLS and certificate lifecycle,Require mutual authentication for remote clinical telemetry
+protocol,MQTT-SN,UDP or sensor-network gateway,Zephyr MQTT-SN support,Profile documented,Gateway and client implementation,Constrained sensor network messaging
+protocol,CoAP and OSCORE,UDP/IP,Zephyr CoAP and OSCORE libraries,Profile documented,CoAP client/server and OSCORE contexts,Use authenticated object security for constrained links
+protocol,LwM2M,CoAP/IP,Zephyr LwM2M client,Profile documented,LwM2M object model bootstrap and security config,Device management/OTA only with controlled release pipeline
+protocol,HTTPS,TCP/IP,Zephyr HTTP client and TLS,Profile documented,HTTP client TLS credentials and peer verification,Secure APIs; keep records integration separate
+protocol,SNTP NTP,IP,Zephyr SNTP client,Profile documented,Network time server and authenticated/managed time source,Do not rely on network time as sole safety clock
