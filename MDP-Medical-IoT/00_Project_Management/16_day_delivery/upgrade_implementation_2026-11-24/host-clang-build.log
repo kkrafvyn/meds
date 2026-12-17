@@ -1,0 +1,31 @@
+[  2%] Built target mdp_sensor_manager_test
+[  4%] Built target mdp_stream_test
+[  6%] Built target mdp_board_status_test
+[  8%] Built target mdp_generic_board_probe_test
+[ 11%] Built target mdp_max30102_registration_test
+[ 13%] Built target mdp_zephyr_sensor_adapter_test
+[ 17%] Built target mdp_core_services_test
+[ 21%] Built target mdp_dsp_primitives_test
+[ 25%] Built target mdp_alarm_safety_test
+[ 26%] Built target mdp_ai_framework_test
+[ 28%] Built target mdp_connectivity_test
+[ 31%] Built target mdp_security_test
+[ 37%] Built target mdp_phase1_security_gate_test
+[ 47%] Built target mdp_readiness_scaffolding_test
+[ 53%] Built target mdp_connectivity_security_ext_test
+[ 54%] Built target mdp_alarm_supervisor_test
+[ 61%] Built target mdp_meddata_actuator_security_lab_test
+[ 63%] Built target mdp_calibration_persistence_test
+[ 63%] Building C object CMakeFiles/mdp_platform_api_closures_test.dir/db9aadd6f87d02465b775d7c016f9ee8/app/src/acquisition/mdp_sensor_fusion.c.obj
+[ 69%] Built target mdp_v41_software_band_test
+[ 73%] Built target mdp_work_role_ui_config_test
+[ 79%] Built target mdp_sensor_instances_test
+[ 79%] Built target mdp_product_register_test
+[ 80%] Linking C executable mdp_platform_api_closures_test.exe
+[ 81%] Built target mdp_sensor_discovery_adapter_test
+[ 82%] Building C object CMakeFiles/mdp_recovery_regressions_test.dir/db9aadd6f87d02465b775d7c016f9ee8/app/src/acquisition/mdp_sensor_fusion.c.obj
+[ 85%] Built target mdp_local_setup_test
+[ 88%] Built target mdp_product_runtime_test
+[ 89%] Linking C executable mdp_recovery_regressions_test.exe
+[ 96%] Built target mdp_platform_api_closures_test
+[100%] Built target mdp_recovery_regressions_test

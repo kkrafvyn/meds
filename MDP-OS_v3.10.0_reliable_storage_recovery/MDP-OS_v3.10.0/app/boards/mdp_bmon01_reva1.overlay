@@ -1,0 +1,14 @@
+/* Add only when the exact BMON01 revA1 board is installed and reviewed.
+ * Shunt 50 mOhm, nominal current LSB 100 uA. No battery SoC inference.
+ */
+&i2c0 {
+    ina219_bmon: ina219@40 {
+        compatible = "ti,ina219";
+        reg = <0x40>;
+        lsb-microamp = <100>;
+        shunt-milliohm = <50>;
+        brng = <0>;
+        pg = <2>;
+        status = "okay";
+    };
+};

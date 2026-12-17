@@ -507,3 +507,29 @@ config MDP_PSA_CREDENTIALS
       Imports AES-256 keys into PSA persistent key storage. The selected PSA
       implementation must use protected storage appropriate to the target.
       This is not a general TLS certificate vault or proof of hardware isolation.
+
+config MDP_WIFI_CREDENTIAL_KEY_ID
+    int "Provisioned PSA persistent key reference for encrypted Wi-Fi configuration"
+    depends on MDP_PSA_CREDENTIALS && MDP_NVS_BACKEND
+    range 0 2147483647
+    default 0
+    help
+      Zero leaves durable Wi-Fi provisioning unavailable. Provision the exact
+      device through its separate manufacturing/key-custody process. Never
+      place a key value or password in Kconfig or source.
+
+config MDP_RUNTIME_PRODUCTS
+    bool "Use the shared runtime product contract and capability resolver"
+    default y
+    help
+      Exact product contracts replace broad family activation. Draft products
+      with unknown requirements remain blocked. Clinical clearance is not
+      conferred by a compatible engineering configuration.
+
+config MDP_MB01
+    bool "Engineering integration for MDP MB01 revA1"
+    depends on SOC_ESP32S3
+    default n
+    help
+      Requires the exact MB01 revision overlay. This is an engineering port;
+      actual board boot, power, EMC and medical-product evidence are pending.

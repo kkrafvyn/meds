@@ -16,12 +16,12 @@ int mdp_actuator_guard_validate(const struct mdp_actuator_command *cmd)
     if (cmd == NULL) {
         return -EINVAL;
     }
-    if (cmd->id == MDP_ACTUATOR_NONE) {
+    if (cmd->id <= MDP_ACTUATOR_NONE || cmd->id > MDP_ACTUATOR_SAFE_STOP) {
         return -EINVAL;
     }
     if (cmd->max_abs_value > 0U) {
         const uint32_t abs_v =
-            (cmd->commanded_value < 0) ? (uint32_t)(-cmd->commanded_value)
+            (cmd->commanded_value < 0) ? (uint32_t)(-(int64_t)cmd->commanded_value)
                                        : (uint32_t)cmd->commanded_value;
         if (abs_v > cmd->max_abs_value) {
             if (cmd->id == MDP_ACTUATOR_THERAPY_OUTPUT) {
@@ -39,7 +39,7 @@ int mdp_actuator_guard_validate(const struct mdp_actuator_command *cmd)
 int mdp_actuator_guard_verify_feedback(const struct mdp_actuator_command *cmd,
                                        const struct mdp_actuator_feedback *fb)
 {
-    int32_t delta;
+    int64_t delta;
 
     if (cmd == NULL || fb == NULL) {
         return -EINVAL;
@@ -53,7 +53,7 @@ int mdp_actuator_guard_verify_feedback(const struct mdp_actuator_command *cmd,
         }
         return -EIO;
     }
-    delta = cmd->commanded_value - fb->measured_value;
+    delta = (int64_t)cmd->commanded_value - (int64_t)fb->measured_value;
     if (delta < 0) {
         delta = -delta;
     }

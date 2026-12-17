@@ -24,6 +24,7 @@ struct mdp_live_snapshot {
     uint32_t uptime_s;
     uint32_t captured_uptime_s;
     bool valid;
+    bool cached;
 };
 
 struct mdp_offline_status {
@@ -44,6 +45,9 @@ struct mdp_offline_status {
 };
 
 int mdp_offline_init(void);
+/* Engineering default only: product configuration must set its own freshness. */
+int mdp_offline_set_freshness(uint32_t max_age_s);
+int mdp_offline_live_invalidate(void);
 int mdp_offline_update(void);
 int mdp_offline_status_get(struct mdp_offline_status *out);
 int mdp_offline_live_get(struct mdp_live_snapshot *out);

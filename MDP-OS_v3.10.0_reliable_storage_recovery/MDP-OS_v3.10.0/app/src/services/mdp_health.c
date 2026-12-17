@@ -5,6 +5,9 @@
 #include "mdp/mdp_sensor.h"
 #include "mdp/mdp_stream.h"
 #include "mdp/mdp_time.h"
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+#include "mdp/mdp_product_runtime.h"
+#endif
 
 static bool security_ready;
 static bool safety_ready;
@@ -40,6 +43,12 @@ int mdp_health_run_post(void)
         post_result = MDP_POST_FAIL;
         return -EIO;
     }
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+    if (mdp_product_selected_manifest() != NULL && !mdp_product_engineering_ready()) {
+        post_result = MDP_POST_FAIL;
+        return -EACCES;
+    }
+#endif
     post_result = MDP_POST_PASS;
     return 0;
 }

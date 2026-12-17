@@ -1,0 +1,44 @@
+[
+  {
+    "name": "fault_and_plausibility",
+    "compile_exit": 0,
+    "compile_output": "",
+    "exit_code": 0,
+    "output": "latched_security_then_storage: current=3 expected_security=4 latched=1\nNaN_sample: rc=0 result=0 last_is_NaN=1 (expected rejection)\nextreme_feedback: rc=0 (expected mismatch; subtraction overflows signed int32)\n"
+  },
+  {
+    "name": "mixed_bus_discovery",
+    "compile_exit": 0,
+    "compile_output": "",
+    "exit_code": 0,
+    "output": "after_i2c=1\nafter_generic=1 expected_combined=2\ni2c_only_after_both_scans=0 expected=1 (inventory calls both)\n"
+  },
+  {
+    "name": "offline_queue_drain",
+    "compile_exit": 0,
+    "compile_output": "",
+    "exit_code": 0,
+    "output": "before=1 drained=1 after=0 with no transport/ACK backend configured\nstale_snapshot: rc=0 captured_s=0 now_s=90 reported_age=0 cached=0\n"
+  },
+  {
+    "name": "failed_product_commit",
+    "compile_exit": 0,
+    "compile_output": "",
+    "exit_code": 0,
+    "output": "failed_commit: rc=-5 runtime_role=5 config_role=1 saved_product=MDP-P01 (expected consistent previous product)\n"
+  },
+  {
+    "name": "existing_sensor_instances",
+    "compile_exit": 0,
+    "compile_output": "",
+    "exit_code": 0,
+    "output": "MDP-OS multi-instance sensor host test: PASS\n"
+  },
+  {
+    "name": "existing_discovery_adapter",
+    "compile_exit": 0,
+    "compile_output": "",
+    "exit_code": 0,
+    "output": "MDP-OS bus-agnostic discovery adapter host test: PASS\n"
+  }
+]

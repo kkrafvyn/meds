@@ -1,10 +1,16 @@
 # MDP-OS — Medical Device Platform Operating System
 
-**Version:** 3.14.0 Wi-Fi provisioning helpers + board security evidence hooks  
+**Version:** see `app/VERSION` (authoritative); upgrade work is in progress
 **RTOS baseline:** Zephyr RTOS 4.5.0  
 **Board matrix:** 74 selected Zephyr target configurations across 13 board/processor families  
 **Breakdown:** 49 primary, 23 optional and 2 virtual targets  
 **Status:** Frozen v3.10.0 baseline plus Phase 1 security APIs (identity, OTA lifecycle, keys) and scaffolding toward connectivity/AI/safety/profiles/production/qualification/4.0.0. Hardware secure boot, RF qualification, HIL, and medical certification remain incomplete and are not claimed.
+
+Current upgrade: [pinned libraries and 78-product dependency coverage](libraries/README.md),
+[MB01 engineering port](docs/boards/MB01_REVA1_ENGINEERING.md).
+Use `scripts/build-current.ps1` to build this source tree; no device is flashed.
+All 78 runtime contracts remain draft and operation-blocked pending exact
+requirements, drivers and pipeline evidence.
 
 
 

@@ -15,7 +15,12 @@ static inline int k_mutex_lock(struct k_mutex *m, k_timeout_t timeout)
 { (void)timeout; if (m->locked) return -16; m->locked = 1; return 0; }
 static inline void k_mutex_unlock(struct k_mutex *m) { m->locked = 0; }
 static inline int snprintk(char *buf, size_t size, const char *fmt, ...) { va_list ap; va_start(ap, fmt); int n = vsnprintf(buf, size, fmt, ap); va_end(ap); return n; }
+#ifdef MDP_TEST_CLOCK
+extern int64_t mdp_test_uptime_ms;
+static inline int64_t k_uptime_get(void) { return mdp_test_uptime_ms; }
+#else
 static inline int64_t k_uptime_get(void) { static int64_t now = 100; return ++now; }
+#endif
 struct k_msgq { size_t msg_size, max_msgs, used, head, tail; unsigned char *buffer; };
 #define K_MSGQ_DEFINE(name, size, max, align) \
     static unsigned char name##_buffer[(size) * (max)]; \

@@ -1,0 +1,12 @@
+{
+  "product": "MDP-P09",
+  "measurement_OEM_candidate": "Medlab EG01200",
+  "OEM_order": "08000-00-02-00",
+  "evaluation_kit_order": "08000-00-02-99",
+  "population_setting": "adult ward assumption; not confirmed for P09",
+  "public_manual": "1.55; current hardware confirmation pending",
+  "host_interface": "RS232 /9600baud8N1",
+  "power": "regulated5V within5% at module",
+  "firmware": "paused",
+  "clinical_or_fabrication_release": false
+}

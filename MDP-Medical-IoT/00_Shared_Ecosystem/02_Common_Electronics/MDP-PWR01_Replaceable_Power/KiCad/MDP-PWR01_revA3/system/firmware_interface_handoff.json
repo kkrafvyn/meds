@@ -1,0 +1,154 @@
+{
+  "status": "Documentation only; firmware unchanged and not retargeted to these board revisions",
+  "module": "ESP32-S3-WROOM-1-N8R8",
+  "assigned_module_contacts": [
+    {
+      "module_pad": "1",
+      "GPIO_or_signal": "GND",
+      "net": "GND"
+    },
+    {
+      "module_pad": "2",
+      "GPIO_or_signal": "3V3",
+      "net": "+3V3"
+    },
+    {
+      "module_pad": "3",
+      "GPIO_or_signal": "EN",
+      "net": "EN_N"
+    },
+    {
+      "module_pad": "4",
+      "GPIO_or_signal": "IO4",
+      "net": "LED_STATUS"
+    },
+    {
+      "module_pad": "5",
+      "GPIO_or_signal": "IO5",
+      "net": "LED_FAULT"
+    },
+    {
+      "module_pad": "6",
+      "GPIO_or_signal": "IO6",
+      "net": "TOUCH_IRQ"
+    },
+    {
+      "module_pad": "7",
+      "GPIO_or_signal": "IO7",
+      "net": "BACKLIGHT_PWM"
+    },
+    {
+      "module_pad": "8",
+      "GPIO_or_signal": "IO15",
+      "net": "ALARM_FEEDBACK"
+    },
+    {
+      "module_pad": "9",
+      "GPIO_or_signal": "IO16",
+      "net": "ALARM_ON"
+    },
+    {
+      "module_pad": "10",
+      "GPIO_or_signal": "IO17",
+      "net": "MEAS_TX"
+    },
+    {
+      "module_pad": "11",
+      "GPIO_or_signal": "IO18",
+      "net": "MEAS_RX"
+    },
+    {
+      "module_pad": "12",
+      "GPIO_or_signal": "IO8",
+      "net": "LCD_RESET_N"
+    },
+    {
+      "module_pad": "17",
+      "GPIO_or_signal": "IO9",
+      "net": "LCD_DC"
+    },
+    {
+      "module_pad": "18",
+      "GPIO_or_signal": "IO10",
+      "net": "LCD_CS_N"
+    },
+    {
+      "module_pad": "19",
+      "GPIO_or_signal": "IO11",
+      "net": "SPI_MOSI"
+    },
+    {
+      "module_pad": "20",
+      "GPIO_or_signal": "IO12",
+      "net": "SPI_SCK"
+    },
+    {
+      "module_pad": "21",
+      "GPIO_or_signal": "IO13",
+      "net": "SPI_MISO"
+    },
+    {
+      "module_pad": "27",
+      "GPIO_or_signal": "IO0",
+      "net": "BOOT_N"
+    },
+    {
+      "module_pad": "35",
+      "GPIO_or_signal": "IO42",
+      "net": "MODULE_OFF"
+    },
+    {
+      "module_pad": "36",
+      "GPIO_or_signal": "RXD0",
+      "net": "DEBUG_RX"
+    },
+    {
+      "module_pad": "37",
+      "GPIO_or_signal": "TXD0",
+      "net": "DEBUG_TX"
+    },
+    {
+      "module_pad": "38",
+      "GPIO_or_signal": "IO2",
+      "net": "I2C_SCL"
+    },
+    {
+      "module_pad": "39",
+      "GPIO_or_signal": "IO1",
+      "net": "I2C_SDA"
+    },
+    {
+      "module_pad": "40",
+      "GPIO_or_signal": "GND",
+      "net": "GND"
+    },
+    {
+      "module_pad": "41",
+      "GPIO_or_signal": "EP_GND",
+      "net": "GND"
+    },
+    {
+      "module_pad": "13",
+      "GPIO_or_signal": "IO19",
+      "net": "ENERGY_SRC1"
+    }
+  ],
+  "reserved_memory_GPIOs": [
+    35,
+    36,
+    37
+  ],
+  "new_battery_source_signal_GPIO": 19,
+  "I2C_candidate_addresses": {
+    "INA219": "0x40",
+    "PCA9540B": "0x70",
+    "PMM20_host_and_battery_addresses": "Confirm current vendor application note; behind independent mux channels"
+  },
+  "required_future_firmware_work": [
+    "review every pin and power sequence before flashing; existing carrier profiles are not confirmed compatible",
+    "battery and charger status polling, SMBus error recovery/PEC and arbitration per vendor protocol",
+    "power measurement calibration for0.05ohm shunt and validated sense routing",
+    "low-battery warning, independent alarm strategy, controlled shutdown/restart policy",
+    "runtime estimation based on measured load and actual battery state"
+  ]
+}

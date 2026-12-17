@@ -1,4 +1,9 @@
-# Build MDP-OS v1.2.0 on Windows 10/11
+# Build MDP-OS on Windows 10/11
+
+For the current source tree and pinned dependencies, follow
+[`libraries/README.md`](../libraries/README.md) and use `scripts/build-current.ps1`.
+The legacy commands below assume a separate copy in `applications/mdp-os`; changes
+in this folder do not automatically update that copy. Version is in `app/VERSION`.
 
 These instructions use the pinned Zephyr 4.5.0 source baseline. Install the toolchain and SDK components required by the targets you intend to build.
 

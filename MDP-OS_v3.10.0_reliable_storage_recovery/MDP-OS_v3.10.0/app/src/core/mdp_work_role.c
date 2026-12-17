@@ -113,7 +113,8 @@ int mdp_work_role_apply(void)
         return -EINVAL;
     }
 
-    (void)mdp_ui_set_product_layout(sel.layout);
+    rc = mdp_ui_set_product_layout(sel.layout);
+    if (rc != 0) return rc;
 
     if (sel.primary_module == MDP_APPFW_NONE) {
         clear_registered_primary();
@@ -140,14 +141,13 @@ int mdp_work_role_apply(void)
 
 int mdp_ui_configure_work_role(enum mdp_intended_use_class use_class)
 {
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+    (void)use_class;
+    return -ENOTSUP; /* Use exact product contracts; broad family roles cannot activate a product. */
+#else
     struct mdp_runtime_config cfg;
     struct mdp_runtime_config applied;
     int rc;
-
-    rc = mdp_work_role_set(use_class);
-    if (rc != 0) {
-        return rc;
-    }
 
     rc = mdp_config_get(&cfg);
     if (rc == 0) {
@@ -157,9 +157,16 @@ int mdp_ui_configure_work_role(enum mdp_intended_use_class use_class)
         if (rc != 0) {
             return rc;
         }
-    } else if (rc != -EACCES && rc != -ENODEV && rc != -EINVAL) {
-        return rc;
+    } else { return rc; }
+    rc = mdp_work_role_set(use_class);
+    if (rc == 0) rc = mdp_work_role_apply();
+    if (rc != 0) {
+        (void)mdp_config_rollback();
+        if (mdp_config_get(&cfg) == 0) {
+            (void)mdp_work_role_set((enum mdp_intended_use_class)cfg.work_role);
+            (void)mdp_work_role_apply();
+        }
     }
-
-    return mdp_work_role_apply();
+    return rc;
+#endif
 }

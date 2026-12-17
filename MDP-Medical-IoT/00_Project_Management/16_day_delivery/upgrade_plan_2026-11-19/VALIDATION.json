@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-19",
+  "audit_findings_mapped": 24,
+  "unique_tasks": 24,
+  "product_ids_covered": 78,
+  "phase_dependency_graph": "acyclic",
+  "products_per_batch": {
+    "Patient Monitoring": 14,
+    "Diagnostics & Laboratory": 20,
+    "Maternal & Neonatal": 10,
+    "Home & Wearable": 4,
+    "Emergency & Respiratory": 5,
+    "Surgical & Infusion": 7,
+    "Rehabilitation & Assistive": 5,
+    "Hospital Infrastructure": 13
+  },
+  "firmware_files_hash_checked": 230,
+  "firmware_changed": false,
+  "checks": "PASS: coverage, unique IDs, dependency ordering, nonempty acceptance criteria, unchanged app hashes. No implementation or hardware test performed."
+}

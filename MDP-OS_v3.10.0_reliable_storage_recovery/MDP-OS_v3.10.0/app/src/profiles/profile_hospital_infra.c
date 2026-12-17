@@ -22,7 +22,7 @@ const struct mdp_device_profile mdp_active_profile = {
     .evidence_pack_id = "docs/profiles/hospital_infra/EVIDENCE_PACK.md"
 };
 
-const struct mdp_sensor_requirement *mdp_profile_sensor_requirements(size_t *count)
+const struct mdp_sensor_requirement *mdp_profile_build_sensor_requirements(size_t *count)
 {
     if (count != NULL) {
         *count = sizeof(profile_requirements) / sizeof(profile_requirements[0]);

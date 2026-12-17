@@ -1,0 +1,17 @@
+{
+  "revision": 2,
+  "catalog_rows": 78,
+  "unique_rows": 78,
+  "per_product_stage_records": 78,
+  "compatibility_verified": 0,
+  "firmware_modified": false,
+  "firmware_app_files_hash_checked": 230,
+  "architecture_counts": {
+    "specialized_measurement_frontend_or_oem_module": 34,
+    "dedicated_control_and_independent_protection": 23,
+    "dedicated_acquisition_or_imaging_engine": 4,
+    "esp_monitor_or_gateway_candidate": 17
+  },
+  "architecture_counts_provisional": true,
+  "checks": "PASS: 78 unique IDs, stage records, provisional classifications, conservative compatibility flags, unchanged firmware app file hashes; no firmware build or bench test"
+}

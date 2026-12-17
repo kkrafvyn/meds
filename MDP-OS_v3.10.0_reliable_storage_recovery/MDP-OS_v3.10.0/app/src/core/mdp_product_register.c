@@ -4,6 +4,10 @@
 #include "mdp/mdp_config.h"
 #include "mdp/mdp_product_register.h"
 #include "mdp/mdp_work_role.h"
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+#include "mdp/mdp_product_runtime.h"
+#include "mdp/mdp_setup.h"
+#endif
 
 static const struct mdp_product_register_entry k_register[] = {
 #include "mdp_product_register.inc"
@@ -41,17 +45,15 @@ int mdp_product_register_find(const char *product_id,
 
 int mdp_ui_configure_product(const char *product_id)
 {
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+    return mdp_product_activate(product_id, mdp_setup_active());
+#else
     const struct mdp_product_register_entry *entry = NULL;
     struct mdp_runtime_config cfg;
     struct mdp_runtime_config applied;
     int rc;
 
     rc = mdp_product_register_find(product_id, &entry);
-    if (rc != 0) {
-        return rc;
-    }
-
-    rc = mdp_work_role_set(entry->use_class);
     if (rc != 0) {
         return rc;
     }
@@ -66,9 +68,17 @@ int mdp_ui_configure_product(const char *product_id)
         if (rc != 0) {
             return rc;
         }
-    } else if (rc != -EACCES && rc != -ENODEV && rc != -EINVAL) {
-        return rc;
-    }
+    } else { return rc; }
 
-    return mdp_work_role_apply();
+    rc = mdp_work_role_set(entry->use_class);
+    if (rc == 0) rc = mdp_work_role_apply();
+    if (rc != 0) {
+        (void)mdp_config_rollback();
+        if (mdp_config_get(&cfg) == 0) {
+            (void)mdp_work_role_set((enum mdp_intended_use_class)cfg.work_role);
+            (void)mdp_work_role_apply();
+        }
+    }
+    return rc;
+#endif
 }

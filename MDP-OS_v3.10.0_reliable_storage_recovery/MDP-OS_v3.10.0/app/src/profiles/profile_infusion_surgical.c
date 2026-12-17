@@ -23,7 +23,7 @@ const struct mdp_device_profile mdp_active_profile = {
     .ai_purpose = "Optional advisory inference only; never the sole safety or alarm path"
 };
 
-const struct mdp_sensor_requirement *mdp_profile_sensor_requirements(size_t *count)
+const struct mdp_sensor_requirement *mdp_profile_build_sensor_requirements(size_t *count)
 {
     if (count != NULL) *count = sizeof(profile_requirements) / sizeof(profile_requirements[0]);
     return profile_requirements;

@@ -66,6 +66,15 @@ static void test_power_brownout(void)
 
     mdp_power_reset();
     (void)mdp_safe_state_reset();
+    assert(mdp_power_get_status(&st) == 0);
+    assert(!st.battery_state_known && !st.input_telemetry_valid);
+    assert(mdp_power_request_state((enum mdp_power_state)99) == -EINVAL);
+    assert(mdp_power_set_input_telemetry(true, 12000, 500, 10) == 0);
+    assert(mdp_power_get_status(&st) == 0);
+    assert(st.input_telemetry_valid && st.input_bus_mv == 12000);
+    assert(!st.battery_state_known);
+    assert(mdp_power_set_input_telemetry(false, 0, 0, 11) == 0);
+    assert(mdp_power_get_status(&st) == 0 && !st.input_telemetry_valid);
     assert(mdp_power_set_battery(true, 50U, 3700) == 0);
     assert(mdp_power_get_status(&st) == 0);
     assert(st.battery_present);
@@ -152,7 +161,7 @@ static void test_fusion(void)
         { .parameter = MDP_PARAM_HEART_RATE, .quality = MDP_QUALITY_ACCEPTABLE, .value = 74.0f,
           .unit = "bpm", .source = "b", .timestamp_uptime_ms = 2U, .sequence = 2U }
     };
-    struct mdp_fusion_input in = { .measurements = ms, .count = 2U };
+    struct mdp_fusion_input in = { .measurements = ms, .count = 2U, .max_skew_ms = 1U };
     struct mdp_fusion_result out;
 
     assert(mdp_sensor_fusion_reset() == 0);

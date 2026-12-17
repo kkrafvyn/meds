@@ -1,0 +1,26 @@
+{
+  "board": "esp32s3_devkitc/esp32s3/procpu",
+  "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app",
+  "variant": "MB01 revA1 + BMON01 revA1 engineering",
+  "overlays": [
+    "C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/esp32s3_devkitc_esp32s3_procpu.overlay",
+    "C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/mdp_mb01_reva1.overlay",
+    "C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/mdp_bmon01_reva1.overlay"
+  ],
+  "configuration": [
+    "C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/mdp_mb01_reva1.conf"
+  ],
+  "hardware_boot_verified": false,
+  "clinical_or_manufacturing_release": false,
+  "flashed": false,
+  "artifacts": [
+    {
+      "sha256": "32F53C3C8126B7979E924104D176906B48A491ED20F199CCC5CEBFAA95104A7E",
+      "name": "zephyr.elf"
+    },
+    {
+      "sha256": "8804FD50A2BB8D4E59666BE5BC4672328B707FF1809E9C8E68E51353D5AEE59C",
+      "name": "zephyr.bin"
+    }
+  ]
+}

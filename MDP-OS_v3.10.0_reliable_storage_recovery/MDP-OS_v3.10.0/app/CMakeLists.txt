@@ -1,6 +1,11 @@
 cmake_minimum_required(VERSION 3.20.0)
 find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 project(mdp_os)
+execute_process(COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/../scripts/generate_product_contracts.py" --check
+    RESULT_VARIABLE MDP_CONTRACT_CHECK_RESULT)
+if(NOT MDP_CONTRACT_CHECK_RESULT EQUAL 0)
+    message(FATAL_ERROR "Product contract validation failed; regenerate/review the contract source")
+endif()
 
 set(MDP_PROFILE "reference" CACHE STRING "MDP product profile")
 set_property(CACHE MDP_PROFILE PROPERTY STRINGS reference p01_sepsis patient_monitor wearable_monitor maternal_neonatal portable_diagnostics infusion_surgical home_emergency rehab_assistive hospital_infra)
@@ -65,6 +70,9 @@ set(MDP_SOURCES
     src/services/mdp_wifi_ap.c
     src/services/mdp_device_wifi_config.c
     src/services/mdp_http_portal.c
+    src/services/mdp_portal_codec.c
+    src/services/mdp_setup.c
+    src/services/mdp_setup_runtime.c
     src/services/mdp_inventory.c
     src/services/mdp_offline.c
     src/services/mdp_ble_gatt.c
@@ -135,7 +143,9 @@ set(MDP_SOURCES
     src/core/mdp_service.c
     src/core/mdp_work_role.c
     src/core/mdp_product_register.c
+    src/core/mdp_product_runtime.c
     src/services/mdp_power.c
+    src/services/mdp_bmon.c
     src/services/mdp_rbac.c
     src/services/mdp_appfw.c
     src/services/mdp_schedule.c
@@ -180,7 +190,7 @@ target_compile_definitions(app PRIVATE "MDP_BOARD_TARGET=\"${MDP_BOARD_TARGET_VA
 # Pin providers are selected by the exact Zephyr board target, never by vendor
 # family alone. Each provider only declares routes grounded in that board's
 # published DTS/documentation; custom targets use imported manifests.
-if(BOARD STREQUAL "esp32s3_devkitc/esp32s3/procpu")
+if(BOARD STREQUAL "esp32s3_devkitc/esp32s3/procpu" OR (BOARD STREQUAL "esp32s3_devkitc" AND CONFIG_SOC_ESP32S3))
     target_compile_definitions(app PRIVATE MDP_PIN_PROFILE_ESP32S3=1)
 elseif(BOARD STREQUAL "nrf52840dk/nrf52840")
     target_compile_definitions(app PRIVATE MDP_PIN_PROFILE_NRF52840DK=1)

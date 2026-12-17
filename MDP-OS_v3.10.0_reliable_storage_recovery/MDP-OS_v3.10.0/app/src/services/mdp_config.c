@@ -33,6 +33,8 @@ static int validate_config(const struct mdp_runtime_config *candidate)
         return -ERANGE;
     }
 
+    if (memchr(candidate->selected_product_id, '\0', sizeof(candidate->selected_product_id)) == NULL) return -EINVAL;
+
     /* work_role maps to mdp_intended_use_class; keep within known enum span. */
     if (candidate->work_role > (uint32_t)MDP_USE_CLASS_HOSPITAL_INFRA) {
         return -ERANGE;

@@ -1,0 +1,282 @@
+[
+  {
+    "board": "MDP-MB01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-MB01_Controller\\KiCad\\MDP-MB01_revA1",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-MB01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-MB01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-MB01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-MB01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-PWR01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-PWR01_Replaceable_Power\\KiCad\\MDP-PWR01_revA3",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-PWR01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-PWR01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-PWR01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-PWR01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-MEA01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-MEA01_Measurement_Interface\\KiCad\\MDP-MEA01_revA0",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-MEA01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-MEA01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-MEA01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-MEA01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-UI01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-UI01_TFT_Adapter\\KiCad\\MDP-UI01_revA0",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-UI01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-UI01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-UI01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-UI01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-ALM01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-ALM01_Alarm_Driver\\KiCad\\MDP-ALM01_revA0",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-ALM01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-ALM01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-ALM01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-ALM01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-BAT01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-BAT01_Battery_Source_Selector\\KiCad\\MDP-BAT01_revA1",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-BAT01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-BAT01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-BAT01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-BAT01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-EN01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-EN01_Energy_Conditioner\\KiCad\\MDP-EN01_revA1",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-EN01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-EN01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-EN01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-EN01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-BMON01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\00_Shared_Ecosystem\\02_Common_Electronics\\MDP-BMON01_Battery_Telemetry\\KiCad\\MDP-BMON01_revA1",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-BMON01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-BMON01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-BMON01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-BMON01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-P05-NIB01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P05_Connected_Blood_Pressure_Monitor\\03_Electronics\\03_KiCad_Project\\MDP-P05-NIB01_revA0",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-P05-NIB01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-P05-NIB01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-P05-NIB01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-P05-NIB01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  },
+  {
+    "board": "MDP-P09-CAP01",
+    "project": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-Medical-IoT\\01_Patient_Monitoring\\MDP-P09_Capnograph\\03_Electronics\\03_KiCad_Project\\MDP-P09-CAP01_revA0",
+    "checks": {
+      "erc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-P09-CAP01-erc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-P09-CAP01-erc.json\n",
+        "stderr": ""
+      },
+      "drc": {
+        "exit": 0,
+        "violations": 0,
+        "unconnected": 0,
+        "schematic_parity": 0,
+        "excluded": 0,
+        "report": "C:\\Users\\ponk3\\Documents\\Codex\\2026-11-08\\referenced-chatgpt-conversation-this-is-an-2\\work\\audit-cad-2026-11-19\\MDP-P09-CAP01-drc.json",
+        "source_unchanged": true,
+        "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-cad-2026-11-19/MDP-P09-CAP01-drc.json\n",
+        "stderr": ""
+      }
+    }
+  }
+]

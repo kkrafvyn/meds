@@ -24,10 +24,9 @@ int mdp_proto_connect(const struct mdp_proto_endpoint *ep)
     if (ep == NULL || ep->host == NULL || kind_ok(ep->kind) != 0) {
         return -EINVAL;
     }
-    states[ep->kind] = MDP_PROTO_CONNECTING;
-    /* Software stub: succeed without radio. */
-    states[ep->kind] = MDP_PROTO_CONNECTED;
-    return 0;
+    /* No transport provider is installed in this portable adapter. */
+    states[ep->kind] = MDP_PROTO_IDLE;
+    return -ENOTSUP;
 }
 
 int mdp_proto_disconnect(enum mdp_proto_kind kind)
@@ -52,7 +51,7 @@ int mdp_proto_publish(enum mdp_proto_kind kind, const char *topic_or_path,
         return -EINVAL;
     }
     (void)payload;
-    return 0;
+    return -ENOTSUP;
 }
 
 enum mdp_proto_state mdp_proto_state(enum mdp_proto_kind kind)

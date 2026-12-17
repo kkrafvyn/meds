@@ -15,6 +15,20 @@ static struct mdp_sensor_probe generic_probes[CONFIG_MDP_SENSOR_MAX_PROBES];
 static size_t generic_probe_count;
 static size_t probe_count;
 static size_t result_count;
+static bool result_is_generic[CONFIG_MDP_SENSOR_MAX_PROBES];
+
+/* Caller holds discovery_lock; retain the other scan domain. */
+static void remove_scan_results(bool generic)
+{
+    size_t keep = 0U;
+    for (size_t i = 0U; i < result_count; ++i) {
+        if (result_is_generic[i] != generic) {
+            results[keep] = results[i];
+            result_is_generic[keep++] = result_is_generic[i];
+        }
+    }
+    result_count = keep;
+}
 static struct k_mutex discovery_lock;
 static struct k_mutex scan_lock;
 static bool discovery_initialized;
@@ -49,7 +63,7 @@ int mdp_sensor_discovery_register_i2c_probe(
     }
 
     k_mutex_lock(&discovery_lock, K_FOREVER);
-    if (probe_count >= CONFIG_MDP_SENSOR_MAX_PROBES) {
+    if (probe_count + generic_probe_count >= CONFIG_MDP_SENSOR_MAX_PROBES) {
         k_mutex_unlock(&discovery_lock);
         return -ENOSPC;
     }
@@ -120,7 +134,7 @@ int mdp_sensor_discovery_register_probe(const struct mdp_sensor_probe *probe)
     }
     if (!discovery_initialized) return -EACCES;
     k_mutex_lock(&discovery_lock, K_FOREVER);
-    if (generic_probe_count >= CONFIG_MDP_SENSOR_MAX_PROBES) {
+    if (probe_count + generic_probe_count >= CONFIG_MDP_SENSOR_MAX_PROBES) {
         k_mutex_unlock(&discovery_lock);
         return -ENOSPC;
     }
@@ -141,7 +155,7 @@ int mdp_sensor_discovery_scan_registered(void)
     k_mutex_lock(&scan_lock, K_FOREVER);
     k_mutex_lock(&discovery_lock, K_FOREVER);
     const size_t count = generic_probe_count;
-    result_count = 0U;
+    remove_scan_results(true);
     k_mutex_unlock(&discovery_lock);
 
     for (size_t i = 0U; i < count; ++i) {
@@ -163,7 +177,7 @@ int mdp_sensor_discovery_scan_registered(void)
         (void)snprintk(detection.instance_id, sizeof(detection.instance_id), "%s",
                        probe.instance_id);
         if (rc == -ENOTSUP) {
-            detection.state = MDP_SENSOR_DETECT_PRESENT_UNCONFIGURED;
+            detection.state = MDP_SENSOR_DETECT_UNKNOWN;
         } else if (rc == -ENXIO || rc == -ENODEV) {
             detection.state = MDP_SENSOR_DETECT_NOT_RESPONDING;
         } else if (rc != 0) {
@@ -175,7 +189,6 @@ int mdp_sensor_discovery_scan_registered(void)
         } else {
             struct mdp_sensor_status status;
             rc = mdp_sensor_get_status_by_instance(probe.instance_id, &status);
-            if (rc == -ENODEV) rc = mdp_sensor_get_status(probe.sensor_id, &status);
             if (rc == -ENODEV) {
                 detection.state = MDP_SENSOR_DETECT_PRESENT_UNCONFIGURED;
             } else if (rc != 0) {
@@ -190,7 +203,10 @@ int mdp_sensor_discovery_scan_registered(void)
         }
         if (rc != 0 && detection.error_code == 0) detection.error_code = rc;
         k_mutex_lock(&discovery_lock, K_FOREVER);
-        if (result_count < CONFIG_MDP_SENSOR_MAX_PROBES) results[result_count++] = detection;
+        if (result_count < CONFIG_MDP_SENSOR_MAX_PROBES) {
+            result_is_generic[result_count] = true;
+            results[result_count++] = detection;
+        }
         k_mutex_unlock(&discovery_lock);
     }
     k_mutex_unlock(&scan_lock);
@@ -209,7 +225,7 @@ int mdp_sensor_discovery_scan_i2c(void)
     k_mutex_lock(&scan_lock, K_FOREVER);
     k_mutex_lock(&discovery_lock, K_FOREVER);
     count = probe_count;
-    result_count = 0U;
+    remove_scan_results(false);
     k_mutex_unlock(&discovery_lock);
 
     for (size_t i = 0U; i < count; ++i) {
@@ -243,14 +259,18 @@ int mdp_sensor_discovery_scan_i2c(void)
         detection.sensor_name = probe.sensor_name;
         detection.bus_name = probe.bus_name;
         detection.address = probe.address;
+        (void)snprintk(detection.instance_id, sizeof(detection.instance_id),
+                       "%.24s@%02x", probe.bus_name, probe.address);
         detection.identity_value = identity;
         detection.identity_value_full = identity;
         detection.driver_configured = configured;
         detection.error_code = (driver_error != 0) ? driver_error : rc;
 
         k_mutex_lock(&discovery_lock, K_FOREVER);
-        results[i] = detection;
-        result_count = i + 1U;
+        if (result_count < CONFIG_MDP_SENSOR_MAX_PROBES) {
+            result_is_generic[result_count] = false;
+            results[result_count++] = detection;
+        }
         k_mutex_unlock(&discovery_lock);
 
         LOG_INF("Sensor probe %s on %s addr=0x%02x: %s (rc=%d id=0x%02x)",

@@ -1,0 +1,2 @@
+mixed_units: rc=0 value=67.80 unit=Cel valid=1 (expected reject or convert)
+synthetic_input: rc=0 output_quality=3 acceptable_quality=3 valid=1 (synthetic provenance lost)

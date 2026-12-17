@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-19",
+  "scope": "Recursive content inventory including ignored source files; lexical markers and dependency/schema checks. Manual review prioritized startup, discovery, config, portal, safety, power, transport, acquisition and plan contracts. Not a line-by-line proof.",
+  "text_files_scanned": 971,
+  "firmware_c_files": 113,
+  "firmware_c_lines": 17181,
+  "host_tests_passed": 22,
+  "host_tests_failed": 0,
+  "additional_existing_host_suites_passed": 2,
+  "compiler_stack_bytes": 5312,
+  "configured_http_thread_stack_bytes": 4096,
+  "target_build": "PASS: ESP32-S3 DevKitC procpu, reference profile, Zephyr 4.5.0; not MB01/OEM integrated, not flashed",
+  "target_outputs": {
+    "C:\\Users\\ponk3\\Desktop\\meds\\builds\\audit19\\zephyr\\zephyr.elf": {
+      "bytes": 10469936,
+      "sha256": "633616d0910eeb795d0c3ae440266ceb4b447c3330c78e6d15c05c35701fff76"
+    },
+    "C:\\Users\\ponk3\\Desktop\\meds\\builds\\audit19\\zephyr\\zephyr.bin": {
+      "bytes": 677204,
+      "sha256": "b26e13c8c143e82cf208a2a3ae63b662946822c9c2a810f43c4263e8d1c08106"
+    }
+  },
+  "target_link_dram": {
+    "allocated_bytes": 347888,
+    "region_bytes": 399108,
+    "percent": 87.17
+  },
+  "active_boards_checked": 10,
+  "cad_erc_drc_unconnected_parity_findings": 0,
+  "manifest_parts": 155,
+  "manifest_assigned_contacts": 510,
+  "manifest_pin_mismatches": 0,
+  "non_smd_component_contacts": 0,
+  "board_matrix_check": "PASS: 74 targets/13 families; not 74 builds",
+  "product_catalog_coverage": 78,
+  "compatibility_verified_by_this_audit": 0,
+  "finding_count": 24,
+  "priorities": {
+    "P1": 17,
+    "P2": 7
+  },
+  "categories": {
+    "confirmed defect": 14,
+    "assurance gap": 5,
+    "integration gap": 5
+  },
+  "firmware_source_files_hash_checked": 230,
+  "firmware_source_changed_during_scan": false,
+  "source_modifications": "None applied. Pre-existing dirty files were preserved. Audit output and isolated builds only.",
+  "limits": "Recursive static scan plus prioritized manual review, host fault probes, one target build and CAD checks. No exhaustive proof, flashing, physical sensor, radio, battery, electrical, clinical, manufacturing or all-78 target qualification."
+}

@@ -1,0 +1,4985 @@
+{
+  "schema": 1,
+  "status": "draft engineering requirements; all 78 operation-blocked",
+  "products": [
+    {
+      "product_id": "MDP-P01",
+      "product_name": "Sepsis Early-Warning Bedside Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": "MDP-MB01-revA1",
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ecg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ppg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "body_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiration",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "blood_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "advisory_sepsis_risk",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART_RS232",
+        "SPI_TFT",
+        "I2C_touch",
+        "I2C_battery"
+      ],
+      "hardware_binding": "MP01000 OEM via MEA01; MB01/UI01/ALM01 and modular battery drafts",
+      "open_work": "Vendor protocol; OEM channel availability; synchronized units/quality; no validated sepsis model; replace legacy MAX30102/AD8232 binding",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "oem-mp01000",
+        "local-ui",
+        "tft-ili9488",
+        "touch-gt911",
+        "input-power-ina219",
+        "rrc-pack-pmm20",
+        "mdp-inference",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P02",
+      "product_name": "Multiparameter Patient Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": "MDP-MB01-revA1",
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ecg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ppg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "body_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiration",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "blood_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART_RS232",
+        "SPI_TFT",
+        "I2C_touch",
+        "I2C_battery"
+      ],
+      "hardware_binding": "MP01000 OEM via MEA01; MB01/UI01/ALM01 and modular battery drafts",
+      "open_work": "Vendor protocol; enabled OEM options; waveform timing, quality and product alarm requirements",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "oem-mp01000",
+        "local-ui",
+        "tft-ili9488",
+        "touch-gt911",
+        "input-power-ina219",
+        "rrc-pack-pmm20",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P03",
+      "product_name": "Wearable Patient Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ecg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ppg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "ADC1",
+        "I2C",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Wearable power budget; electrode and optical mechanics",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "ecg-frontend",
+        "optical-vitals",
+        "temperature-frontend",
+        "motion-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P04",
+      "product_name": "Portable ECG / Holter Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ecg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "ECG channel count; recorder duration; calibrated ECG AFE",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "ecg-frontend",
+        "motion-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P05",
+      "product_name": "Connected Blood Pressure Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": "MDP-MB01-revA1",
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "blood_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pulse",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "cuff_status",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART_CMOS_3V3",
+        "GPIO_enable"
+      ],
+      "hardware_binding": "P05-NIB01 revA0 NIBScan CMOS host adapter draft",
+      "open_work": "Exact OEM protocol; cuff and pneumatic limits; distinguish module enable from reset; no direct pump drive assumed",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "oem-nibscan",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P06",
+      "product_name": "Fingertip Pulse Oximeter",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ppg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Optical geometry; pulse/SpO2 calibration and signal quality",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-vitals",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P07",
+      "product_name": "Connected Respiratory Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "respiratory_flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "airway_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "ADC1"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Flow transducer; breathing circuit; measurement targets",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P08",
+      "product_name": "12-Lead ECG Machine",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ecg_multichannel",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "lead_off",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Simultaneous multichannel AFE; lead protection and isolation",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "ecg-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P09",
+      "product_name": "Capnograph",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": "MDP-MB01-revA1",
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "co2",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiration",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "capnogram",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "module_status",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART_RS232_9600_8N1",
+        "GPIO_reset_assert",
+        "regulated_5V"
+      ],
+      "hardware_binding": "P09-CAP01 revA0 EG01200 host adapter draft",
+      "open_work": "Vendor revision/protocol; warmup/purge states; calibration and gas path; pin5 is RESET_ASSERT, not MODULE_OFF; no separate flow channel assumed",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "oem-eg01200",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P10",
+      "product_name": "Ambulatory Blood Pressure Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "cuff_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pump_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "valve_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "ADC1",
+        "I2C",
+        "PWM"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Ambulatory cuff scheduling; power budget and pneumatic protection",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "motion-frontend",
+        "nibp-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P11",
+      "product_name": "Continuous Glucose Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "glucose_electrochemistry",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Sensor chemistry and transmitter; potentiostat and calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "electrochemical-frontend",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P12",
+      "product_name": "Sleep Apnea Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ppg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiratory_flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "UART"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Sleep study channels; sensor placement; quality gating",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-vitals",
+        "pressure-flow-frontend",
+        "motion-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P13",
+      "product_name": "Transcutaneous CO2 Monitor",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "transcutaneous_co2",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "probe_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART",
+        "ADC1"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Qualified heated probe; temperature control and independent cutoff",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "heated-probe",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-P14",
+      "product_name": "Cerebral Oximeter",
+      "division": "Patient Monitoring",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "optical_nirs",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "NIRS optical geometry; emitter timing; tissue calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-assay",
+        "motion-frontend",
+        "nirs-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D01",
+      "product_name": "Digital Stethoscope",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "audio",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2S"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Acoustic transducer; frequency response and noise target",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "audio-i2s",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D02",
+      "product_name": "Connected Spirometer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "differential_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiratory_flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "ADC1"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Flow head; dead space; traceable volume/flow calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D03",
+      "product_name": "Connected Glucose Meter",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "glucose_electrochemistry",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Strip chemistry; potentiostat; calibration controls",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "electrochemical-frontend",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D04",
+      "product_name": "Digital Thermometers",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Contact/IR modality; range; response time and traceable calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D05",
+      "product_name": "Hemoglobinometer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "optical_absorbance",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Hemoglobin assay and optical path; reference standards",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-assay",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D06",
+      "product_name": "HbA1c Analyzer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "assay_optics",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "HbA1c assay cartridge; reagent handling and reference method",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-assay",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D07",
+      "product_name": "Blood Gas and Electrolyte Analyzer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "electrochemistry",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Blood gas cartridge; sensor chemistry; calibration and sampling",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "electrochemical-frontend",
+        "pressure-flow-frontend",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D08",
+      "product_name": "Lactate Meter",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "lactate_electrochemistry",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Lactate strips and electrochemical method; calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "electrochemical-frontend",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D09",
+      "product_name": "Coagulation / INR Analyzer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "coagulation_optics",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "INR assay; timing endpoint and temperature control",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D10",
+      "product_name": "Automated Urinalysis Analyzer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "colorimetry",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "cartridge_position",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Urine strip transport; illuminant; chemistry calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-drive",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D11",
+      "product_name": "Multipurpose Rapid-Test Reader",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "assay_optics",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "cartridge_id",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Supported cartridges; excitation/emission filters and reference controls",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-assay",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D12",
+      "product_name": "CRP / Procalcitonin Analyzer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "assay_optics",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "CRP/PCT assay chemistry; dynamic range and calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-assay",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D13",
+      "product_name": "Portable Ultrasound Scanner",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ultrasound_receive",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ultrasound_timing",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "high_speed_external"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Dedicated ultrasound pulser/AFE/FPGA; ESP is a supervisor only",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "ultrasound-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D14",
+      "product_name": "Portable Hematology Analyzer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "cell_count",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Cytometry method; fluidics; reagents and counting reference",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "fluidics-assay",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D15",
+      "product_name": "Portable Clinical Chemistry Analyzer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "spectrophotometry",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "fluidics",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Assay menu; reagent fluidics; optical path and temperature",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-assay",
+        "temperature-frontend",
+        "fluidics-assay",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D16",
+      "product_name": "Digital Otoscope",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "image",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "illumination",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "camera",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Camera module; optical head; illumination exposure",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "camera-video",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D17",
+      "product_name": "Digital Ophthalmoscope / Fundus Camera",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "retinal_image",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "illumination",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "camera",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Retinal optics; illumination exposure; camera processing platform",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "camera-video",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D18",
+      "product_name": "Digital Dermatoscope",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "skin_image",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "illumination",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "camera",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Polarization; optical magnification and reproducible illumination",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "camera-video",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D19",
+      "product_name": "Handheld Bilirubinometer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "optical_reflectance",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Bilirubin optical wavelengths; skin calibration reference",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "optical-assay",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-D20",
+      "product_name": "Audiometer / Tympanometer",
+      "division": "Diagnostics & Laboratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "audio_stimulus",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "audio_response",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ear_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2S",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Calibrated transducers; sound levels; tympanometry pneumatic limits",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "audio-i2s",
+        "pressure-flow-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M01",
+      "product_name": "Maternal and Fetal Monitor",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "fetal_heart",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "uterine_activity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "maternal_pulse",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Fetal ultrasound module; uterine transducer; modality selection",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M02",
+      "product_name": "Neonatal Patient Monitor",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "ecg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ppg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiration",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C",
+        "UART"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Neonatal probes; signal range; alarm policy and isolation",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "ecg-frontend",
+        "optical-vitals",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M03",
+      "product_name": "Smart Incubator Monitor",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "air_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "humidity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "oxygen",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "door_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Incubator monitoring points; alarms; no heater control in monitor",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "environmental-sensors",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M04",
+      "product_name": "Neonatal Phototherapy Monitor",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "irradiance",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "ADC1"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Spectral response and phototherapy irradiance calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M05",
+      "product_name": "Handheld Fetal Doppler",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "doppler_audio",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ultrasound_status",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2S",
+        "UART"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Qualified ultrasound module; acoustic output and transducer",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "audio-i2s",
+        "ultrasound-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M06",
+      "product_name": "Neonatal Radiant Warmer",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "skin_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "heater_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "GPIO",
+        "PWM"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Independent heater cutoff; probe disconnection and thermal model",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "thermal-light-control",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M07",
+      "product_name": "Neonatal Transport Incubator",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "air_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "skin_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "humidity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "battery_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "ADC1",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Transport thermal control; backup power and independent limits",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "environmental-sensors",
+        "thermal-light-control",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M08",
+      "product_name": "Neonatal Apnea Monitor",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "respiratory_motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "ppg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Apnea sensing modality; motion rejection and alarm criteria",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-frontend",
+        "optical-vitals",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M09",
+      "product_name": "Neonatal Phototherapy System",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "irradiance",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "emitter_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "ADC1",
+        "I2C",
+        "PWM"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Emitter spectrum/dose; thermal controls and independent limits",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "thermal-light-control",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-M10",
+      "product_name": "Newborn Hearing Screener",
+      "division": "Maternal & Neonatal",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "audio_stimulus",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "audio_response",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2S"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "OAE/ABR modality; electrode/front-end or acoustic probe selection",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "audio-i2s",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-H01",
+      "product_name": "Fall Detection Device",
+      "division": "Home & Wearable",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Wear position; fall detection validation; battery runtime",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-H02",
+      "product_name": "Smart Medication Dispenser",
+      "division": "Home & Wearable",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "position",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "door_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "dispense_feedback",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "GPIO",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Medication mechanism; jam detection; dispense verification",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-drive",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-H03",
+      "product_name": "Connected Weighing Scale",
+      "division": "Home & Wearable",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "load_cell",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Load cell capacity; bridge ADC; mechanical calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "load-cell",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-H04",
+      "product_name": "Home Remote Patient Monitoring Kit",
+      "division": "Home & Wearable",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "external_vitals",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "connectivity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "BLE",
+        "UART"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Exact external devices; transport interoperability; pairing policy",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "external-device-link",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-E01",
+      "product_name": "Automated External Defibrillator (AED)",
+      "division": "Emergency & Respiratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "ecg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "capacitor_voltage",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "shock_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "isolated_IO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Dedicated defibrillation energy/safety architecture; ESP supervision only",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "ecg-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-E02",
+      "product_name": "Critical-Care / Transport Ventilator",
+      "division": "Emergency & Respiratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "airway_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiratory_flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "oxygen",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "valve_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C",
+        "PWM"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Ventilation controls; independent pressure limits; pneumatic design",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-E03",
+      "product_name": "CPAP / BiPAP Device",
+      "division": "Emergency & Respiratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "airway_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "respiratory_flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "blower_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "PWM"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Pneumatic/closed-loop design; pressure cutoff and alarms",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-E04",
+      "product_name": "Medical Oxygen Concentrator",
+      "division": "Emergency & Respiratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "oxygen",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "compressor_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Sieve beds; valves; oxygen purity and pneumatic controls",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-E05",
+      "product_name": "Portable Medical Suction Machine",
+      "division": "Emergency & Respiratory",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "vacuum_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "canister_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pump_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "ADC1",
+        "GPIO",
+        "PWM"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Vacuum limits; overflow cutoff; pump and fluid path",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-T01",
+      "product_name": "Volumetric Infusion Pump",
+      "division": "Surgical & Infusion",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "infusion_flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "infusion_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "air_in_line",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "door_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Pump mechanics; independent dose/occlusion controls",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-T02",
+      "product_name": "Syringe Infusion Pump",
+      "division": "Surgical & Infusion",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "plunger_position",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "force",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "syringe_id",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Syringe mechanics; dose accuracy; drive cutoff",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-drive",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-T03",
+      "product_name": "Patient-Controlled Analgesia Pump",
+      "division": "Surgical & Infusion",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "infusion_flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "patient_button",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "PCA lockout/dose policy; independent dose cutoff",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-T04",
+      "product_name": "Blood and Fluid Warmer",
+      "division": "Surgical & Infusion",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "fluid_temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "heater_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "PWM"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Independent overtemperature cutoff; fluid path and thermal model",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "thermal-light-control",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-T05",
+      "product_name": "Anesthesia Workstation",
+      "division": "Surgical & Infusion",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "airway_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "flow",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "oxygen",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "agent_concentration",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Dedicated anesthesia delivery/pneumatic architecture; ESP supervision only",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-T06",
+      "product_name": "Electrosurgical Generator",
+      "division": "Surgical & Infusion",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "rf_voltage",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "rf_current",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "return_electrode_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "isolated_IO",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Dedicated RF generator/safety architecture; ESP supervision only",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-T07",
+      "product_name": "Connected Insulin Pump",
+      "division": "Surgical & Infusion",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "dose_position",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "occlusion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "battery_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Insulin delivery mechanics; independent dose cutoff; drug compatibility",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-drive",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-R01",
+      "product_name": "TENS / NMES Therapy Unit",
+      "division": "Rehabilitation & Assistive",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "stimulus_current",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "electrode_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "isolated_IO",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Dedicated limited-current stimulator; waveform/charge limits",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "therapy-engine",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-R02",
+      "product_name": "Smart Prosthetic Hand",
+      "division": "Rehabilitation & Assistive",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "emg",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "position",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "force",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "ADC1",
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "EMG acquisition; grip mechanics; motor limits",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-frontend",
+        "motion-drive",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-R03",
+      "product_name": "Smart Orthosis",
+      "division": "Rehabilitation & Assistive",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "position",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "force",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Orthosis mechanics; torque limits and independent stop",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-drive",
+        "motion-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-R04",
+      "product_name": "Gait and Balance Assessment System",
+      "division": "Rehabilitation & Assistive",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "motion",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "plantar_force",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Wearable placement; force mats; gait calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-frontend",
+        "motion-drive",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-R05",
+      "product_name": "Connected Wheelchair",
+      "division": "Rehabilitation & Assistive",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "joystick",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "wheel_speed",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "battery_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "obstacle",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "ADC1",
+        "GPIO",
+        "CAN"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Drive controller interface; brakes; independent emergency stop",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-drive",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I01",
+      "product_name": "Infusion Equipment Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "external_infusion_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Read-only equipment interface; no therapy-control path",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "external-device-link",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I02",
+      "product_name": "Oxygen Equipment Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "oxygen",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "equipment_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "UART"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Exact oxygen equipment interfaces; purity/flow targets",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "external-device-link",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I03",
+      "product_name": "Smart Cold-Chain Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "humidity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "door_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Probe placement; excursion rules; cold-chain calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "environmental-sensors",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I04",
+      "product_name": "Medical Equipment Tracking System",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "location",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "asset_id",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "battery_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "BLE",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Location technology; anchors; accuracy and battery budget",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "asset-reader",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I05",
+      "product_name": "Smart Autoclave Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "door_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "High-temperature rated probes; no sterilization-cycle control",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "pressure-flow-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I06",
+      "product_name": "Blood Bank Storage Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "door_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "power_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Storage temperature accuracy; redundant sensing and excursion alerts",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I07",
+      "product_name": "Medical Gas Pipeline Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "gas_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "gas_identity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "ADC1"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Gas-compatible transducers; manifold interfaces and alarms",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "pressure-flow-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I08",
+      "product_name": "Dialysis Water Quality Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "conductivity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "water_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Water probes; disinfection compatibility and calibration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "pressure-flow-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I09",
+      "product_name": "Smart Hospital Bed",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": true,
+      "requirements": [
+        {
+          "role": "occupancy",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "bed_position",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "rail_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "SPI",
+        "GPIO"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Bed mechanics; pressure/load sensing; control boundaries",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "motion-drive",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I10",
+      "product_name": "Intelligent Nurse-Call System",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "call_button",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "acknowledge_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "link_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "GPIO",
+        "UART"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Wired/wireless call network; latching and fault detection",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I11",
+      "product_name": "Operating Theatre Environment Monitor",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "humidity",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "differential_pressure",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "air_quality",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "I2C",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Room sensor locations; calibration and facility integration",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "temperature-frontend",
+        "environmental-sensors",
+        "pressure-flow-frontend",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I12",
+      "product_name": "Surgical Instrument Tracking System",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "instrument_id",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "reader_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART",
+        "SPI"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "RFID/barcode technology; metal compatibility and traceability",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "asset-reader",
+        "device-algorithm"
+      ]
+    },
+    {
+      "product_id": "MDP-I13",
+      "product_name": "Laboratory Equipment Monitoring System",
+      "division": "Hospital Infrastructure",
+      "revision": "draft-0.1",
+      "board_id": null,
+      "specifications_complete": false,
+      "pipeline_id": null,
+      "minimum_ram_bytes": null,
+      "independent_protection_required": false,
+      "requirements": [
+        {
+          "role": "equipment_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "temperature",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        },
+        {
+          "role": "power_state",
+          "unit": null,
+          "driver_id": null,
+          "channels": null,
+          "minimum_rate_hz": null,
+          "maximum_age_ms": null,
+          "calibration_required": true
+        }
+      ],
+      "requirement_status": "Preliminary roles and conservative calibration/protection assumptions; exact requirements require review.",
+      "proposed_interfaces": [
+        "UART",
+        "I2C"
+      ],
+      "hardware_binding": "No exact module/BSP binding established by this review",
+      "open_work": "Read-only equipment protocols; electrical measurement isolation",
+      "unknown_specifications": [
+        "measurement range and accuracy",
+        "channels and sample/frame rate",
+        "maximum end-to-end latency and jitter",
+        "RAM/flash/CPU and storage duration",
+        "power and battery budget",
+        "startup/recovery limits"
+      ],
+      "software_dependencies": [
+        "mdp-core",
+        "zephyr-rtos",
+        "esp32-hal",
+        "crypto-tls",
+        "nvs-config",
+        "bus-hal",
+        "local-alarms",
+        "external-device-link",
+        "temperature-frontend",
+        "device-algorithm"
+      ]
+    }
+  ]
+}

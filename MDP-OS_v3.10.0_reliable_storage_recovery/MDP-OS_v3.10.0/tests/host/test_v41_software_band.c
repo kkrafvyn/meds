@@ -7,6 +7,7 @@
 #include "mdp/mdp_fleet_ops.h"
 #include "mdp/mdp_hmi_policy.h"
 #include "mdp/mdp_meddata_export.h"
+#include "mdp/mdp_meddata_context.h"
 #include "mdp/mdp_meddata_observation.h"
 #include "mdp/mdp_proto_client.h"
 #include "mdp/mdp_storage_policy.h"
@@ -47,17 +48,12 @@ static void test_proto_clients(void)
 
     assert(mdp_proto_reset(MDP_PROTO_MQTT) == 0);
     assert(mdp_proto_publish(MDP_PROTO_MQTT, "t", (const uint8_t *)"x", 1U) == -ENOTCONN);
-    assert(mdp_proto_connect(&ep) == 0);
-    assert(mdp_proto_state(MDP_PROTO_MQTT) == MDP_PROTO_CONNECTED);
-    assert(mdp_proto_publish(MDP_PROTO_MQTT, "t", (const uint8_t *)"x", 1U) == 0);
-    ep.kind = MDP_PROTO_HTTPS;
-    ep.port = 443;
-    assert(mdp_proto_connect(&ep) == 0);
-    ep.kind = MDP_PROTO_WEBSOCKET;
-    assert(mdp_proto_connect(&ep) == 0);
-    ep.kind = MDP_PROTO_COAP;
-    ep.port = 5683;
-    assert(mdp_proto_connect(&ep) == 0);
+    assert(mdp_proto_connect(&ep) == -ENOTSUP);
+    assert(mdp_proto_state(MDP_PROTO_MQTT) == MDP_PROTO_IDLE);
+    assert(mdp_proto_publish(MDP_PROTO_MQTT, "t", (const uint8_t *)"x", 1U) == -ENOTCONN);
+    ep.kind = MDP_PROTO_HTTPS; assert(mdp_proto_connect(&ep) == -ENOTSUP);
+    ep.kind = MDP_PROTO_WEBSOCKET; assert(mdp_proto_connect(&ep) == -ENOTSUP);
+    ep.kind = MDP_PROTO_COAP; assert(mdp_proto_connect(&ep) == -ENOTSUP);
 }
 
 static void test_hmi_policy(void)

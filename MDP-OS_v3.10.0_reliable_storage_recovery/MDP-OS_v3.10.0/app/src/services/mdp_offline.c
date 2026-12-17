@@ -22,6 +22,18 @@ static struct mdp_live_snapshot live_cache;
 static bool ward_reachable;
 static struct k_mutex offline_lock;
 static bool ready;
+static uint32_t max_live_age_s = 5U;
+
+int mdp_offline_set_freshness(uint32_t age_s)
+{
+    if (!ready || age_s == 0U || age_s > MDP_LIVE_CACHE_MAX_S) return -EINVAL;
+    k_mutex_lock(&offline_lock, K_FOREVER); max_live_age_s = age_s; k_mutex_unlock(&offline_lock); return 0;
+}
+int mdp_offline_live_invalidate(void)
+{
+    if (!ready) return -EACCES;
+    k_mutex_lock(&offline_lock, K_FOREVER); live.valid = false; k_mutex_unlock(&offline_lock); return 0;
+}
 
 int mdp_offline_init(void)
 {
@@ -51,9 +63,10 @@ int mdp_offline_live_publish(const struct mdp_live_snapshot *snap)
     }
     k_mutex_lock(&offline_lock, K_FOREVER);
     live = *snap;
-    live.valid = true;
+    live.valid = snap->valid;
+    live.cached = false;
     live.captured_uptime_s = (uint32_t)(k_uptime_get() / 1000ULL);
-    live_cache = live;
+    if (live.valid) live_cache = live;
     k_mutex_unlock(&offline_lock);
     return 0;
 }
@@ -67,7 +80,7 @@ int mdp_offline_live_get(struct mdp_live_snapshot *out)
     }
     now_s = (uint32_t)(k_uptime_get() / 1000ULL);
     k_mutex_lock(&offline_lock, K_FOREVER);
-    if (live.valid) {
+    if (live.valid && (now_s - live.captured_uptime_s) <= max_live_age_s) {
         *out = live;
         out->uptime_s = now_s;
         k_mutex_unlock(&offline_lock);
@@ -76,6 +89,8 @@ int mdp_offline_live_get(struct mdp_live_snapshot *out)
     if (live_cache.valid &&
         (now_s - live_cache.captured_uptime_s) <= MDP_LIVE_CACHE_MAX_S) {
         *out = live_cache;
+        out->valid = false;
+        out->cached = true;
         out->uptime_s = now_s;
         k_mutex_unlock(&offline_lock);
         return 0;
@@ -141,12 +156,12 @@ int mdp_offline_status_get(struct mdp_offline_status *out)
     out->ward_reachable = ward_reachable && out->sta_connected;
 
     k_mutex_lock(&offline_lock, K_FOREVER);
-    live_fresh = live.valid;
+    live_fresh = live.valid && (now_s - live.captured_uptime_s) <= max_live_age_s;
     if (!live_fresh && live_cache.valid) {
         out->live_age_s = now_s - live_cache.captured_uptime_s;
         cache_ok = (out->live_age_s <= MDP_LIVE_CACHE_MAX_S);
     } else if (live_fresh) {
-        out->live_age_s = 0U;
+        out->live_age_s = now_s - live.captured_uptime_s;
     }
     out->live_cached = (!live_fresh && cache_ok);
     k_mutex_unlock(&offline_lock);
@@ -181,24 +196,9 @@ int mdp_offline_status_get(struct mdp_offline_status *out)
 
 int mdp_offline_try_drain_sync(void)
 {
-    uint32_t drained = 0U;
-
-    if (!ward_reachable) {
-        return -ENETUNREACH;
-    }
-    /* Product transport backend should dequeue; here we only report pending. */
-    while (mdp_meddata_outbox_count() > 0U) {
-        struct mdp_meddata_observation obs;
-
-        if (mdp_meddata_outbox_dequeue(&obs) != 0) {
-            break;
-        }
-        drained++;
-        if (drained > 64U) {
-            break;
-        }
-    }
-    return (int)drained;
+    /* Reachability is not a delivery ACK. The authenticated outbox transport
+     * owns send/ack/commit; this legacy helper must never drop records. */
+    return ward_reachable ? -ENOTSUP : -ENETUNREACH;
 }
 
 const char *mdp_connectivity_mode_name(enum mdp_connectivity_mode mode)

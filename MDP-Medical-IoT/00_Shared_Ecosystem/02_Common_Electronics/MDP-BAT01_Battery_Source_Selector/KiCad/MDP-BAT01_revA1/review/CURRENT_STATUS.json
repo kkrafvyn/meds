@@ -1,0 +1,22 @@
+{
+  "board": "MDP-BAT01",
+  "revision": "MDP-BAT01_revA1",
+  "parts": 20,
+  "assigned_contacts": 57,
+  "ERC_findings": 0,
+  "DRC_findings": 0,
+  "unconnected_items": 0,
+  "schematic_parity_findings": 0,
+  "pin_manifest_mismatches": 0,
+  "all_designed_electrical_component_contacts_SMD": true,
+  "ground_pour_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "fresh_CAD_check_in_this_batch": true,
+  "manual_design_review_complete": false,
+  "fabrication_released": false,
+  "patient_ready": false,
+  "KiCad9_runtime_tested": false,
+  "check_runtime": "KiCad10.0.5"
+}

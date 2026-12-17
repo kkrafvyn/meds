@@ -184,10 +184,10 @@ static void test_key_lifecycle_and_digest(void)
     assert(mdp_key_lifecycle_get(10U, &rec) == 0);
     assert(rec.state == MDP_KEY_STATE_REVOKED);
 
-    assert(mdp_crypto_sha256(payload, sizeof(payload), digest) == 0);
-    assert(mdp_crypto_verify_digest(payload, sizeof(payload), digest) == 0);
+    assert(mdp_crypto_sha256(payload, sizeof(payload), digest) == -ENOTSUP);
+    assert(mdp_crypto_verify_digest(payload, sizeof(payload), digest) == -ENOTSUP);
     digest[0] ^= 1U;
-    assert(mdp_crypto_verify_digest(payload, sizeof(payload), digest) == -EBADMSG);
+    assert(mdp_crypto_verify_digest(payload, sizeof(payload), digest) == -ENOTSUP);
 }
 
 int main(void)

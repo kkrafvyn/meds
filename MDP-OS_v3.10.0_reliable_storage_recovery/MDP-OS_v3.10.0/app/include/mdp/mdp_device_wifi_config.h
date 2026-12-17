@@ -40,6 +40,8 @@ enum mdp_device_wifi_apply_result {
     MDP_DEVICE_WIFI_APPLY_INVALID
 };
 
+/* Set a provisioned persistent key reference before init; no key creation. */
+int mdp_device_wifi_config_set_key_id(uint32_t key_id);
 int mdp_device_wifi_config_init(void);
 int mdp_device_wifi_config_load(struct mdp_device_wifi_config *out);
 int mdp_device_wifi_config_get_public(struct mdp_device_wifi_public *out);

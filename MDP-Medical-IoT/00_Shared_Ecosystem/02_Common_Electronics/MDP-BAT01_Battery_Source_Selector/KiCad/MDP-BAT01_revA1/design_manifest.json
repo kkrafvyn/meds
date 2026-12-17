@@ -1,0 +1,722 @@
+{
+  "root_uuid": "7b748fca-825c-4a78-8265-c86c01be3a4b",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "TPS2121RUXR dual PMM source selector",
+      "pins": [
+        [
+          "1",
+          "OUT",
+          "passive"
+        ],
+        [
+          "2",
+          "IN2",
+          "passive"
+        ],
+        [
+          "3",
+          "CP2",
+          "passive"
+        ],
+        [
+          "4",
+          "OV2",
+          "passive"
+        ],
+        [
+          "5",
+          "OV1",
+          "passive"
+        ],
+        [
+          "6",
+          "PR1",
+          "passive"
+        ],
+        [
+          "7",
+          "IN1",
+          "passive"
+        ],
+        [
+          "8",
+          "OUT",
+          "passive"
+        ],
+        [
+          "9",
+          "ST",
+          "passive"
+        ],
+        [
+          "10",
+          "ILM",
+          "passive"
+        ],
+        [
+          "11",
+          "SS",
+          "passive"
+        ],
+        [
+          "12",
+          "GND",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "V_RAW",
+        "2": "PMM2_FUSED",
+        "3": "GND",
+        "4": "OV2",
+        "5": "OV1",
+        "6": "GND",
+        "7": "PMM1_FUSED",
+        "8": "V_RAW",
+        "9": "ENERGY_SRC1",
+        "10": "ILIM",
+        "11": "SOFTSTART",
+        "12": "GND"
+      },
+      "sch": [
+        180,
+        90
+      ],
+      "pcb": [
+        88.0,
+        76.0
+      ],
+      "fp": "QFN12",
+      "id": "7a4ce794-211d-406f-bad2-9ee2ffb41034"
+    },
+    {
+      "ref": "J1",
+      "val": "RAW POWER / PH4 B4B-PH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "PMM1_RAW",
+          "passive"
+        ],
+        [
+          "4",
+          "PMM1_RAW",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "PMM1_RAW",
+        "4": "PMM1_RAW"
+      },
+      "sch": [
+        70,
+        70
+      ],
+      "pcb": [
+        68.0,
+        67.0
+      ],
+      "fp": "PH4PWR",
+      "id": "b4446de1-8acb-49e5-b4c6-db742a843fce"
+    },
+    {
+      "ref": "J2",
+      "val": "RAW POWER / PH4 B4B-PH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "PMM2_RAW",
+          "passive"
+        ],
+        [
+          "4",
+          "PMM2_RAW",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "PMM2_RAW",
+        "4": "PMM2_RAW"
+      },
+      "sch": [
+        70,
+        125
+      ],
+      "pcb": [
+        68.0,
+        96.0
+      ],
+      "fp": "PH4PWR",
+      "id": "d694d01d-7387-4ec7-8c40-f4c9dfa40cb2"
+    },
+    {
+      "ref": "J3",
+      "val": "RAW POWER / PH4 B4B-PH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "V_RAW",
+          "passive"
+        ],
+        [
+          "4",
+          "V_RAW",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "V_RAW",
+        "4": "V_RAW"
+      },
+      "sch": [
+        300,
+        75
+      ],
+      "pcb": [
+        114.0,
+        67.0
+      ],
+      "fp": "PH4PWR",
+      "id": "8cc54753-4c2c-4f6a-864e-15310c1b46b6"
+    },
+    {
+      "ref": "J4",
+      "val": "BMON STATUS / IF-SRC v0.1",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "power_out"
+        ],
+        [
+          "3",
+          "ENERGY_SRC1",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "ENERGY_SRC1"
+      },
+      "sch": [
+        300,
+        130
+      ],
+      "pcb": [
+        112.0,
+        94.0
+      ],
+      "fp": "GH3",
+      "id": "d37ab441-f7f9-4509-956a-6499b1b73b3f"
+    },
+    {
+      "ref": "F1",
+      "val": "PTC1.5A hold / exact MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM1_RAW",
+        "2": "PMM1_FUSED"
+      },
+      "sch": [
+        70,
+        175
+      ],
+      "pcb": [
+        78.0,
+        65.0
+      ],
+      "fp": "Fuse1812",
+      "id": "545cbc10-632b-4096-90a3-1938dcc0dff3"
+    },
+    {
+      "ref": "F2",
+      "val": "PTC1.5A hold / exact MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM2_RAW",
+        "2": "PMM2_FUSED"
+      },
+      "sch": [
+        70,
+        220
+      ],
+      "pcb": [
+        78.0,
+        94.0
+      ],
+      "fp": "Fuse1812",
+      "id": "3d62e64d-909c-408f-a74a-3e5b3523ec18"
+    },
+    {
+      "ref": "C1",
+      "val": "10u25V X7R input1 / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM1_FUSED",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        175
+      ],
+      "pcb": [
+        85.0,
+        65.0
+      ],
+      "fp": "C1210",
+      "id": "e7799a61-56ed-4e8e-82c8-8319918c42fe"
+    },
+    {
+      "ref": "C2",
+      "val": "10u25V X7R input2 / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM2_FUSED",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        220
+      ],
+      "pcb": [
+        85.0,
+        94.0
+      ],
+      "fp": "C1210",
+      "id": "81ea22d7-c637-43d3-aa72-4595874c03d6"
+    },
+    {
+      "ref": "C3",
+      "val": "22u25V X7R output / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_RAW",
+        "2": "GND"
+      },
+      "sch": [
+        200,
+        175
+      ],
+      "pcb": [
+        98.0,
+        66.0
+      ],
+      "fp": "C1210",
+      "id": "17215a55-707f-49ed-98e7-a6194e8bbd78"
+    },
+    {
+      "ref": "C4",
+      "val": "470u25V SMD Al bulk / exact case and ESR pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_RAW",
+        "2": "GND"
+      },
+      "sch": [
+        260,
+        175
+      ],
+      "pcb": [
+        102.0,
+        83.0
+      ],
+      "fp": "CP10",
+      "id": "1a1241bf-018b-428f-905c-69a95112cbe7"
+    },
+    {
+      "ref": "C5",
+      "val": "100n25V local bypass1",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM1_FUSED",
+        "2": "GND"
+      },
+      "sch": [
+        330,
+        175
+      ],
+      "pcb": [
+        85.0,
+        70.0
+      ],
+      "fp": "C_0805",
+      "id": "772c10ff-33a0-471b-bf83-cd2c3393feda"
+    },
+    {
+      "ref": "C6",
+      "val": "100n25V local bypass2",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM2_FUSED",
+        "2": "GND"
+      },
+      "sch": [
+        330,
+        220
+      ],
+      "pcb": [
+        85.0,
+        89.0
+      ],
+      "fp": "C_0805",
+      "id": "4407d901-31cd-4029-abf7-9fee0e3d666f"
+    },
+    {
+      "ref": "C7",
+      "val": "100n16V slew capacitor",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SOFTSTART",
+        "2": "GND"
+      },
+      "sch": [
+        200,
+        220
+      ],
+      "pcb": [
+        88.5,
+        71.0
+      ],
+      "fp": "C_0805",
+      "id": "6227f6f9-ce0c-461e-802d-fbb777f6cb95"
+    },
+    {
+      "ref": "R1",
+      "val": "160k1% OV1 upper",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM1_FUSED",
+        "2": "OV1"
+      },
+      "sch": [
+        130,
+        260
+      ],
+      "pcb": [
+        76.0,
+        76.0
+      ],
+      "fp": "R_0805",
+      "id": "1c19f555-739d-4113-9c53-e81616ae3065"
+    },
+    {
+      "ref": "R2",
+      "val": "10k1% OV1 lower",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OV1",
+        "2": "GND"
+      },
+      "sch": [
+        180,
+        260
+      ],
+      "pcb": [
+        76.0,
+        82.0
+      ],
+      "fp": "R_0805",
+      "id": "7d870d74-c478-4459-9509-02ad0c852743"
+    },
+    {
+      "ref": "R3",
+      "val": "160k1% OV2 upper",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "PMM2_FUSED",
+        "2": "OV2"
+      },
+      "sch": [
+        230,
+        260
+      ],
+      "pcb": [
+        76.0,
+        103.0
+      ],
+      "fp": "R_0805",
+      "id": "48432ad7-677e-420f-843a-83bd5e05c294"
+    },
+    {
+      "ref": "R4",
+      "val": "10k1% OV2 lower",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "OV2",
+        "2": "GND"
+      },
+      "sch": [
+        280,
+        260
+      ],
+      "pcb": [
+        88.0,
+        103.0
+      ],
+      "fp": "R_0805",
+      "id": "a5af69ac-c8c5-437f-878b-142ae071bec2"
+    },
+    {
+      "ref": "R5",
+      "val": "56.2k1% current limit / approx2.04A typical",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "ILIM",
+        "2": "GND"
+      },
+      "sch": [
+        330,
+        260
+      ],
+      "pcb": [
+        94.0,
+        95.0
+      ],
+      "fp": "R_0805",
+      "id": "dab5f1db-7fd8-40b6-b0ea-baa5aba088a3"
+    },
+    {
+      "ref": "R6",
+      "val": "10k status pullup",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "ENERGY_SRC1"
+      },
+      "sch": [
+        300,
+        220
+      ],
+      "pcb": [
+        106.0,
+        103.0
+      ],
+      "fp": "R_0805",
+      "id": "fdcef89a-7e86-41ad-a02f-e7686d562d8c"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "ENERGY_SRC1": 2,
+    "GND": 3,
+    "ILIM": 4,
+    "OV1": 5,
+    "OV2": 6,
+    "PMM1_FUSED": 7,
+    "PMM1_RAW": 8,
+    "PMM2_FUSED": 9,
+    "PMM2_RAW": 10,
+    "SOFTSTART": 11,
+    "V_RAW": 12
+  },
+  "net_id_scope": "Logical intent IDs; actual PCB net IDs are in the native KiCad file."
+}

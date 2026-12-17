@@ -34,7 +34,7 @@ static const struct mdp_sensor_requirement p01_sensor_requirements[] = {
     { .id = MDP_SENSOR_ID_BMP390, .name = "BMP390 ambient pressure", .required = false, .requires_streaming = false, .requires_calibration = true }
 };
 
-const struct mdp_sensor_requirement *mdp_profile_sensor_requirements(size_t *count)
+const struct mdp_sensor_requirement *mdp_profile_build_sensor_requirements(size_t *count)
 {
     if (count != NULL) {
         *count = sizeof(p01_sensor_requirements) / sizeof(p01_sensor_requirements[0]);

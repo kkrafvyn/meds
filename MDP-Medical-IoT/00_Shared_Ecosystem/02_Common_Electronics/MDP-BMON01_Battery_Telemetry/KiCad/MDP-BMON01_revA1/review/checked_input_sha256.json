@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-19",
+  "inputs": {
+    "MDP-BMON01.kicad_pcb": "b1884b27a1444b8c108b912a0877bdefc1741f1db0fad97294e838d9d9bb6a3f",
+    "MDP-BMON01.kicad_sch": "d0601167628b8a36a80f331ac547d02443c2e97e3d0e75e803f1506f2f1ebb11",
+    "MDP-BMON01.kicad_pro": "6284f29210015eb5423eed5897946cd4ce7df2adc4a6f1d3c7db2c8538a541c7"
+  },
+  "scope": "Native CAD-rule check inputs; not circuit verification"
+}

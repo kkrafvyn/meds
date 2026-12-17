@@ -1,0 +1,41 @@
+MSBuild version 18.8.2+ce25c0108 for .NET Framework
+
+  mdp_ai_framework_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_ai_framework_test.exe
+  mdp_calibration_persistence_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_calibration_persistence_test.exe
+  mdp_connectivity_security_ext_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_connectivity_security_ext_test.exe
+  mdp_connectivity_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_connectivity_test.exe
+  mdp_core_services_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_core_services_test.exe
+  mdp_dsp_primitives_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_dsp_primitives_test.exe
+  mdp_generic_board_probe_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_generic_board_probe_test.exe
+  mdp_alarm_supervisor_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_alarm_supervisor_test.exe
+  mdp_alarm_safety_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_alarm_safety_test.exe
+  mdp_board_status_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_board_status_test.exe
+  mdp_max30102_registration_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_max30102_registration_test.exe
+cl : command line  warning D9025: overriding '/DNDEBUG' with '/UNDEBUG' [C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\mdp_local_setup_test.vcxproj]
+  mdp_portal_codec.c
+  mdp_meddata_actuator_security_lab_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_meddata_actuator_security_lab_test.exe
+  mdp_phase1_security_gate_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_phase1_security_gate_test.exe
+cl : command line  warning D9025: overriding '/DNDEBUG' with '/UNDEBUG' [C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\mdp_platform_api_closures_test.vcxproj]
+  mdp_sensor_fusion.c
+  mdp_setup.c
+  Generating Code...
+  mdp_readiness_scaffolding_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_readiness_scaffolding_test.exe
+  mdp_security_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_security_test.exe
+  mdp_product_register_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_product_register_test.exe
+cl : command line  warning D9025: overriding '/DNDEBUG' with '/UNDEBUG' [C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\mdp_recovery_regressions_test.vcxproj]
+  mdp_sensor_fusion.c
+  test_recovery_regressions.c
+  mdp_sensor_discovery_adapter_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_sensor_discovery_adapter_test.exe
+  Generating Code...
+  mdp_platform_api_closures_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_platform_api_closures_test.exe
+  mdp_sensor_instances_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_sensor_instances_test.exe
+  mdp_stream_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_stream_test.exe
+cl : command line  warning D9025: overriding '/DNDEBUG' with '/UNDEBUG' [C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\mdp_product_runtime_test.vcxproj]
+  mdp_product_runtime.c
+  mdp_v41_software_band_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_v41_software_band_test.exe
+  mdp_zephyr_sensor_adapter_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_zephyr_sensor_adapter_test.exe
+  mdp_local_setup_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_local_setup_test.exe
+  mdp_sensor_manager_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_sensor_manager_test.exe
+  mdp_work_role_ui_config_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_work_role_ui_config_test.exe
+  mdp_recovery_regressions_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_recovery_regressions_test.exe
+  mdp_product_runtime_test.vcxproj -> C:\Users\ponk3\Documents\Codex\2026-11-08\referenced-chatgpt-conversation-this-is-an-2\work\audit-host-msvc-2026-11-19\Release\mdp_product_runtime_test.exe

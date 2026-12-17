@@ -1,0 +1,364 @@
+[
+  {
+    "id": "MDP-AUD19-01",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "HTTP handler exceeds its thread stack",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_http_portal.c",
+    "line": 24,
+    "impact": "The current Xtensa compiler reports a 5,312-byte handle_client frame before its caller/callee overhead; the HTTP thread is allocated 4,096 bytes. Requests can overrun the configured stack even though the image links.",
+    "recommended_fix": "Reduce request/response stack allocations, bound reusable buffers and size the thread from measured worst-case call depth; add stack-usage checks and on-target high-water/fault testing.",
+    "evidence": "Cross-compiled the existing portal source with the successful target build flags plus -fstack-usage: handle_client=5312; http_thread_fn=64; send_response=240. No source change.",
+    "additional_evidence": [
+      "evidence/portal-stack.su"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-02",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Inventory rescan deletes earlier I2C detections",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\sensors\\mdp_sensor_discovery.c",
+    "line": 138,
+    "impact": "Both scan APIs reset the shared result_count. Inventory runs the I2C scan then the generic scan, so the second scan erases the first. With no generic probes, a detected I2C device disappears from the browser inventory.",
+    "recommended_fix": "Combine scan results in one transaction or maintain separate per-bus result sets; add mixed-bus and I2C-only inventory regression checks.",
+    "evidence": "Reproduced: after_i2c=1; after_generic=1 instead of 2. I2C-only followed by generic scan yields 0 instead of 1.",
+    "additional_evidence": [
+      "app/src/services/mdp_inventory.c: rebuild_locked calls both scans",
+      "evidence/reproductions.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-03",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Failed product save leaves runtime role inconsistent",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\core\\mdp_product_register.c",
+    "line": 54,
+    "impact": "The work role changes before configuration persistence succeeds. An injected save error leaves runtime role emergency/respiratory while configuration remains P01/patient-monitor; the old app registration can also be cleared.",
+    "recommended_fix": "Validate and stage the candidate product, commit state coherently, and restore previous role/modules/UI on failure; block role changes during an active session.",
+    "evidence": "Reproduced: rc=-5, runtime_role=5, config_role=1, saved_product=MDP-P01.",
+    "additional_evidence": [
+      "evidence/reproductions.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-04",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Latched severe fault can be overwritten by a lower fault",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_safe_state.c",
+    "line": 31,
+    "impact": "Entering storage-degraded after security-blocked replaces current_state while the latched security flag remains. Consumers can receive contradictory current/latched state. This is an API defect; no active therapy path is claimed.",
+    "recommended_fix": "Preserve the dominant latched state until an authorized reset, retain concurrent fault causes, and define fault precedence and thread-safety.",
+    "evidence": "Reproduced: SECURITY_BLOCKED -> STORAGE_DEGRADED returns current=3 with latched=1; expected security state=4.",
+    "additional_evidence": [
+      "evidence/reproductions.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-05",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Actuator feedback arithmetic can accept an extreme mismatch",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_actuator_guard.c",
+    "line": 56,
+    "impact": "Signed int32 subtraction/negation can overflow, including INT_MIN magnitude handling in command validation. In the audit compiler, opposite extreme values returned success instead of a mismatch. Signed overflow is undefined behavior, so the exact outcome is compiler-dependent.",
+    "recommended_fix": "Use widened checked arithmetic, product-owned units/limits, reject undefined enum values and require explicit nonzero bounds for controlled outputs.",
+    "evidence": "Reproduced with unmodified source at -O0: commanded INT_MAX vs measured INT_MIN returned rc=0. Source also negates commanded INT_MIN.",
+    "additional_evidence": [
+      "evidence/reproductions.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-06",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Plausibility check accepts NaN and contaminates history",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_sensor_plausibility.c",
+    "line": 15,
+    "impact": "NaN bypasses comparison-based range/rate checks and is stored as the last valid sample. Limits themselves are not checked for finite, ordered values. The core measurement validator has a finite check, but this separate API does not.",
+    "recommended_fix": "Reject nonfinite input and invalid limits before updating history; define time-normalized rate checks and recovery after invalid data.",
+    "evidence": "Reproduced: NaN sample returns rc=0/result OK and last_value becomes NaN.",
+    "additional_evidence": [
+      "evidence/reproductions.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-07",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Fusion mixes units and removes simulated-data provenance",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\acquisition\\mdp_sensor_fusion.c",
+    "line": 38,
+    "impact": "Same-parameter values are averaged without matching units or sample age. MDP_QUALITY_SIMULATED sorts above acceptable, is included, and is relabeled acceptable in the fused output.",
+    "recommended_fix": "Require compatible canonical units, timestamps, channel semantics and explicit eligible quality classes. Keep simulated data segregated and preserve provenance.",
+    "evidence": "Reproduced: 37 Cel and 98.6 degF became 67.80 Cel valid=1. A simulated-only input became quality=ACCEPTABLE valid=1.",
+    "additional_evidence": [
+      "evidence/fusion-results.txt"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-08",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Live reading remains fresh indefinitely after publishing stops",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_offline.c",
+    "line": 70,
+    "impact": "live_get always returns the live snapshot once valid; status uses live.valid without aging and reports age zero. The cached/expired path cannot be reached through normal publication stopping.",
+    "recommended_fix": "Compute freshness from monotonic capture time and per-channel/product expiry; invalidate readings when acquisition stops and display the real age/quality.",
+    "evidence": "Host-clock reproduction: captured_s=0, now_s=90, reported_age=0, cached=false, rc=0. This establishes the missing age check, not a clinical timeout requirement.",
+    "additional_evidence": [
+      "evidence/reproductions.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-09",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Offline sync discards observations without transport acknowledgement",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_offline.c",
+    "line": 182,
+    "impact": "Setting ward_reachable true permits dequeuing queued observations without encoding, transmission or authenticated acknowledgement. This helper is currently not wired into the main loop; using it as the planned sync backend would lose records.",
+    "recommended_fix": "Use peek/send/ack/commit with authenticated acknowledgements and persistent retry state; do not remove records until delivery acceptance is established.",
+    "evidence": "Reproduced using real meddata queue: before=1, drained=1, after=0 with no transport backend.",
+    "additional_evidence": [
+      "evidence/reproductions.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-10",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Open setup portal can change Wi-Fi and reboot without authorization",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_wifi_ap.c",
+    "line": 95,
+    "impact": "Startup requests the open AP on every boot. The HTTP listener binds INADDR_ANY, has no request authentication, and accepts configuration changes that reboot on success. Associated station networks can also reach the listener when routing permits.",
+    "recommended_fix": "Require physically initiated, time-bounded protected setup and authorized sessions; restrict listener interfaces and configuration/reboot operations. Connect existing RBAC policy to request identity.",
+    "evidence": "Source inspection of AP configuration, startup, HTTP bind, route dispatch and post-config reboot.",
+    "additional_evidence": [
+      "app/src/main.c",
+      "app/src/services/mdp_http_portal.c"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-11",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Active Wi-Fi storage bypasses the sealed-credential helpers",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_device_wifi_config.c",
+    "line": 27,
+    "impact": "The active configuration path caches a plaintext password and writes the containing structure directly to NVS when enabled. The separate AES-GCM sealing helper is not used by this path. At-rest protection is not established by the current build.",
+    "recommended_fix": "Bind active provisioning to protected credential storage, keep only non-secret references in configuration, and verify memory clearing and target protection.",
+    "evidence": "Source flow: persist_save -> mdp_zephyr_nvs_wifi_config_save -> nvs_write_safe, with the plaintext structure.",
+    "additional_evidence": [
+      "app/src/services/mdp_zephyr_nvs.c",
+      "app/src/services/mdp_wifi_credentials_store.c"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-12",
+    "priority": "P1",
+    "category": "confirmed defect",
+    "title": "Setup reports success and reboots when persistence is disabled",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_device_wifi_config.c",
+    "line": 47,
+    "impact": "Without CONFIG_MDP_NVS_BACKEND, persist_save returns 0 without storage. A successful Wi-Fi trial is then reported as saved and the portal reboots, losing the new credentials. NVS is disabled in the successfully built default reference configuration.",
+    "recommended_fix": "Return an explicit volatile-only/persistence-unavailable result; enable and verify the target persistence backend before permitting save-and-reboot.",
+    "evidence": "Source branch plus generated target .config: CONFIG_MDP_NVS_BACKEND not set. No radio test performed.",
+    "additional_evidence": [
+      "evidence/target_configuration_flags.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-13",
+    "priority": "P1",
+    "category": "assurance gap",
+    "title": "Version-control ignore rule omits required credential source files",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\.gitignore",
+    "line": 27,
+    "impact": "Both mdp_wifi_credentials_store.c and its header exist locally but are absent from git ls-files and are ignored by the broad credentials filename rule. A checkout made from tracked files alone will lack build-required code.",
+    "recommended_fix": "Narrow secret-file ignore patterns and explicitly track non-secret source/header files; prove a clean-checkout build before release.",
+    "evidence": "git ls-files/check-ignore evidence recorded in the scan summary.",
+    "additional_evidence": [
+      "evidence/scan-summary.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-14",
+    "priority": "P1",
+    "category": "integration gap",
+    "title": "Runtime role selection still does not replace compiled requirements",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\core\\mdp_profile.c",
+    "line": 8,
+    "impact": "CMake selects a single family profile. Runtime work-role/catalogue selection does not replace its sensor requirements/capabilities. Broad family mappings use a no-op initializer and cannot implement all 78 products.",
+    "recommended_fix": "Implement the planned authoritative runtime product manager and versioned per-product manifests/resolver, with consistent acquisition/UI/alarm requirements.",
+    "evidence": "Reviewed CMake, mdp_profile.c, product register, work-role mappings, family requirements and appfw registration.",
+    "additional_evidence": [
+      "app/CMakeLists.txt",
+      "app/src/core/mdp_work_role.c"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-15",
+    "priority": "P1",
+    "category": "integration gap",
+    "title": "Required alarm hardware and product gate are not connected at startup",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\main.c",
+    "line": 247,
+    "impact": "Main initializes alarms with no output operations. GPIO driver code exists but startup does not bind it. Missing required alarms and sensor requirements are logged; the profile production-gate function has no app call site. The fallback supervisor is conditional and is not an independent safety controller.",
+    "recommended_fix": "Bind exact board alarm outputs/feedback, define per-product alarm policies, and make an explicit engineering-operation gate consume hardware/driver/calibration/safety status. Keep clinical release separate.",
+    "evidence": "Source call-site scan; reference board overlay does not provide the new MB01 hardware bindings.",
+    "additional_evidence": [
+      "app/src/services/mdp_alarm_gpio.c",
+      "app/src/services/mdp_safety_runtime.c",
+      "app/src/core/mdp_profile.c"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-16",
+    "priority": "P1",
+    "category": "integration gap",
+    "title": "Current OEM, TFT/touch and battery boards lack matching integration",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_power.c",
+    "line": 39,
+    "impact": "Power is a RAM status API, not a pack monitor. No actual MP01000/NIBScan/EG01200 or INA219/PCA9540/PMM20 integration was found in the app. Current custom MB01, TFT/touch and adapter reset/enable contracts have no complete tested BSP. The 8-hour target remains unmeasured.",
+    "recommended_fix": "Implement exact revision-bound drivers, OEM protocol handling, board IDs and power contracts; obtain missing PMM20 interface details and measure power/runtime.",
+    "evidence": "Full app content scan and comparison with active ten-board revision set and the compatibility plan. ILI9488 catalogue entries are not a bound panel driver.",
+    "additional_evidence": [
+      "evidence/hardware-manifest-checks.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-17",
+    "priority": "P1",
+    "category": "assurance gap",
+    "title": "Portable SHA-256 API returns a successful noncryptographic digest",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_crypto.c",
+    "line": 60,
+    "impact": "With PSA credentials disabled, the SHA-256 API returns success after a 32-bit FNV-like placeholder. It feeds digest verification/model staging. A model can be marked verified using this placeholder; it is not SHA-256 or source authentication.",
+    "recommended_fix": "Confine mock crypto to explicitly test-only builds; otherwise fail closed without a real provider. Verify signed model manifests against a provisioned trust anchor.",
+    "evidence": "Source review. Target .config has CONFIG_MDP_PSA_CREDENTIALS not set. No cryptographic readiness claimed.",
+    "additional_evidence": [
+      "app/src/ai/mdp_ai_model_deploy.c",
+      "evidence/target_configuration_flags.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-18",
+    "priority": "P2",
+    "category": "confirmed defect",
+    "title": "HTTP framing/parser does not reliably handle valid TCP/JSON input",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_http_portal.c",
+    "line": 520,
+    "impact": "One recv is treated as the entire HTTP request; Content-Length and segmented bodies are not assembled. The substring parser does not fully decode JSON escapes or detect truncation/unterminated strings. Responses insert SSIDs and other strings without JSON escaping, so legal names with quotes/backslashes can break the API.",
+    "recommended_fix": "Use a bounded HTTP/JSON parser, assemble the declared body with size/time limits, reject malformed input, and escape all JSON string fields.",
+    "evidence": "Source review of handle_client, json_get_string, handle_get_config and handle_wifi_scan.",
+    "additional_evidence": [],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-19",
+    "priority": "P2",
+    "category": "confirmed defect",
+    "title": "Single blocking HTTP client can stall local configuration",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_http_portal.c",
+    "line": 628,
+    "impact": "The listener serves one client synchronously, with blocking recv/send and no socket timeout. Wi-Fi scan and association can block the handler for seconds. portal_stop only clears a flag and does not wake blocked accept/recv.",
+    "recommended_fix": "Add bounded I/O deadlines, cancellable listener shutdown and asynchronous jobs for scanning/joining; test slow/abandoned clients.",
+    "evidence": "Source review of thread loop, socket operations, scan and config-apply waits.",
+    "additional_evidence": [],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-20",
+    "priority": "P2",
+    "category": "integration gap",
+    "title": "Protocol and cellular success states are simulated",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\src\\services\\mdp_proto_client.c",
+    "line": 28,
+    "impact": "Protocol connect/publish return success without sending data. The cellular attach helper transitions directly to attached without modem operations. Passing the helper tests is not evidence of MQTT/HTTPS/CoAP or cellular connectivity.",
+    "recommended_fix": "Return unsupported without a real backend; implement transport-specific connection, TLS, delivery/ACK and timeout behavior before exposing connected status.",
+    "evidence": "Source review plus existing helper test scope.",
+    "additional_evidence": [
+      "app/src/services/mdp_cellular_modem.c"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-21",
+    "priority": "P2",
+    "category": "assurance gap",
+    "title": "Registered host tests omit sensor tests and many target paths",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\tests\\host\\CMakeLists.txt",
+    "line": 99,
+    "impact": "The 22 registered suites pass, but test_sensor_instances.c and test_sensor_discovery_adapter.c are not in CMake. They pass when compiled separately. Only 60 of 113 app C files are explicitly referenced by the host test CMake file; this is file inclusion, not line/function coverage. MinGW/Clang fails because the errno shim is injected only for MSVC.",
+    "recommended_fix": "Register the orphan suites, add the reproduced failure cases, fix host-toolchain portability and add target-path tests. Preserve assertions in test configurations.",
+    "evidence": "Fresh Debug MSVC 22/22; two orphan suites separately pass; MinGW fails EHOSTDOWN.",
+    "additional_evidence": [
+      "evidence/host-tests.xml",
+      "evidence/scan-summary.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-22",
+    "priority": "P2",
+    "category": "integration gap",
+    "title": "DevKit flash/header and Wi-Fi security configuration need MB01 reconciliation",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\boards\\esp32s3_devkitc_esp32s3_procpu.conf",
+    "line": 7,
+    "impact": "The reference board fragment deliberately disables WPA crypto and requests a 16 MB flash image header, while generated linker configuration reports 8 MB flash and the planned MB01 uses WROOM-1 N8R8. This default DevKit configuration is not a verified custom-board port or proof of WPA2 station capability.",
+    "recommended_fix": "Create an exact MB01 BSP, reconcile physical flash/PSRAM, linker/header/partitions and radio crypto; verify protected station association and memory margins on hardware.",
+    "evidence": "Source configuration and generated .config; no network association or physical flash test.",
+    "additional_evidence": [
+      "evidence/target_configuration_flags.json"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-23",
+    "priority": "P2",
+    "category": "assurance gap",
+    "title": "Default reference image has limited DRAM margin for planned additions",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app\\boards\\esp32s3_devkitc_esp32s3_procpu.conf",
+    "line": 26,
+    "impact": "The successful link allocates 347,888 of 399,108 DRAM bytes (87.17%) before the new OEM, TFT/touch, battery and complete runtime-product integrations. This includes static reservations and is not measured runtime heap/stack usage.",
+    "recommended_fix": "Set explicit per-feature memory/timing budgets, measure stack/heap high-water and choose bounded image feature sets. Do not assume all 78 drivers fit one ESP image.",
+    "evidence": "Fresh reference link memory report.",
+    "additional_evidence": [
+      "evidence/target-build.log"
+    ],
+    "status": "open; no source fix applied"
+  },
+  {
+    "id": "MDP-AUD19-24",
+    "priority": "P2",
+    "category": "assurance gap",
+    "title": "Release labels and broad completion claims are inconsistent",
+    "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\README.md",
+    "line": 3,
+    "impact": "Folder name is 3.10, README/main log 3.14, app VERSION 4.1.0. Release documents call software features done while documenting stubs/helpers and deferred hardware gates. Without an explicit claim boundary these labels can be mistaken for completed product compatibility.",
+    "recommended_fix": "Generate version banners from one build source and publish a scope-specific readiness record tied to source hashes, actual build/test evidence and per-product stage.",
+    "evidence": "Compared VERSION, README, main boot log and GAP_TO_4_0_0 release report.",
+    "additional_evidence": [],
+    "status": "open; no source fix applied"
+  }
+]

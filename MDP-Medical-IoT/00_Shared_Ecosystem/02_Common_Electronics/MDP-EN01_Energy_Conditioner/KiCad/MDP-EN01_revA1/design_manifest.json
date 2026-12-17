@@ -1,0 +1,544 @@
+{
+  "root_uuid": "dbec420c-d7b9-454e-ba46-c51b0d4a608a",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "AP63200WU-7 conditioning buck / near12V maximum",
+      "pins": [
+        [
+          "1",
+          "FB",
+          "input"
+        ],
+        [
+          "2",
+          "EN",
+          "input"
+        ],
+        [
+          "3",
+          "VIN",
+          "passive"
+        ],
+        [
+          "4",
+          "GND",
+          "power_in"
+        ],
+        [
+          "5",
+          "SW",
+          "output"
+        ],
+        [
+          "6",
+          "BST",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "FB",
+        "2": "EN_UVLO",
+        "3": "V_RAW",
+        "4": "GND",
+        "5": "SW",
+        "6": "BST"
+      },
+      "sch": [
+        180,
+        85
+      ],
+      "pcb": [
+        86.0,
+        75.0
+      ],
+      "fp": "TSOT26",
+      "id": "06308041-dc37-4472-b7b3-c5fdff432a6d"
+    },
+    {
+      "ref": "J1",
+      "val": "RAW POWER / PH4 B4B-PH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "V_RAW",
+          "passive"
+        ],
+        [
+          "4",
+          "V_RAW",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "V_RAW",
+        "4": "V_RAW"
+      },
+      "sch": [
+        70,
+        70
+      ],
+      "pcb": [
+        68.0,
+        67.0
+      ],
+      "fp": "PH4PWR",
+      "id": "774e4313-190b-4c98-b866-0d8bfbe6f238"
+    },
+    {
+      "ref": "J2",
+      "val": "CONDITIONED POWER / XH4 S4B-XH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "V_COND",
+          "passive"
+        ],
+        [
+          "4",
+          "V_COND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "V_COND",
+        "4": "V_COND"
+      },
+      "sch": [
+        300,
+        75
+      ],
+      "pcb": [
+        121.0,
+        68.0
+      ],
+      "fp": "XH4PWR",
+      "id": "17cb124c-9eb6-42cd-afa9-dd3617261344"
+    },
+    {
+      "ref": "L1",
+      "val": "10uH shielded Isat>=3.5A DCR<100m / MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SW",
+        "2": "V_COND"
+      },
+      "sch": [
+        260,
+        120
+      ],
+      "pcb": [
+        96.0,
+        75.0
+      ],
+      "fp": "L633",
+      "id": "b18ddd5b-5f81-4694-ac69-2d3797af05cd"
+    },
+    {
+      "ref": "C1",
+      "val": "10u25V X7R input / effective capacitance review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_RAW",
+        "2": "GND"
+      },
+      "sch": [
+        70,
+        145
+      ],
+      "pcb": [
+        80.0,
+        68.0
+      ],
+      "fp": "C1210",
+      "id": "f8214d64-5be9-4760-b7f9-90fee85f8e64"
+    },
+    {
+      "ref": "C2",
+      "val": "100n50V local input bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_RAW",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        145
+      ],
+      "pcb": [
+        85.0,
+        69.0
+      ],
+      "fp": "C_0805",
+      "id": "8a6f137b-a297-4280-881b-50f54946157d"
+    },
+    {
+      "ref": "C3",
+      "val": "100n16V bootstrap",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BST",
+        "2": "SW"
+      },
+      "sch": [
+        200,
+        145
+      ],
+      "pcb": [
+        86.0,
+        81.0
+      ],
+      "fp": "C_0805",
+      "id": "8f26163e-d425-4ce6-a896-42a57cf5d1ed"
+    },
+    {
+      "ref": "C4",
+      "val": "22u25V X7R output1 / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_COND",
+        "2": "GND"
+      },
+      "sch": [
+        260,
+        175
+      ],
+      "pcb": [
+        108.0,
+        69.0
+      ],
+      "fp": "C1210",
+      "id": "df1312dc-ac50-4f84-8cc0-f03860ecd79a"
+    },
+    {
+      "ref": "C5",
+      "val": "22u25V X7R output2 / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_COND",
+        "2": "GND"
+      },
+      "sch": [
+        320,
+        175
+      ],
+      "pcb": [
+        108.0,
+        81.0
+      ],
+      "fp": "C1210",
+      "id": "c2b1069b-1c7f-4c8c-b8ee-560a05b9df6e"
+    },
+    {
+      "ref": "R1",
+      "val": "249k1% feedback upper",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_COND",
+        "2": "FB"
+      },
+      "sch": [
+        260,
+        225
+      ],
+      "pcb": [
+        100.0,
+        90.0
+      ],
+      "fp": "R_0805",
+      "id": "2281812d-ca94-44ab-ad84-c21aa39c49fc"
+    },
+    {
+      "ref": "R2",
+      "val": "18k1% feedback lower",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "FB",
+        "2": "GND"
+      },
+      "sch": [
+        320,
+        225
+      ],
+      "pcb": [
+        108.0,
+        90.0
+      ],
+      "fp": "R_0805",
+      "id": "dc3c1472-6274-4ac0-9b0e-f02d34a27fd9"
+    },
+    {
+      "ref": "C6",
+      "val": "56p C0G feedforward",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_COND",
+        "2": "FB"
+      },
+      "sch": [
+        200,
+        225
+      ],
+      "pcb": [
+        100.0,
+        96.0
+      ],
+      "fp": "C_0805",
+      "id": "dc0c5af3-7d16-4e7f-be26-59978a12df2f"
+    },
+    {
+      "ref": "R3",
+      "val": "11.5k1% UVLO upper",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_RAW",
+        "2": "EN_UVLO"
+      },
+      "sch": [
+        70,
+        205
+      ],
+      "pcb": [
+        74.0,
+        85.0
+      ],
+      "fp": "R_0805",
+      "id": "65aad1b1-3c33-4eb8-bba5-d0975c4557eb"
+    },
+    {
+      "ref": "R4",
+      "val": "1.62k1% UVLO lower",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "EN_UVLO",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        205
+      ],
+      "pcb": [
+        80.0,
+        91.0
+      ],
+      "fp": "R_0805",
+      "id": "1642cdf2-05cc-48bc-b47a-e89ee0298c0a"
+    },
+    {
+      "ref": "R5",
+      "val": "4.7k indicator series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_COND",
+        "2": "LED_A"
+      },
+      "sch": [
+        70,
+        255
+      ],
+      "pcb": [
+        74.0,
+        100.0
+      ],
+      "fp": "R_0805",
+      "id": "bfd0e683-258e-4dd5-a925-1a3a5e070423"
+    },
+    {
+      "ref": "D1",
+      "val": "Green LED0805 / power present",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        130,
+        255
+      ],
+      "pcb": [
+        84.0,
+        100.0
+      ],
+      "fp": "LED_0805",
+      "id": "7cba0906-fac2-4a89-bd38-1c6d3d79630a"
+    }
+  ],
+  "nets": {
+    "BST": 1,
+    "EN_UVLO": 2,
+    "FB": 3,
+    "GND": 4,
+    "LED_A": 5,
+    "SW": 6,
+    "V_COND": 7,
+    "V_RAW": 8
+  },
+  "net_id_scope": "Logical intent IDs; actual PCB net IDs are in the native KiCad file."
+}

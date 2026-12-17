@@ -1,0 +1,16 @@
+{
+  "board": "MDP-P09-CAP01",
+  "revision": "revA0",
+  "parts": 16,
+  "nets": 18,
+  "assigned_connections": 56,
+  "pin_net_mismatches": [],
+  "through_hole_component_contacts": [],
+  "module_ground_thermal_vias_PCB_features": 0,
+  "routing_complete": true,
+  "layout_rule_findings": 0,
+  "schematic_parity_findings": 0,
+  "manual_design_review_complete": false,
+  "patient_ready": false,
+  "tool": "10.0.5"
+}

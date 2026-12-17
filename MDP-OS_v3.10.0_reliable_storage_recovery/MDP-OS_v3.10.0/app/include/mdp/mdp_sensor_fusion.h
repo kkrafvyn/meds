@@ -16,6 +16,8 @@ extern "C" {
 struct mdp_fusion_input {
     const struct mdp_measurement *measurements;
     size_t count;
+    /* Maximum acquisition-time span; zero requires simultaneous samples. */
+    uint32_t max_skew_ms;
 };
 
 struct mdp_fusion_result {

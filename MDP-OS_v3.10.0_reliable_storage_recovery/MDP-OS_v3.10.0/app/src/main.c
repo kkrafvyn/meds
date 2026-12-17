@@ -1,5 +1,14 @@
 #include <errno.h>
 #include <zephyr/kernel.h>
+#include <zephyr/app_version.h>
+#include <zephyr/devicetree.h>
+#if DT_HAS_ALIAS(mdp_alarm_visual) && DT_HAS_ALIAS(mdp_alarm_audible)
+#include <zephyr/drivers/gpio.h>
+#include "mdp/mdp_alarm_gpio.h"
+static struct mdp_alarm_gpio_outputs board_alarm;
+static const struct gpio_dt_spec alarm_visual=GPIO_DT_SPEC_GET(DT_ALIAS(mdp_alarm_visual),gpios);
+static const struct gpio_dt_spec alarm_audible=GPIO_DT_SPEC_GET(DT_ALIAS(mdp_alarm_audible),gpios);
+#endif
 #include <zephyr/logging/log.h>
 
 #include "mdp/mdp_ai.h"
@@ -34,6 +43,8 @@
 #include "mdp/mdp_wifi_ap.h"
 #include "mdp/mdp_device_wifi_config.h"
 #include "mdp/mdp_http_portal.h"
+#include "mdp/mdp_setup.h"
+#include "mdp/mdp_product_runtime.h"
 #include "mdp/mdp_inventory.h"
 #include "mdp/mdp_offline.h"
 #include "mdp/mdp_display.h"
@@ -71,7 +82,7 @@ int main(void)
     const struct mdp_device_profile *profile = mdp_profile_get();
     struct mdp_event event;
 
-    LOG_INF("MDP-OS v3.14.0 Wi-Fi provisioning and board-security hooks booting");
+    LOG_INF("MDP-OS %s engineering platform booting", APP_VERSION_STRING);
     LOG_INF("Product: %s (%s)", profile->product_name, profile->product_id);
     LOG_INF("Profile version: %s", profile->profile_version);
     LOG_INF("Capabilities: 0x%08x", profile->capabilities);
@@ -134,6 +145,11 @@ int main(void)
     }
 #endif
 
+#if defined(CONFIG_MDP_MB01)
+    /* Pin/memory identity is explicit. Measured resource and protection evidence
+     * is still false; this binding cannot enable catalogue products. */
+    (void)mdp_product_bind_hardware("MDP-MB01-revA1",0U,false,false);
+#endif
     (void)mdp_time_init();
 #ifdef CONFIG_MDP_NVS_BACKEND
     const int nvs_rc = mdp_zephyr_nvs_init();
@@ -180,8 +196,15 @@ int main(void)
                             runtime_cfg.selected_product_id);
                 }
             }
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+            if (runtime_cfg.selected_product_id[0] != '\0') {
+                (void)mdp_product_restore_selection(runtime_cfg.selected_product_id);
+                profile = mdp_profile_get();
+            }
+#else
             (void)mdp_work_role_set(role);
             (void)mdp_work_role_apply();
+#endif
             LOG_INF("Work role: %s (configured=%d)",
                     mdp_work_role_label(role),
                     mdp_work_role_is_configured() ? 1 : 0);
@@ -244,7 +267,12 @@ int main(void)
                 power_report.flags, power_report.last_error);
     }
 
+#if DT_HAS_ALIAS(mdp_alarm_visual) && DT_HAS_ALIAS(mdp_alarm_audible)
+    const int alarm_gpio_rc=mdp_alarm_gpio_init(&board_alarm,&alarm_visual,&alarm_audible);
+    (void)mdp_alarm_init(alarm_gpio_rc==0?mdp_alarm_gpio_get_ops():NULL,alarm_gpio_rc==0?&board_alarm:NULL);
+#else
     (void)mdp_alarm_init(NULL, NULL);
+#endif
     if (!mdp_alarm_outputs_ready()) {
         LOG_WRN("Alarm output hardware is not registered; alarm output is unavailable");
         if (profile->requires_audible_alarm || profile->requires_visual_alarm)
@@ -315,28 +343,10 @@ int main(void)
     (void)mdp_device_wifi_config_init();
     (void)mdp_offline_init();
     (void)mdp_inventory_init();
-    {
-        const int ap_rc = mdp_wifi_ap_start();
-        if (ap_rc == 0) {
-            char ap_ssid[33];
-            if (mdp_wifi_ap_ssid_get(ap_ssid, sizeof(ap_ssid)) == 0) {
-                LOG_INF("SoftAP active SSID=%s IP=192.168.4.1", ap_ssid);
-            }
-        } else {
-            LOG_INF("SoftAP not started: %d", ap_rc);
-        }
-        if (!mdp_device_wifi_config_is_first_boot()) {
-            const int sta_rc = mdp_device_wifi_config_connect_stored();
-            if (sta_rc != 0) {
-                LOG_WRN("Stored STA connect deferred/failed: %d", sta_rc);
-            }
-        }
-        const int portal_rc = mdp_http_portal_start();
-        if (portal_rc == 0) {
-            LOG_INF("HTTP portal listening (config/devices/gpio/live)");
-        } else {
-            LOG_INF("HTTP portal not started: %d", portal_rc);
-        }
+    /* Setup is opened only by a local UI/physical service action. */
+    if (!mdp_device_wifi_config_is_first_boot()) {
+        const int sta_rc = mdp_device_wifi_config_connect_stored();
+        if (sta_rc != 0) LOG_WRN("Stored station association unavailable: %d", sta_rc);
     }
 
     /* Wi-Fi association is separate from authenticated application transport. */
@@ -371,6 +381,7 @@ int main(void)
         LOG_ERR("Product profile safety gate: hardware watchdog is not bound");
         (void)mdp_health_set_safety_ready(false);
     }
+    (void)mdp_product_set_runtime_health(mdp_alarm_outputs_ready(),mdp_watchdog_zephyr_ready());
     (void)mdp_health_run_post();
     LOG_INF("POST result=%d wifi_provision=%d ble_policy_encrypted=%d",
             (int)mdp_health_post_result(),
@@ -386,6 +397,10 @@ int main(void)
         } else {
             LOG_INF("MDP-OS alive; profile=%s", profile->product_id);
         }
+        profile = mdp_profile_get();
+        (void)mdp_bmon_poll();
+        (void)mdp_product_engineering_ready();
+        (void)mdp_setup_runtime_poll();
         const int heartbeat_rc = mdp_safety_runtime_application_heartbeat();
         if (heartbeat_rc != 0) {
             LOG_ERR("Application safety heartbeat failed: %d", heartbeat_rc);

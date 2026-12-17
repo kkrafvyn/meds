@@ -11,6 +11,7 @@
 
 static struct mdp_runtime_config persisted;
 static bool persisted_present;
+static bool fail_save;
 static enum mdp_ui_product_layout last_layout = MDP_UI_LAYOUT_ENGINEERING;
 
 static int test_load(void *ctx, struct mdp_runtime_config *cfg)
@@ -26,6 +27,7 @@ static int test_load(void *ctx, struct mdp_runtime_config *cfg)
 static int test_save(void *ctx, const struct mdp_runtime_config *cfg)
 {
     (void)ctx;
+    if (fail_save) return -EIO;
     persisted = *cfg;
     persisted_present = true;
     return 0;
@@ -98,6 +100,13 @@ static void test_ui_configure_product(void)
     assert(cfg.work_role == (uint32_t)MDP_USE_CLASS_PATIENT_MONITOR);
     assert(cfg.schema_version == MDP_CONFIG_SCHEMA_VERSION);
 
+    fail_save = true;
+    assert(mdp_ui_configure_product("MDP-E02") == -EIO);
+    assert(mdp_work_role_get(&role) == 0);
+    assert(role == MDP_USE_CLASS_PATIENT_MONITOR);
+    assert(mdp_config_get(&cfg) == 0);
+    assert(strcmp(cfg.selected_product_id, "MDP-P01") == 0);
+    fail_save = false;
     assert(mdp_ui_configure_product("MDP-E02") == 0);
     assert(mdp_config_get(&cfg) == 0);
     assert(strcmp(cfg.selected_product_id, "MDP-E02") == 0);

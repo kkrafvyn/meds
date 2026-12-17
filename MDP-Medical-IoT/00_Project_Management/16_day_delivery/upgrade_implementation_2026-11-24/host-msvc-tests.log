@@ -1,0 +1,63 @@
+Test project C:/Users/ponk3/Documents/Codex/2026-11-08/referenced-chatgpt-conversation-this-is-an-2/work/audit-host-msvc-2026-11-19
+      Start  1: sensor_manager
+ 1/29 Test  #1: sensor_manager .....................   Passed    0.05 sec
+      Start  2: waveform_stream
+ 2/29 Test  #2: waveform_stream ....................   Passed    0.05 sec
+      Start  3: board_status
+ 3/29 Test  #3: board_status .......................   Passed    0.03 sec
+      Start  4: generic_board_probe_stubbed
+ 4/29 Test  #4: generic_board_probe_stubbed ........   Passed    0.04 sec
+      Start  5: zephyr_sensor_adapter
+ 5/29 Test  #5: zephyr_sensor_adapter ..............   Passed    0.08 sec
+      Start  6: max30102_registration
+ 6/29 Test  #6: max30102_registration ..............   Passed    0.04 sec
+      Start  7: dsp_primitives
+ 7/29 Test  #7: dsp_primitives .....................   Passed    0.03 sec
+      Start  8: core_services
+ 8/29 Test  #8: core_services ......................   Passed    0.03 sec
+      Start  9: alarm_safety
+ 9/29 Test  #9: alarm_safety .......................   Passed    0.03 sec
+      Start 10: ai_framework
+10/29 Test #10: ai_framework .......................   Passed    0.03 sec
+      Start 11: connectivity_outbox
+11/29 Test #11: connectivity_outbox ................   Passed    0.03 sec
+      Start 12: security_assessment
+12/29 Test #12: security_assessment ................   Passed    0.03 sec
+      Start 13: phase1_security_gate
+13/29 Test #13: phase1_security_gate ...............   Passed    0.05 sec
+      Start 14: readiness_scaffolding
+14/29 Test #14: readiness_scaffolding ..............   Passed    0.07 sec
+      Start 15: connectivity_security_ext
+15/29 Test #15: connectivity_security_ext ..........   Passed    0.06 sec
+      Start 16: alarm_supervisor
+16/29 Test #16: alarm_supervisor ...................   Passed    0.05 sec
+      Start 17: calibration_persistence_contract
+17/29 Test #17: calibration_persistence_contract ...   Passed    0.07 sec
+      Start 18: meddata_actuator_security_lab
+18/29 Test #18: meddata_actuator_security_lab ......   Passed    0.08 sec
+      Start 19: platform_api_closures
+19/29 Test #19: platform_api_closures ..............   Passed    0.15 sec
+      Start 20: v41_software_band
+20/29 Test #20: v41_software_band ..................   Passed    0.05 sec
+      Start 21: work_role_ui_config
+21/29 Test #21: work_role_ui_config ................   Passed    0.05 sec
+      Start 22: product_register
+22/29 Test #22: product_register ...................   Passed    0.08 sec
+      Start 23: sensor_instances
+23/29 Test #23: sensor_instances ...................   Passed    0.05 sec
+      Start 24: sensor_discovery_adapter
+24/29 Test #24: sensor_discovery_adapter ...........   Passed    0.04 sec
+      Start 25: recovery_regressions
+25/29 Test #25: recovery_regressions ...............   Passed    0.12 sec
+      Start 26: local_setup
+26/29 Test #26: local_setup ........................   Passed    0.10 sec
+      Start 27: product_runtime
+27/29 Test #27: product_runtime ....................   Passed    0.13 sec
+      Start 28: product_contracts_schema
+28/29 Test #28: product_contracts_schema ...........   Passed    0.28 sec
+      Start 29: library_catalogue
+29/29 Test #29: library_catalogue ..................   Passed    0.39 sec
+
+100% tests passed out of 29
+
+Total Test time (real) =   2.63 sec

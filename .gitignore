@@ -35,3 +35,7 @@ Thumbs.db
 
 builds/
 
+
+# Non-secret credential implementation belongs in the source baseline.
+!**/app/src/services/mdp_wifi_credentials_store.c
+!**/app/include/mdp/mdp_wifi_credentials_store.h

@@ -1,0 +1,11 @@
+Adapter pin J2,Net,OEM JP100 pin,Role
+1,GND,1,system ground
+2,GND,2,system ground
+3,CAP_TX_RS232,4,OEM output to host receiver
+4,CAP_RX_RS232,6,Host driver to OEM input
+5,CAP_RESET_N,12,open-drain reset assertion
+6,+5V_CAP,13,pump/valve5V
+7,+5V_CAP,14,pump/valve5V
+8,+5V_CAP,15,electronics5V
+9,+5V_CAP,16,electronics5V
+10,NC,,unused

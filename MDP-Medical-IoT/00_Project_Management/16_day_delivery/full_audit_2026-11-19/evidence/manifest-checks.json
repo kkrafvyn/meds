@@ -1,0 +1,82 @@
+[
+  {
+    "board": "MDP-MB01",
+    "parts": 18,
+    "assigned_contacts": 88,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 12
+  },
+  {
+    "board": "MDP-PWR01",
+    "parts": 19,
+    "assigned_contacts": 54,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-MEA01",
+    "parts": 14,
+    "assigned_contacts": 47,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-UI01",
+    "parts": 10,
+    "assigned_contacts": 42,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-ALM01",
+    "parts": 12,
+    "assigned_contacts": 27,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-BAT01",
+    "parts": 20,
+    "assigned_contacts": 57,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-EN01",
+    "parts": 16,
+    "assigned_contacts": 40,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-BMON01",
+    "parts": 18,
+    "assigned_contacts": 58,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-P05-NIB01",
+    "parts": 12,
+    "assigned_contacts": 41,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  },
+  {
+    "board": "MDP-P09-CAP01",
+    "parts": 16,
+    "assigned_contacts": 56,
+    "pin_net_mismatches": [],
+    "non_smd_component_contacts": [],
+    "module_ground_thermal_features": 0
+  }
+]

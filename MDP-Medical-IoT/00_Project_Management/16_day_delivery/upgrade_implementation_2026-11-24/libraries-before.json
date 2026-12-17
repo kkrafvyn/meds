@@ -1,0 +1,178 @@
+{
+  "coverage": {
+    "products": 78,
+    "packages": 43,
+    "external_projects": 13
+  },
+  "enabled_features_changed": false,
+  "flashed": false,
+  "workspace": "C:\\Users\\ponk3\\mdp-zephyr",
+  "repositories": [
+    {
+      "name": "zephyr",
+      "path": "zephyr",
+      "revision": "41d10b59730406bbab4ca9f1fbbe9e96aafb4966",
+      "url": "https://github.com/zephyrproject-rtos/zephyr",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "41d10b59730406bbab4ca9f1fbbe9e96aafb4966",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "hal_espressif",
+      "path": "modules/hal/espressif",
+      "revision": "cc81db00233af6020f2fea9fbb0d0098fb3d0d86",
+      "url": "https://github.com/zephyrproject-rtos/hal_espressif",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "cc81db00233af6020f2fea9fbb0d0098fb3d0d86",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "mbedtls",
+      "path": "modules/crypto/mbedtls",
+      "revision": "c43f34b93797e81fd0257c30004dcd0ae332ae51",
+      "url": "https://github.com/zephyrproject-rtos/mbedtls",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "c43f34b93797e81fd0257c30004dcd0ae332ae51",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tf-psa-crypto",
+      "path": "modules/crypto/tf-psa-crypto",
+      "revision": "765af96a20a2b408474dcd950372ba9af4d26b62",
+      "url": "https://github.com/zephyrproject-rtos/tf-psa-crypto",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "765af96a20a2b408474dcd950372ba9af4d26b62",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tf-psa-crypto-drivers",
+      "path": "modules/crypto/tf-psa-crypto-drivers",
+      "revision": "edb74a92e602cd21a218836aff41a0600229978c",
+      "url": "https://github.com/zephyrproject-rtos/tf-psa-crypto-drivers",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "edb74a92e602cd21a218836aff41a0600229978c",
+      "license_files": [
+        "license.rst"
+      ]
+    },
+    {
+      "name": "lvgl",
+      "path": "modules/lib/gui/lvgl",
+      "revision": "c9ffd4692de246eb911c7ba49b78a331b2c63c74",
+      "url": "https://github.com/zephyrproject-rtos/lvgl",
+      "installed": false,
+      "matches_lock": false,
+      "tracked_changes": false
+    },
+    {
+      "name": "littlefs",
+      "path": "modules/fs/littlefs",
+      "revision": "e9a8638fc228e43a3156ed3ac602229af3e3c1d5",
+      "url": "https://github.com/zephyrproject-rtos/littlefs",
+      "installed": false,
+      "matches_lock": false,
+      "tracked_changes": false
+    },
+    {
+      "name": "mcuboot",
+      "path": "bootloader/mcuboot",
+      "revision": "725d63c9d5bc1bb572d802e7a768daf504186daf",
+      "url": "https://github.com/zephyrproject-rtos/mcuboot",
+      "installed": false,
+      "matches_lock": false,
+      "tracked_changes": false
+    },
+    {
+      "name": "zcbor",
+      "path": "modules/lib/zcbor",
+      "revision": "9164bd18dcd88ff9d9ef98279501fc1093571017",
+      "url": "https://github.com/zephyrproject-rtos/zcbor",
+      "installed": false,
+      "matches_lock": false,
+      "tracked_changes": false
+    },
+    {
+      "name": "cmsis",
+      "path": "modules/hal/cmsis",
+      "revision": "512cc7e895e8491696b61f7ba8066b4a182569b8",
+      "url": "https://github.com/zephyrproject-rtos/cmsis",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "512cc7e895e8491696b61f7ba8066b4a182569b8",
+      "license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "cmsis_6",
+      "path": "modules/hal/cmsis_6",
+      "revision": "1c1840af7a7e757d6e2fec3ddb0e5ce0dfcc93c8",
+      "url": "https://github.com/zephyrproject-rtos/CMSIS_6",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "1c1840af7a7e757d6e2fec3ddb0e5ce0dfcc93c8",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "cmsis-dsp",
+      "path": "modules/lib/cmsis-dsp",
+      "revision": "45d23287f5b41be49612281a5e7c802c6a415388",
+      "url": "https://github.com/zephyrproject-rtos/cmsis-dsp",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "45d23287f5b41be49612281a5e7c802c6a415388",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "cmsis-nn",
+      "path": "modules/lib/cmsis-nn",
+      "revision": "73591f72850bfebe95c6f30f6e75a773abb711cd",
+      "url": "https://github.com/zephyrproject-rtos/cmsis-nn",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "73591f72850bfebe95c6f30f6e75a773abb711cd",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "hostap",
+      "path": "modules/lib/hostap",
+      "revision": "33921a8a77c56bddfe196a11935009cededc3bb3",
+      "url": "https://github.com/zephyrproject-rtos/hostap",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "33921a8a77c56bddfe196a11935009cededc3bb3",
+      "license_files": [
+        "COPYING"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "root_uuid": "f383596b-f5a4-440f-985d-91b716628c09",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "INA219BIDR SOIC8 rail current and bus-voltage monitor",
+      "pins": [
+        [
+          "1",
+          "A1",
+          "passive"
+        ],
+        [
+          "2",
+          "A0",
+          "passive"
+        ],
+        [
+          "3",
+          "SDA",
+          "passive"
+        ],
+        [
+          "4",
+          "SCL",
+          "passive"
+        ],
+        [
+          "5",
+          "VS",
+          "power_in"
+        ],
+        [
+          "6",
+          "GND",
+          "power_in"
+        ],
+        [
+          "7",
+          "IN-",
+          "passive"
+        ],
+        [
+          "8",
+          "IN+",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "I2C_SDA",
+        "4": "I2C_SCL",
+        "5": "+3V3",
+        "6": "GND",
+        "7": "SENSE_N",
+        "8": "SENSE_P"
+      },
+      "sch": [
+        180,
+        80
+      ],
+      "pcb": [
+        88.0,
+        78.0
+      ],
+      "fp": "SOIC8",
+      "id": "96d91c12-ae32-4a8d-ad30-2b8fa8bcddcc"
+    },
+    {
+      "ref": "U2",
+      "val": "PCA9540BD,118 / separate two PMM SMBus addresses",
+      "pins": [
+        [
+          "1",
+          "SCL",
+          "passive"
+        ],
+        [
+          "2",
+          "SDA",
+          "passive"
+        ],
+        [
+          "3",
+          "VDD",
+          "power_in"
+        ],
+        [
+          "4",
+          "SD0",
+          "passive"
+        ],
+        [
+          "5",
+          "SC0",
+          "passive"
+        ],
+        [
+          "6",
+          "VSS",
+          "power_in"
+        ],
+        [
+          "7",
+          "SD1",
+          "passive"
+        ],
+        [
+          "8",
+          "SC1",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "I2C_SCL",
+        "2": "I2C_SDA",
+        "3": "+3V3",
+        "4": "PMM1_SDA",
+        "5": "PMM1_SCL",
+        "6": "GND",
+        "7": "PMM2_SDA",
+        "8": "PMM2_SCL"
+      },
+      "sch": [
+        285,
+        80
+      ],
+      "pcb": [
+        108.0,
+        78.0
+      ],
+      "fp": "SOIC8",
+      "id": "ebc96e93-b0fc-4269-9292-c83983c307e8"
+    },
+    {
+      "ref": "J1",
+      "val": "MAIN BATTERY TELEMETRY / IF-BAT v0.1",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "power_out"
+        ],
+        [
+          "3",
+          "I2C_SDA",
+          "passive"
+        ],
+        [
+          "4",
+          "I2C_SCL",
+          "passive"
+        ],
+        [
+          "5",
+          "ENERGY_SRC1",
+          "passive"
+        ],
+        [
+          "6",
+          "NC",
+          "passive"
+        ],
+        [
+          "7",
+          "NC",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "I2C_SDA",
+        "4": "I2C_SCL",
+        "5": "ENERGY_SRC1"
+      },
+      "sch": [
+        70,
+        70
+      ],
+      "pcb": [
+        70.0,
+        65.0
+      ],
+      "fp": "GH7",
+      "id": "2e0557b1-328f-4b9c-ac99-19cf8adb7095"
+    },
+    {
+      "ref": "J2",
+      "val": "PMM1 SMBus / custom harness",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "PMM1_SDA",
+          "passive"
+        ],
+        [
+          "3",
+          "PMM1_SCL",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "PMM1_SDA",
+        "3": "PMM1_SCL"
+      },
+      "sch": [
+        70,
+        135
+      ],
+      "pcb": [
+        70.0,
+        85.0
+      ],
+      "fp": "GH3",
+      "id": "40033292-cd69-48c9-bb8e-4029c08c1873"
+    },
+    {
+      "ref": "J3",
+      "val": "PMM2 SMBus / custom harness",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "PMM2_SDA",
+          "passive"
+        ],
+        [
+          "3",
+          "PMM2_SCL",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "PMM2_SDA",
+        "3": "PMM2_SCL"
+      },
+      "sch": [
+        70,
+        195
+      ],
+      "pcb": [
+        70.0,
+        104.0
+      ],
+      "fp": "GH3",
+      "id": "2a524f5e-4de3-482a-876a-91ace64e819d"
+    },
+    {
+      "ref": "J4",
+      "val": "BAT01 SOURCE STATUS",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "passive"
+        ],
+        [
+          "3",
+          "ENERGY_SRC1",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "ENERGY_SRC1"
+      },
+      "sch": [
+        180,
+        150
+      ],
+      "pcb": [
+        108.0,
+        104.0
+      ],
+      "fp": "GH3",
+      "id": "851bd634-4292-454c-aed4-750f13e36fde"
+    },
+    {
+      "ref": "J5",
+      "val": "CONDITIONED POWER / XH4 S4B-XH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "V_COND",
+          "passive"
+        ],
+        [
+          "4",
+          "V_COND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "V_COND",
+        "4": "V_COND"
+      },
+      "sch": [
+        285,
+        155
+      ],
+      "pcb": [
+        115.0,
+        65.0
+      ],
+      "fp": "XH4PWR",
+      "id": "0b3614e1-e3ea-4528-ac2c-43ee140c3ed5"
+    },
+    {
+      "ref": "J6",
+      "val": "CONDITIONED POWER / XH4 S4B-XH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "VIN_RAIL",
+          "passive"
+        ],
+        [
+          "4",
+          "VIN_RAIL",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "VIN_RAIL",
+        "4": "VIN_RAIL"
+      },
+      "sch": [
+        285,
+        215
+      ],
+      "pcb": [
+        91.0,
+        104.0
+      ],
+      "fp": "XH4PWR",
+      "id": "f34dcf27-58cf-4b4b-94f5-7d69a2ec2d65"
+    },
+    {
+      "ref": "RSH1",
+      "val": "0.05ohm1%1W shunt / Kelvin route / exact MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_COND",
+        "2": "VIN_RAIL"
+      },
+      "sch": [
+        180,
+        215
+      ],
+      "pcb": [
+        89.0,
+        65.0
+      ],
+      "fp": "R2512",
+      "id": "9b9715c1-9f12-421a-bf79-a1c812ee07e2"
+    },
+    {
+      "ref": "R1",
+      "val": "10ohm sense series+",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "V_COND",
+        "2": "SENSE_P"
+      },
+      "sch": [
+        130,
+        255
+      ],
+      "pcb": [
+        82.0,
+        72.0
+      ],
+      "fp": "R_0805",
+      "id": "c3123788-97e4-4cfd-9eae-80d62506c3c3"
+    },
+    {
+      "ref": "R2",
+      "val": "10ohm sense series-",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_RAIL",
+        "2": "SENSE_N"
+      },
+      "sch": [
+        180,
+        255
+      ],
+      "pcb": [
+        93.0,
+        72.0
+      ],
+      "fp": "R_0805",
+      "id": "6a22a449-ca5c-46f8-8b77-ff1b4fa29f8f"
+    },
+    {
+      "ref": "C1",
+      "val": "100n25V differential filter",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SENSE_P",
+        "2": "SENSE_N"
+      },
+      "sch": [
+        230,
+        255
+      ],
+      "pcb": [
+        88.0,
+        71.0
+      ],
+      "fp": "C_0805",
+      "id": "42a79791-0d9f-4cec-89f4-f58b862ec03f"
+    },
+    {
+      "ref": "C2",
+      "val": "100n10V U1 bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        285,
+        255
+      ],
+      "pcb": [
+        88.0,
+        87.0
+      ],
+      "fp": "C_0805",
+      "id": "4bec0765-1150-47e2-969c-6df4b2ebdea9"
+    },
+    {
+      "ref": "C3",
+      "val": "100n10V U2 bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        340,
+        255
+      ],
+      "pcb": [
+        108.0,
+        87.0
+      ],
+      "fp": "C_0805",
+      "id": "68bc949d-b12f-4612-8b8d-b6c1b0277f05"
+    },
+    {
+      "ref": "R3",
+      "val": "10k PMM1 SDA pullup / verify module loading",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "PMM1_SDA"
+      },
+      "sch": [
+        340,
+        60
+      ],
+      "pcb": [
+        120.0,
+        73.0
+      ],
+      "fp": "R_0805",
+      "id": "15333eac-2a8b-4369-95cf-8bae028fc0ce"
+    },
+    {
+      "ref": "R4",
+      "val": "10k PMM1 SCL pullup / verify module loading",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "PMM1_SCL"
+      },
+      "sch": [
+        340,
+        110
+      ],
+      "pcb": [
+        120.0,
+        80.0
+      ],
+      "fp": "R_0805",
+      "id": "34024d2a-b0e2-4a4e-87fe-b33ec9720557"
+    },
+    {
+      "ref": "R5",
+      "val": "10k PMM2 SDA pullup / verify module loading",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "PMM2_SDA"
+      },
+      "sch": [
+        340,
+        165
+      ],
+      "pcb": [
+        120.0,
+        93.0
+      ],
+      "fp": "R_0805",
+      "id": "b91b9209-1c0f-450f-a393-e16443f01e24"
+    },
+    {
+      "ref": "R6",
+      "val": "10k PMM2 SCL pullup / verify module loading",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "PMM2_SCL"
+      },
+      "sch": [
+        340,
+        215
+      ],
+      "pcb": [
+        120.0,
+        100.0
+      ],
+      "fp": "R_0805",
+      "id": "533e530c-7184-4721-8638-718d8d3b5487"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "ENERGY_SRC1": 2,
+    "GND": 3,
+    "I2C_SCL": 4,
+    "I2C_SDA": 5,
+    "PMM1_SCL": 6,
+    "PMM1_SDA": 7,
+    "PMM2_SCL": 8,
+    "PMM2_SDA": 9,
+    "SENSE_N": 10,
+    "SENSE_P": 11,
+    "VIN_RAIL": 12,
+    "V_COND": 13
+  },
+  "net_id_scope": "Logical intent IDs; actual PCB net IDs are in the native KiCad file."
+}

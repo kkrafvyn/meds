@@ -55,20 +55,8 @@ int mdp_crypto_sha256(const uint8_t *data, size_t length, uint8_t out[MDP_CRYPTO
     }
     return 0;
 #else
-    /* Host/portable fallback: non-cryptographic placeholder digest for structure tests.
-     * Production builds must enable PSA. */
-    uint32_t acc = 0x811C9DC5U;
-    for (size_t i = 0U; i < length; ++i) {
-        acc ^= data[i];
-        acc *= 16777619U;
-    }
     memset(out, 0, MDP_CRYPTO_SHA256_BYTES);
-    out[0] = (uint8_t)(acc & 0xffU);
-    out[1] = (uint8_t)((acc >> 8) & 0xffU);
-    out[2] = (uint8_t)((acc >> 16) & 0xffU);
-    out[3] = (uint8_t)((acc >> 24) & 0xffU);
-    out[31] = 0xA5U;
-    return 0;
+    return -ENOTSUP;
 #endif
 }
 

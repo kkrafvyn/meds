@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-19",
+  "inputs": {
+    "MDP-P09-CAP01.kicad_pcb": "e6c6b3f72a8262d73cc8149005bdaf0a78a731f56b0eeb36a619b1f4bd9cc990",
+    "MDP-P09-CAP01.kicad_sch": "ecb8a7835a0f15e4cc2425676281d184059ea9cd1f5dff001c5677d4d8b1a104",
+    "MDP-P09-CAP01.kicad_pro": "a573346c906dca902f78edda50a9259263db492a36c4299b2f6a74bb285fb2d3"
+  },
+  "scope": "Native CAD-rule check inputs; not circuit verification"
+}

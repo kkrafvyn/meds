@@ -11,6 +11,14 @@ set(ZEPHYR_STUBS "${CMAKE_CURRENT_SOURCE_DIR}")
 
 if(MSVC)
     add_compile_options(/FI"${CMAKE_CURRENT_SOURCE_DIR}/msvc_errno.h")
+else()
+    add_compile_options(-include "${CMAKE_CURRENT_SOURCE_DIR}/msvc_errno.h")
+endif()
+# Assertions in these C harnesses execute the operations being tested.
+if(MSVC)
+    add_compile_options(/UNDEBUG)
+else()
+    add_compile_options(-UNDEBUG)
 endif()
 
 add_executable(mdp_sensor_manager_test
@@ -274,3 +282,48 @@ if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
     target_compile_options(mdp_product_register_test PRIVATE -Wall -Wextra -Werror)
 endif()
 add_test(NAME product_register COMMAND mdp_product_register_test)
+
+foreach(sensor_suite IN ITEMS sensor_instances sensor_discovery_adapter)
+    if(sensor_suite STREQUAL "sensor_instances")
+        set(adapter_source "${MDP_ROOT}/app/src/sensors/mdp_sensor.c")
+    else()
+        set(adapter_source "${MDP_ROOT}/app/src/sensors/mdp_sensor_discovery.c")
+    endif()
+    add_executable(mdp_${sensor_suite}_test "${CMAKE_CURRENT_SOURCE_DIR}/test_${sensor_suite}.c" "${adapter_source}")
+    target_include_directories(mdp_${sensor_suite}_test PRIVATE "${ZEPHYR_STUBS}" "${MDP_INCLUDE}")
+    target_compile_definitions(mdp_${sensor_suite}_test PRIVATE CONFIG_MDP_SENSOR_MAX_PROBES=32)
+    add_test(NAME ${sensor_suite} COMMAND mdp_${sensor_suite}_test)
+endforeach()
+
+add_executable(mdp_recovery_regressions_test
+    "${MDP_ROOT}/app/src/services/mdp_safe_state.c"
+    "${MDP_ROOT}/app/src/services/mdp_actuator_guard.c"
+    "${MDP_ROOT}/app/src/services/mdp_sensor_plausibility.c"
+    "${MDP_ROOT}/app/src/acquisition/mdp_sensor_fusion.c"
+    "${MDP_ROOT}/app/src/core/mdp_measurement.c"
+    "${MDP_ROOT}/app/src/services/mdp_offline.c"
+    "${MDP_ROOT}/app/src/services/mdp_meddata.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/test_recovery_regressions.c")
+target_include_directories(mdp_recovery_regressions_test PRIVATE "${ZEPHYR_STUBS}" "${MDP_INCLUDE}")
+target_compile_definitions(mdp_recovery_regressions_test PRIVATE MDP_TEST_CLOCK=1)
+add_test(NAME recovery_regressions COMMAND mdp_recovery_regressions_test)
+
+add_executable(mdp_local_setup_test
+    "${MDP_ROOT}/app/src/services/mdp_setup.c"
+    "${MDP_ROOT}/app/src/services/mdp_portal_codec.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/test_local_setup.c")
+target_include_directories(mdp_local_setup_test PRIVATE "${ZEPHYR_STUBS}" "${MDP_INCLUDE}")
+target_compile_definitions(mdp_local_setup_test PRIVATE MDP_TEST_CLOCK=1)
+add_test(NAME local_setup COMMAND mdp_local_setup_test)
+
+add_executable(mdp_product_runtime_test
+    "${MDP_ROOT}/app/src/core/mdp_product_runtime.c"
+    "${MDP_ROOT}/app/src/services/mdp_config.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/test_product_runtime.c")
+target_include_directories(mdp_product_runtime_test PRIVATE "${ZEPHYR_STUBS}" "${MDP_INCLUDE}")
+target_compile_definitions(mdp_product_runtime_test PRIVATE MDP_TEST_CLOCK=1 MDP_TEST_PRODUCTS=1)
+add_test(NAME product_runtime COMMAND mdp_product_runtime_test)
+
+find_package(Python3 COMPONENTS Interpreter REQUIRED)
+add_test(NAME product_contracts_schema COMMAND "${Python3_EXECUTABLE}" "${MDP_ROOT}/scripts/generate_product_contracts.py" --check)
+add_test(NAME library_catalogue COMMAND "${Python3_EXECUTABLE}" "${MDP_ROOT}/scripts/libraries.py" validate)

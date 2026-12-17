@@ -5,6 +5,7 @@
 #include <zephyr/shell/shell.h>
 
 #include "mdp/mdp_sensor_discovery.h"
+#include "mdp/mdp_setup.h"
 
 static int cmd_sensor_scan(const struct shell *sh, size_t argc, char **argv)
 {
@@ -40,7 +41,23 @@ SHELL_STATIC_SUBCMD_SET_CREATE(mdp_sensor_subcmds,
     SHELL_SUBCMD_SET_END
 );
 
+/* Local serial service console only. Credentials are intentionally presented
+ * to this physically attached operator, never to the general log or HTTP API. */
+static int cmd_setup_open(const struct shell *sh, size_t argc, char **argv)
+{
+    ARG_UNUSED(argc); ARG_UNUSED(argv);
+    int rc = mdp_setup_open(true, 300U);
+    if (rc != 0) return rc;
+    struct mdp_setup_secrets secrets;
+    if (mdp_setup_get_local_secrets(&secrets) != 0) return -EACCES;
+    shell_print(sh, "Local setup expires in 300 seconds. AP password: %s", secrets.ap_password);
+    shell_print(sh, "Browser authorization code: %s", secrets.bearer);
+    volatile uint8_t *p = (volatile uint8_t *)&secrets;
+    for (size_t i = 0; i < sizeof(secrets); ++i) p[i] = 0;
+    return mdp_setup_runtime_poll();
+}
 SHELL_STATIC_SUBCMD_SET_CREATE(mdp_subcmds,
+    SHELL_CMD(setup_open, NULL, "Open a five-minute local setup session", cmd_setup_open),
     SHELL_CMD(sensor, &mdp_sensor_subcmds, "Sensor discovery and diagnostics", NULL),
     SHELL_SUBCMD_SET_END
 );

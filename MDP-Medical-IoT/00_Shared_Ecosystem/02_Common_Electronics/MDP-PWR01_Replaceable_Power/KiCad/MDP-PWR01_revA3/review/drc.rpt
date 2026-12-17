@@ -1,0 +1,34 @@
+** Drc report for MDP-PWR01.kicad_pcb **
+** Created on 2026-11-09T17:49:15 **
+** Report includes: Errors, Warnings **
+
+** Found 4 DRC violations **
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(94.0000 mm, 61.0000 mm): Reference field of U1
+    @(95.0500 mm, 60.0000 mm): Pad 1 [BST] of C3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(94.0000 mm, 64.0000 mm): Reference field of C2
+    @(92.8625 mm, 64.0000 mm): Pad 2 [VIN_PROT] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(94.0000 mm, 64.0000 mm): Reference field of C2
+    @(95.1375 mm, 64.0000 mm): Pad 5 [SW] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(94.0000 mm, 80.0000 mm): Reference field of U2
+    @(95.0500 mm, 79.0000 mm): Pad 1 [BST_3V3] of C7 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

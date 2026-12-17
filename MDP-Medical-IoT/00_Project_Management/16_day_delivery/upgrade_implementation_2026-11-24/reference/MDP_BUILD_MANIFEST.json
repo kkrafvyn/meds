@@ -1,0 +1,22 @@
+{
+  "board": "esp32s3_devkitc/esp32s3/procpu",
+  "source": "C:\\Users\\ponk3\\Desktop\\meds\\MDP-OS_v3.10.0_reliable_storage_recovery\\MDP-OS_v3.10.0\\app",
+  "variant": "DevKitC reference",
+  "overlays": [
+    "C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/esp32s3_devkitc_esp32s3_procpu.overlay"
+  ],
+  "configuration": [],
+  "hardware_boot_verified": false,
+  "clinical_or_manufacturing_release": false,
+  "flashed": false,
+  "artifacts": [
+    {
+      "sha256": "16A6ADE6DEF82E5F19BA32E9266FA280D4C682E7D75623D1A1330F409E479511",
+      "name": "zephyr.elf"
+    },
+    {
+      "sha256": "0C5ED75C00D8FB5E74B95338D0845080B1EE4E39450BBB1927E50212E0A70E4B",
+      "name": "zephyr.bin"
+    }
+  ]
+}

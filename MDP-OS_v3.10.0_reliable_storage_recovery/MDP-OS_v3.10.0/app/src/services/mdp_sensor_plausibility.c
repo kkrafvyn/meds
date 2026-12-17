@@ -1,5 +1,6 @@
 #include <errno.h>
 #include <stddef.h>
+#include <math.h>
 
 #include "mdp/mdp_sensor_plausibility.h"
 
@@ -12,6 +13,12 @@ int mdp_sensor_plausibility_check(float value,
         return -EINVAL;
     }
 
+    if (!isfinite(value) || !isfinite(limits->min_value) || !isfinite(limits->max_value) ||
+        !isfinite(limits->max_rate_of_change) || limits->min_value >= limits->max_value ||
+        limits->max_rate_of_change < 0.0f || limits->stuck_samples == 0U) {
+        *result = MDP_PLAUSIBILITY_RANGE;
+        return -EINVAL;
+    }
     if (value < limits->min_value || value > limits->max_value) {
         *result = MDP_PLAUSIBILITY_RANGE;
         return -ERANGE;

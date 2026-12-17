@@ -1,0 +1,15 @@
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:273:31:writer	64	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:278:13:field	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:291:13:boolean	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:284:13:number	64	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:242:13:send_all	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:251:13:send_response	288	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:266:13:reply_json	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:373:13:devices	336	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:513:13:product_request	96	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:485:13:product_list	64	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:418:13:live_status	256	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:635:13:http_thread_fn	624	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:675:5:mdp_http_portal_start	64	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:688:5:mdp_http_portal_stop	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:694:6:mdp_http_portal_is_running	32	static

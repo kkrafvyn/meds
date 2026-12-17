@@ -1,0 +1,37 @@
+/* Engineering MB01 revA1 pin contract on the upstream ESP32-S3 target.
+ * Not a claim of boot, electrical verification or patient readiness.
+ * N8R8: 8 MB flash / 8 MB octal PSRAM; IO35/36/37 remain reserved.
+ */
+#include <zephyr/dt-bindings/gpio/gpio.h>
+#include <zephyr/dt-bindings/pinctrl/esp32s3-pinctrl.h>
+/ {
+    model = "MDP MB01 revA1 engineering integration";
+    aliases {
+        mdp-alarm-visual = &mdp_fault_led;
+        mdp-alarm-audible = &mdp_alarm_output;
+        mdp-status-led = &mdp_status_led;
+        mdp-measurement-uart = &uart1;
+    };
+    mdp_indicators {
+        compatible = "gpio-leds";
+        mdp_status_led: status_led { gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>; };
+        mdp_fault_led: fault_led { gpios = <&gpio0 5 GPIO_ACTIVE_HIGH>; };
+        mdp_alarm_output: alarm_output { gpios = <&gpio0 16 GPIO_ACTIVE_HIGH>; };
+    };
+};
+&flash0 { reg = <0x0 DT_SIZE_M(8)>; ranges = <0x0 0x0 DT_SIZE_M(8)>; };
+&psram0 { status = "okay"; size = <DT_SIZE_M(8)>; };
+&pinctrl {
+    mdp_uart1: mdp_uart1 { group1 { pinmux = <UART1_TX_GPIO17 UART1_RX_GPIO18>; }; };
+    mdp_spi2: mdp_spi2 { group1 { pinmux = <SPIM2_MOSI_GPIO11 SPIM2_MISO_GPIO13 SPIM2_SCLK_GPIO12>; }; };
+};
+&uart1 { status = "okay"; pinctrl-0 = <&mdp_uart1>; pinctrl-names = "default"; current-speed = <9600>; };
+&spi2 {
+    status = "okay"; pinctrl-0 = <&mdp_spi2>; pinctrl-names = "default";
+    cs-gpios = <&gpio0 10 GPIO_ACTIVE_LOW>;
+};
+/* No OEM protocol, TFT model, touch address or pack interface is guessed.
+ * UI01 reserved signals: RESET=8, DC=9, IRQ=6, BACKLIGHT=7, I2C SDA=1/SCL=2.
+ * Pin42 is adapter-specific: P01/P02 powerdown, P09 reset assert.
+ * Enable/drive it only after an exact adapter contract is selected.
+ */

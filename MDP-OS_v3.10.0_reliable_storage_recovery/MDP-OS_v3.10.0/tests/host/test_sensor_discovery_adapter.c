@@ -9,7 +9,7 @@
 struct device test_dt_device = { .ready = true };
 int i2c_write_read(const struct device *dev, uint16_t addr, const void *w,
                    size_t wl, void *r, size_t rl)
-{ (void)dev; (void)addr; (void)w; (void)wl; (void)r; (void)rl; return -ENOTSUP; }
+{ (void)dev; (void)addr; (void)w; (void)wl; (void)rl; *(uint8_t *)r=0x15; return 0; }
 int mdp_sensor_get_status(enum mdp_sensor_id id, struct mdp_sensor_status *status)
 { (void)id; (void)status; return -ENODEV; }
 int mdp_sensor_get_status_by_instance(const char *instance_id, struct mdp_sensor_status *status)
@@ -33,6 +33,19 @@ int main(void)
     assert(result.bus_type == MDP_SENSOR_BUS_SPI);
     assert(strcmp(result.instance_id, "imu-spi-0") == 0);
     assert(result.state == MDP_SENSOR_DETECT_PRESENT_UNCONFIGURED);
+    struct mdp_sensor_i2c_probe i2c = { .sensor_id=MDP_SENSOR_ID_MAX30102,
+      .sensor_name="PPG", .bus_name="i2c0", .i2c_controller=&test_dt_device,
+      .address=0x57,.identity_register=0xff,.expected_identity=0x15,.identity_mask=0xff };
+    assert(mdp_sensor_discovery_register_i2c_probe(&i2c)==0);
+    assert(mdp_sensor_discovery_scan_i2c()==1);
+    assert(mdp_sensor_discovery_count()==2);
+    assert(mdp_sensor_discovery_scan_registered()==1);
+    assert(mdp_sensor_discovery_count()==2);
+    assert(mdp_sensor_discovery_init()==0);
+    assert(mdp_sensor_discovery_register_i2c_probe(&i2c)==0);
+    assert(mdp_sensor_discovery_scan_i2c()==1);
+    assert(mdp_sensor_discovery_scan_registered()==0);
+    assert(mdp_sensor_discovery_count()==1);
     puts("MDP-OS bus-agnostic discovery adapter host test: PASS");
     return 0;
 }

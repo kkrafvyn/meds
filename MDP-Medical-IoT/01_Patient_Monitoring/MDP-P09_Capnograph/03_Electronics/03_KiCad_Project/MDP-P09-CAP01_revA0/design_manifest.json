@@ -1,0 +1,665 @@
+{
+  "root_uuid": "4648b15c-85a2-439e-9038-312c8950b1af",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "MAX3232EIDR /3V3 UART to OEM RS232",
+      "pins": [
+        [
+          "1",
+          "C1+",
+          "passive"
+        ],
+        [
+          "2",
+          "V+",
+          "passive"
+        ],
+        [
+          "3",
+          "C1-",
+          "passive"
+        ],
+        [
+          "4",
+          "C2+",
+          "passive"
+        ],
+        [
+          "5",
+          "C2-",
+          "passive"
+        ],
+        [
+          "6",
+          "V-",
+          "passive"
+        ],
+        [
+          "7",
+          "T2OUT",
+          "passive"
+        ],
+        [
+          "8",
+          "R2IN",
+          "passive"
+        ],
+        [
+          "9",
+          "R2OUT",
+          "passive"
+        ],
+        [
+          "10",
+          "T2IN",
+          "passive"
+        ],
+        [
+          "11",
+          "T1IN",
+          "passive"
+        ],
+        [
+          "12",
+          "R1OUT",
+          "passive"
+        ],
+        [
+          "13",
+          "R1IN",
+          "passive"
+        ],
+        [
+          "14",
+          "T1OUT",
+          "passive"
+        ],
+        [
+          "15",
+          "GND",
+          "power_in"
+        ],
+        [
+          "16",
+          "VCC",
+          "power_in"
+        ]
+      ],
+      "nets": {
+        "1": "CP1P",
+        "2": "VP",
+        "3": "CP1N",
+        "4": "CP2P",
+        "5": "CP2N",
+        "6": "VN",
+        "8": "GND",
+        "10": "GND",
+        "11": "MEAS_TX",
+        "12": "MEAS_RX",
+        "13": "CAP_TX_RS232",
+        "14": "CAP_RX_RS232",
+        "15": "GND",
+        "16": "+3V3"
+      },
+      "sch": [
+        180,
+        85
+      ],
+      "pcb": [
+        89.0,
+        78.0
+      ],
+      "fp": "SOIC16",
+      "id": "d9ff8dca-2d83-404f-88b8-577cac992f7d"
+    },
+    {
+      "ref": "J1",
+      "val": "MAIN IF-MEAS v0.1 / MODULE_OFF means RESET_ASSERT",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+3V3",
+          "power_out"
+        ],
+        [
+          "3",
+          "MEAS_TX",
+          "passive"
+        ],
+        [
+          "4",
+          "MEAS_RX",
+          "passive"
+        ],
+        [
+          "5",
+          "MODULE_OFF",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "MEAS_TX",
+        "4": "MEAS_RX",
+        "5": "MODULE_OFF"
+      },
+      "sch": [
+        70,
+        70
+      ],
+      "pcb": [
+        70.0,
+        65.0
+      ],
+      "fp": "GH5",
+      "id": "c73fe39c-7e2f-4965-94d5-83ef6d6b2034"
+    },
+    {
+      "ref": "J2",
+      "val": "CUSTOM EG01200 JP100 CABLE / NOT DIRECT MATE",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "CAP_TX_RS232",
+          "passive"
+        ],
+        [
+          "4",
+          "CAP_RX_RS232",
+          "passive"
+        ],
+        [
+          "5",
+          "CAP_RESET_N",
+          "passive"
+        ],
+        [
+          "6",
+          "+5V_CAP",
+          "passive"
+        ],
+        [
+          "7",
+          "+5V_CAP",
+          "passive"
+        ],
+        [
+          "8",
+          "+5V_CAP",
+          "passive"
+        ],
+        [
+          "9",
+          "+5V_CAP",
+          "passive"
+        ],
+        [
+          "10",
+          "NC",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "CAP_TX_RS232",
+        "4": "CAP_RX_RS232",
+        "5": "CAP_RESET_N",
+        "6": "+5V_CAP",
+        "7": "+5V_CAP",
+        "8": "+5V_CAP",
+        "9": "+5V_CAP"
+      },
+      "sch": [
+        300,
+        75
+      ],
+      "pcb": [
+        116.0,
+        69.0
+      ],
+      "fp": "PH10CAP",
+      "id": "f46b9575-6a9a-49f5-a9f9-4c1a6d9002ff"
+    },
+    {
+      "ref": "J3",
+      "val": "REGULATED5V INPUT / PH3 / NEVER RAW BATTERY",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "+5V",
+          "passive"
+        ],
+        [
+          "3",
+          "GND",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "+5V",
+        "3": "GND"
+      },
+      "sch": [
+        70,
+        125
+      ],
+      "pcb": [
+        70.0,
+        95.0
+      ],
+      "fp": "PH3CAP",
+      "id": "386768e9-6790-44d5-929a-7d5db7fb3dd1"
+    },
+    {
+      "ref": "F1",
+      "val": "0.5A SMD fuse / R<=0.25ohm / exact MPN and I2t pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "+5V_CAP"
+      },
+      "sch": [
+        70,
+        180
+      ],
+      "pcb": [
+        80.0,
+        92.0
+      ],
+      "fp": "Fuse1206",
+      "id": "34a6ddce-02a3-4a8e-bbb5-800f2c13f2fd"
+    },
+    {
+      "ref": "C1",
+      "val": "100n16V X7R pump",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "CP1P",
+        "2": "CP1N"
+      },
+      "sch": [
+        130,
+        165
+      ],
+      "pcb": [
+        81.0,
+        66.0
+      ],
+      "fp": "C_0805",
+      "id": "577eca7c-d9bb-4b30-b576-087e294c6d4d"
+    },
+    {
+      "ref": "C2",
+      "val": "100n16V X7R pump",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "CP2P",
+        "2": "CP2N"
+      },
+      "sch": [
+        180,
+        165
+      ],
+      "pcb": [
+        81.0,
+        73.0
+      ],
+      "fp": "C_0805",
+      "id": "9923dcb3-c399-4912-a432-8a00eb6536e7"
+    },
+    {
+      "ref": "C3",
+      "val": "100n16V X7R reservoir",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VP",
+        "2": "GND"
+      },
+      "sch": [
+        235,
+        165
+      ],
+      "pcb": [
+        97.0,
+        66.0
+      ],
+      "fp": "C_0805",
+      "id": "714928a1-623a-48d6-873c-ad7169f832d4"
+    },
+    {
+      "ref": "C4",
+      "val": "100n16V X7R reservoir",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VN",
+        "2": "GND"
+      },
+      "sch": [
+        300,
+        165
+      ],
+      "pcb": [
+        97.0,
+        73.0
+      ],
+      "fp": "C_0805",
+      "id": "e8dfa976-906c-4af5-9ca3-76e9a88260e6"
+    },
+    {
+      "ref": "C5",
+      "val": "100n10V local bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        130,
+        210
+      ],
+      "pcb": [
+        89.0,
+        89.0
+      ],
+      "fp": "C_0805",
+      "id": "72eae79a-39a0-4caf-aa04-eee4b2c3f33c"
+    },
+    {
+      "ref": "C6",
+      "val": "10u10V OEM buffer / DC bias review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V_CAP",
+        "2": "GND"
+      },
+      "sch": [
+        180,
+        210
+      ],
+      "pcb": [
+        110.0,
+        92.0
+      ],
+      "fp": "C_0805",
+      "id": "4b9bfbe5-d6a1-459e-ba2d-63475c2cb243"
+    },
+    {
+      "ref": "Q1",
+      "val": "2N7002 OEM RESET open-drain / verify OEM pullup",
+      "pins": [
+        [
+          "1",
+          "G",
+          "input"
+        ],
+        [
+          "2",
+          "S",
+          "passive"
+        ],
+        [
+          "3",
+          "D",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "RESET_GATE",
+        "2": "GND",
+        "3": "CAP_RESET_N"
+      },
+      "sch": [
+        300,
+        220
+      ],
+      "pcb": [
+        90.0,
+        99.0
+      ],
+      "fp": "SOT-23",
+      "id": "a7a81a43-d46e-4bd8-9857-766f34721ffb"
+    },
+    {
+      "ref": "R1",
+      "val": "100 gate series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "MODULE_OFF",
+        "2": "RESET_GATE"
+      },
+      "sch": [
+        130,
+        255
+      ],
+      "pcb": [
+        82.0,
+        99.0
+      ],
+      "fp": "R_0805",
+      "id": "3cf87e45-6ec6-4e17-a9d9-634064ab5068"
+    },
+    {
+      "ref": "R2",
+      "val": "100k reset released by default",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "RESET_GATE",
+        "2": "GND"
+      },
+      "sch": [
+        180,
+        255
+      ],
+      "pcb": [
+        90.0,
+        106.0
+      ],
+      "fp": "R_0805",
+      "id": "4b797fb7-70e0-496c-8e5e-021407ae304a"
+    },
+    {
+      "ref": "R3",
+      "val": "2.2k5V power LED series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V_CAP",
+        "2": "LED_A"
+      },
+      "sch": [
+        235,
+        255
+      ],
+      "pcb": [
+        101.0,
+        103.0
+      ],
+      "fp": "R_0805",
+      "id": "bd8ec756-9327-4f39-b2e6-fba1c76a3a22"
+    },
+    {
+      "ref": "D1",
+      "val": "Green LED0805 / power presence only",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        290,
+        255
+      ],
+      "pcb": [
+        111.0,
+        103.0
+      ],
+      "fp": "LED_0805",
+      "id": "55c4a54a-c096-4ffa-bd75-e1f42936d26b"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "+5V": 2,
+    "+5V_CAP": 3,
+    "CAP_RESET_N": 4,
+    "CAP_RX_RS232": 5,
+    "CAP_TX_RS232": 6,
+    "CP1N": 7,
+    "CP1P": 8,
+    "CP2N": 9,
+    "CP2P": 10,
+    "GND": 11,
+    "LED_A": 12,
+    "MEAS_RX": 13,
+    "MEAS_TX": 14,
+    "MODULE_OFF": 15,
+    "RESET_GATE": 16,
+    "VN": 17,
+    "VP": 18
+  },
+  "net_id_scope": "Logical intent IDs; actual PCB net IDs are in the native KiCad file."
+}

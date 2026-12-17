@@ -1,6 +1,9 @@
 #include <errno.h>
 
 #include "mdp/mdp_profile.h"
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+#include "mdp/mdp_product_runtime.h"
+#endif
 #ifdef MDP_BUILD_PRODUCT_ID
 #include "mdp/mdp_product_register.h"
 #endif
@@ -9,6 +12,10 @@ extern const struct mdp_device_profile mdp_active_profile;
 
 const struct mdp_device_profile *mdp_profile_get(void)
 {
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+    const struct mdp_device_profile *runtime = mdp_product_selected_profile();
+    if (runtime != NULL) return runtime;
+#endif
 #ifdef MDP_BUILD_PRODUCT_ID
     static struct mdp_device_profile selected;
     static bool initialized;
@@ -50,4 +57,13 @@ int mdp_profile_production_gate(const struct mdp_device_profile *profile,
         return -ENOENT;
     }
     return 0;
+}
+
+extern const struct mdp_sensor_requirement *mdp_profile_build_sensor_requirements(size_t *count);
+const struct mdp_sensor_requirement *mdp_profile_sensor_requirements(size_t *count)
+{
+#if defined(CONFIG_MDP_RUNTIME_PRODUCTS)
+    if (mdp_product_selected_manifest() != NULL) return mdp_product_selected_requirements(count);
+#endif
+    return mdp_profile_build_sensor_requirements(count);
 }

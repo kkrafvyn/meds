@@ -38,6 +38,15 @@ struct mdp_wifi_status {
     char ssid[MDP_WIFI_SSID_MAX + 1U];
 };
 
+struct mdp_wifi_scan_entry {
+    char ssid[MDP_WIFI_SSID_MAX + 1U];
+    int8_t rssi_dbm;
+    uint8_t channel;
+    int security_type; /* Zephyr enum wifi_security_type value. */
+};
+
+#define MDP_WIFI_SCAN_MAX 24U
+
 /* Finds Zephyr's station interface. AP-only interfaces are not auto-selected. */
 int mdp_wifi_init(void);
 /* Enumerate Wi-Fi net_if indexes. Returns -ENOSPC when the caller's array is too small;
@@ -50,6 +59,9 @@ int mdp_wifi_connect(const struct mdp_wifi_config *config);
 int mdp_wifi_disconnect(void);
 int mdp_wifi_status_get(struct mdp_wifi_status *status);
 bool mdp_wifi_is_available(void);
+/* Blocking active scan on the selected STA iface; de-dupes by SSID keeping strongest RSSI. */
+int mdp_wifi_scan(struct mdp_wifi_scan_entry *out, size_t capacity, size_t *out_count,
+                  int32_t timeout_ms);
 
 #ifdef __cplusplus
 }

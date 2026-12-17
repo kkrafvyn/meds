@@ -1,0 +1,146 @@
+{
+  "coverage": {
+    "products": 78,
+    "packages": 43,
+    "external_projects": 13
+  },
+  "enabled_features_changed": false,
+  "flashed": false,
+  "workspace": "C:\\Users\\ponk3\\mdp-zephyr",
+  "repositories": [
+    {
+      "name": "zephyr",
+      "path": "zephyr",
+      "revision": "41d10b59730406bbab4ca9f1fbbe9e96aafb4966",
+      "url": "https://github.com/zephyrproject-rtos/zephyr",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "41d10b59730406bbab4ca9f1fbbe9e96aafb4966",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "hal_espressif",
+      "path": "modules/hal/espressif",
+      "revision": "cc81db00233af6020f2fea9fbb0d0098fb3d0d86",
+      "url": "https://github.com/zephyrproject-rtos/hal_espressif",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "cc81db00233af6020f2fea9fbb0d0098fb3d0d86",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "mbedtls",
+      "path": "modules/crypto/mbedtls",
+      "revision": "c43f34b93797e81fd0257c30004dcd0ae332ae51",
+      "url": "https://github.com/zephyrproject-rtos/mbedtls",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "c43f34b93797e81fd0257c30004dcd0ae332ae51",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tf-psa-crypto",
+      "path": "modules/crypto/tf-psa-crypto",
+      "revision": "765af96a20a2b408474dcd950372ba9af4d26b62",
+      "url": "https://github.com/zephyrproject-rtos/tf-psa-crypto",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "765af96a20a2b408474dcd950372ba9af4d26b62",
+      "license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tf-psa-crypto-drivers",
+      "path": "modules/crypto/tf-psa-crypto-drivers",
+      "revision": "edb74a92e602cd21a218836aff41a0600229978c",
+      "url": "https://github.com/zephyrproject-rtos/tf-psa-crypto-drivers",
+      "installed": true,
+      "matches_lock": true,
+      "tracked_changes": false,
+      "actual_revision": "edb74a92e602cd21a218836aff41a0600229978c",
+      "license_files": [
+        "license.rst"
+      ]
+    }
+  ]
+}
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base (cached)).
+-- Application: C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app
+-- CMake version: 4.4.3
+-- Found Python3: C:/Users/ponk3/mdp-zephyr/.venv/Scripts/python.exe (found suitable version "3.12.10", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: C:/Users/ponk3/mdp-zephyr/zephyr/.cache
+-- Zephyr version: 4.5.0 (C:/Users/ponk3/mdp-zephyr/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: esp32s3_devkitc, qualifiers: esp32s3/procpu
+-- Found host-tools: zephyr 1.0.1 (C:/Users/ponk3/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (C:/Users/ponk3/zephyr-sdk-1.0.1)
+-- Found BOARD.dts: C:/Users/ponk3/mdp-zephyr/zephyr/boards/espressif/esp32s3_devkitc/esp32s3_devkitc_procpu.dts
+-- Found devicetree overlay: C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/esp32s3_devkitc_esp32s3_procpu.overlay
+-- Found devicetree overlay: C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/mdp_mb01_reva1.overlay
+-- Found devicetree overlay: C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/mdp_bmon01_reva1.overlay
+-- Generated zephyr.dts: C:/Users/ponk3/Desktop/meds/builds/mb24/zephyr/zephyr.dts
+-- Generated pickled edt: C:/Users/ponk3/Desktop/meds/builds/mb24/zephyr/edt.pickle
+-- Generated devicetree_generated.h: C:/Users/ponk3/Desktop/meds/builds/mb24/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/Kconfig
+Loaded configuration 'C:/Users/ponk3/Desktop/meds/builds/mb24/zephyr/.config'
+No change to configuration in 'C:/Users/ponk3/Desktop/meds/builds/mb24/zephyr/.config'
+No change to Kconfig header in 'C:/Users/ponk3/Desktop/meds/builds/mb24/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Espressif HAL path: C:/Users/ponk3/mdp-zephyr/modules/hal/espressif
+-- Image partition address: 0x0
+-- Found Python3: C:/Users/ponk3/mdp-zephyr/.venv/Scripts/python.exe (found version "3.12.10") found components: Interpreter
+-- Found gen_kobject_list: C:/Users/ponk3/mdp-zephyr/zephyr/scripts/build/gen_kobject_list.py
+CMake Warning at C:/Users/ponk3/mdp-zephyr/zephyr/CMakeLists.txt:2358 (message):
+  __ASSERT() statements are globally ENABLED
+
+
+PASS: 78 unique product contracts; 0 marked specifications complete. This is schema coverage, not hardware compatibility.
+PASS: generated C contracts match JSON
+-- MDP-OS product profile: reference
+-- MDP-OS Zephyr board target: esp32s3_devkitc
+-- Configuring done (26.0s)
+-- Generating done (4.6s)
+-- Build files have been written to: C:/Users/ponk3/Desktop/meds/builds/mb24
+-- west build: building application
+[1/477] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[2/9] Generating linker_zephyr_pre0.cmd
+[3/9] Building C object CMakeFiles/app.dir/src/acquisition/mdp_sensor_fusion.c.obj
+[4/9] Linking C static library app\libapp.a
+[5/9] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+[6/9] Generating linker.cmd
+[7/9] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[8/9] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[9/9] Linking C executable zephyr\zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      774212 B    8388352 B      9.23%
+     iram0_0_seg:       84516 B     415492 B     20.34%
+     dram0_0_seg:      367592 B     399108 B     92.10%
+     irom0_0_seg:      470336 B        32 MB      1.40%
+     drom0_0_seg:      643140 B        32 MB      1.92%
+    ext_dram_seg:       1664 KB        32 MB      5.08%
+    ext_iram_seg:           0 B        32 MB      0.00%
+    rtc_iram_seg:           0 B       8168 B      0.00%
+rtc_reserved_seg:           0 B         24 B      0.00%
+    rtc_slow_seg:          36 B         8 KB      0.44%
+        IDT_LIST:           0 B         8 KB      0.00%
+Generating files from C:/Users/ponk3/Desktop/meds/builds/mb24/zephyr/zephyr.elf for board: esp32s3_devkitc/esp32s3/procpu
+esptool v5.6.0
+Creating ESP32-S3 image...
+Image has only RAM segments visible. ROM segments are hidden and SHA256 digest is not appended.
+NOTE: Inserting 8 bytes padding between shell_dynamic_subcmds_area and .flash.rodata_end
+Merged 36 ELF sections.
+Successfully created ESP32-S3 image.
+Engineering image built. No device was flashed.

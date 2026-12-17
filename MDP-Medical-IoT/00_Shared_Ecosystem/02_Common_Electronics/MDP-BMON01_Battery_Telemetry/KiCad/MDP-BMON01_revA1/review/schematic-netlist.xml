@@ -1,0 +1,865 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\ponk3\Desktop\meds\MDP-Medical-IoT\00_Shared_Ecosystem\02_Common_Electronics\MDP-BMON01_Battery_Telemetry\KiCad\MDP-BMON01_revA1\MDP-BMON01.kicad_sch</source>
+    <date>2026-11-19T00:48:43</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>MDP-BMON01 / MODULAR BATTERY SYSTEM</title>
+        <company/>
+        <rev>A1</rev>
+        <date>2026-11-15</date>
+        <source>MDP-BMON01.kicad_sch</source>
+        <comment number="1" value="ENGINEERING DRAFT / 8H TARGET UNVERIFIED / NOT FOR PATIENT USE"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n25V differential filter</value>
+      <footprint>MDP_BMON01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_C1" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42a79791-0d9f-4cec-89f4-f58b862ec03f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n10V U1 bypass</value>
+      <footprint>MDP_BMON01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_C2" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bec0765-1150-47e2-969c-6df4b2ebdea9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n10V U2 bypass</value>
+      <footprint>MDP_BMON01:C_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_C3" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68bc949d-b12f-4612-8b8d-b6c1b0277f05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>MAIN BATTERY TELEMETRY / IF-BAT v0.1</value>
+      <footprint>MDP_BMON01:GH7</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:GH7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_J1" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e0557b1-328f-4b9c-ac99-19cf8adb7095</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>PMM1 SMBus / custom harness</value>
+      <footprint>MDP_BMON01:GH3</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:GH3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_J2" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40033292-cd69-48c9-bb8e-4029c08c1873</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>PMM2 SMBus / custom harness</value>
+      <footprint>MDP_BMON01:GH3</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:GH3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_J3" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a524f5e-4de3-482a-876a-91ace64e819d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>BAT01 SOURCE STATUS</value>
+      <footprint>MDP_BMON01:GH3</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:GH3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_J4" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>851bd634-4292-454c-aed4-750f13e36fde</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>CONDITIONED POWER / XH4 S4B-XH-SM4-TB</value>
+      <footprint>MDP_BMON01:XH4PWR</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:XH4PWR</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_J5" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b3614e1-e3ea-4528-ac2c-43ee140c3ed5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>CONDITIONED POWER / XH4 S4B-XH-SM4-TB</value>
+      <footprint>MDP_BMON01:XH4PWR</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:XH4PWR</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_J6" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f34dcf27-58cf-4b4b-94f5-7d69a2ec2d65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10ohm sense series+</value>
+      <footprint>MDP_BMON01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_R1" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c3123788-97e4-4cfd-9eae-80d62506c3c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10ohm sense series-</value>
+      <footprint>MDP_BMON01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_R2" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a22a449-ca5c-46f8-8b77-ff1b4fa29f8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k PMM1 SDA pullup / verify module loading</value>
+      <footprint>MDP_BMON01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_R3" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15333eac-2a8b-4369-95cf-8bae028fc0ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k PMM1 SCL pullup / verify module loading</value>
+      <footprint>MDP_BMON01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_R4" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34024d2a-b0e2-4a4e-87fe-b33ec9720557</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k PMM2 SDA pullup / verify module loading</value>
+      <footprint>MDP_BMON01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_R5" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b91b9209-1c0f-450f-a393-e16443f01e24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k PMM2 SCL pullup / verify module loading</value>
+      <footprint>MDP_BMON01:R_0805</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_R6" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>533e530c-7184-4721-8638-718d8d3b5487</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSH1">
+      <value>0.05ohm1%1W shunt / Kelvin route / exact MPN pending</value>
+      <footprint>MDP_BMON01:R2512</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:R2512</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_RSH1" description="Resistor"/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9b9715c1-9f12-421a-bf79-a1c812ee07e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>INA219BIDR SOIC8 rail current and bus-voltage monitor</value>
+      <footprint>MDP_BMON01:SOIC8</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:SOIC8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_U1" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96d91c12-ae32-4a8d-ad30-2b8fa8bcddcc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>PCA9540BD,118 / separate two PMM SMBus addresses</value>
+      <footprint>MDP_BMON01:SOIC8</footprint>
+      <fields>
+        <field name="Footprint">MDP_BMON01:SOIC8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MDP_BMON01" part="Part_U2" description=""/>
+      <property name="Sheetname" value="MDP-BMON01"/>
+      <property name="Sheetfile" value="MDP-BMON01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ebc96e93-b0fc-4269-9292-c83983c307e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="MDP_BMON01" part="Part_C1">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BMON01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_C2">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BMON01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_C3">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">MDP_BMON01:C_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">MAIN BATTERY TELEMETRY / IF-BAT v0.1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="+3V3" type="power_out"/>
+        <pin num="3" name="I2C_SDA" type="passive"/>
+        <pin num="4" name="I2C_SCL" type="passive"/>
+        <pin num="5" name="ENERGY_SRC1" type="passive"/>
+        <pin num="6" name="NC" type="passive"/>
+        <pin num="7" name="NC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">PMM1 SMBus / custom harness</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="PMM1_SDA" type="passive"/>
+        <pin num="3" name="PMM1_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">PMM2 SMBus / custom harness</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="PMM2_SDA" type="passive"/>
+        <pin num="3" name="PMM2_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">BAT01 SOURCE STATUS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="+3V3" type="passive"/>
+        <pin num="3" name="ENERGY_SRC1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_J5">
+      <fields>
+        <field name="Reference">J5</field>
+        <field name="Value">CONDITIONED POWER / XH4 S4B-XH-SM4-TB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="V_COND" type="passive"/>
+        <pin num="4" name="V_COND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_J6">
+      <fields>
+        <field name="Reference">J6</field>
+        <field name="Value">CONDITIONED POWER / XH4 S4B-XH-SM4-TB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="VIN_RAIL" type="passive"/>
+        <pin num="4" name="VIN_RAIL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_R1">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_R2">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_R3">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_R4">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_R5">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_R6">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BMON01:R_0805</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_RSH1">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">MDP_BMON01:R2512</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">INA219BIDR SOIC8 rail current and bus-voltage monitor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A0" type="passive"/>
+        <pin num="3" name="SDA" type="passive"/>
+        <pin num="4" name="SCL" type="passive"/>
+        <pin num="5" name="VS" type="power_in"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="IN-" type="passive"/>
+        <pin num="8" name="IN+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="MDP_BMON01" part="Part_U2">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">PCA9540BD,118 / separate two PMM SMBus addresses</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SCL" type="passive"/>
+        <pin num="2" name="SDA" type="passive"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="SD0" type="passive"/>
+        <pin num="5" name="SC0" type="passive"/>
+        <pin num="6" name="VSS" type="power_in"/>
+        <pin num="7" name="SD1" type="passive"/>
+        <pin num="8" name="SC1" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="MDP_BMON01">
+      <uri>${KIPRJMOD}/MDP_BMON01.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="+3V3_2" pintype="power_out"/>
+      <node ref="J4" pin="2" pinfunction="+3V3_2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VS_5" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+    </net>
+    <net code="2" name="/ENERGY_SRC1" class="Default">
+      <node ref="J1" pin="5" pinfunction="ENERGY_SRC1_5" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="ENERGY_SRC1_3" pintype="passive"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="A0_2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U2" pin="6" pinfunction="VSS_6" pintype="power_in"/>
+    </net>
+    <net code="4" name="/I2C_SCL" class="Default">
+      <node ref="J1" pin="4" pinfunction="I2C_SCL_4" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="SCL_4" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="SCL_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/I2C_SDA" class="Default">
+      <node ref="J1" pin="3" pinfunction="I2C_SDA_3" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="SDA_3" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="SDA_2" pintype="passive"/>
+    </net>
+    <net code="6" name="/PMM1_SCL" class="Default">
+      <node ref="J2" pin="3" pinfunction="PMM1_SCL_3" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="SC0_5" pintype="passive"/>
+    </net>
+    <net code="7" name="/PMM1_SDA" class="Default">
+      <node ref="J2" pin="2" pinfunction="PMM1_SDA_2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="SD0_4" pintype="passive"/>
+    </net>
+    <net code="8" name="/PMM2_SCL" class="Default">
+      <node ref="J3" pin="3" pinfunction="PMM2_SCL_3" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="SC1_8" pintype="passive"/>
+    </net>
+    <net code="9" name="/PMM2_SDA" class="Default">
+      <node ref="J3" pin="2" pinfunction="PMM2_SDA_2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="SD1_7" pintype="passive"/>
+    </net>
+    <net code="10" name="/SENSE_N" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IN-_7" pintype="passive"/>
+    </net>
+    <net code="11" name="/SENSE_P" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="IN+_8" pintype="passive"/>
+    </net>
+    <net code="12" name="/VIN_RAIL" class="Default">
+      <node ref="J6" pin="3" pinfunction="VIN_RAIL_3" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="VIN_RAIL_4" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="RSH1" pin="2" pintype="passive"/>
+    </net>
+    <net code="13" name="/V_COND" class="Default">
+      <node ref="J5" pin="3" pinfunction="V_COND_3" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="V_COND_4" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="RSH1" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="unconnected-(J1-NC-Pad6)" class="Default">
+      <node ref="J1" pin="6" pinfunction="NC_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="15" name="unconnected-(J1-NC-Pad7)" class="Default">
+      <node ref="J1" pin="7" pinfunction="NC_7" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

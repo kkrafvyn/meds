@@ -40,43 +40,79 @@ static bool ready;
 static void wipe_password(char *password, size_t length)
 {
     if (password != NULL) {
-        memset(password, 0, length);
+        volatile unsigned char *p = (volatile unsigned char *)password;
+        while (length--) *p++ = 0;
     }
 }
 
-static int persist_save(const struct mdp_device_wifi_persisted *persisted)
+/* The on-flash v2 record contains authenticated ciphertext only. Key custody
+ * is a platform provisioning responsibility; no key is created automatically. */
+struct mdp_wifi_config_envelope {
+    uint32_t magic;
+    uint32_t key_id;
+    uint32_t length;
+    uint8_t nonce[MDP_CRYPTO_GCM_NONCE_BYTES];
+    uint8_t ciphertext[sizeof(struct mdp_device_wifi_persisted) + MDP_CRYPTO_GCM_TAG_BYTES];
+};
+#ifndef CONFIG_MDP_WIFI_CREDENTIAL_KEY_ID
+#define CONFIG_MDP_WIFI_CREDENTIAL_KEY_ID 0
+#endif
+static uint32_t credential_key_id = CONFIG_MDP_WIFI_CREDENTIAL_KEY_ID;
+static const uint8_t config_aad[] = "mdp.wifi.config.v2";
+int mdp_device_wifi_config_set_key_id(uint32_t key_id)
 {
-#if defined(CONFIG_MDP_NVS_BACKEND)
-    if (!mdp_zephyr_nvs_is_ready()) {
-        return -ENODEV;
-    }
-    return mdp_zephyr_nvs_wifi_config_save(persisted, sizeof(*persisted));
-#else
-    (void)persisted;
+    if (ready || key_id == 0U) return -EINVAL;
+    credential_key_id = key_id;
     return 0;
+}
+static int persistence_ready(void)
+{
+#if defined(CONFIG_MDP_NVS_BACKEND) && defined(CONFIG_MDP_PSA_CREDENTIALS)
+    return credential_key_id != 0U && mdp_zephyr_nvs_is_ready() ? 0 : -EACCES;
+#else
+    return -ENOTSUP;
 #endif
 }
-
+static int persist_save(const struct mdp_device_wifi_persisted *persisted)
+{
+    int rc = persistence_ready();
+    if (rc != 0) return rc;
+    struct mdp_wifi_config_envelope record = {0};
+    size_t sealed_size = 0U;
+    record.magic = 0x4d575632U;
+    record.key_id = credential_key_id;
+    rc = mdp_crypto_aead_seal(credential_key_id, (const uint8_t *)persisted, sizeof(*persisted),
+                              config_aad, sizeof(config_aad)-1U, record.nonce,
+                              record.ciphertext, sizeof(record.ciphertext), &sealed_size);
+    if (rc == 0 && sealed_size <= sizeof(record.ciphertext)) {
+        record.length = (uint32_t)sealed_size;
+        rc = mdp_zephyr_nvs_wifi_config_save(&record, sizeof(record));
+    } else if (rc == 0) rc = -EOVERFLOW;
+    return rc;
+}
 static int persist_load(struct mdp_device_wifi_persisted *persisted)
 {
-#if defined(CONFIG_MDP_NVS_BACKEND)
-    int rc;
-
-    if (!mdp_zephyr_nvs_is_ready()) {
-        return -ENOENT;
-    }
-    rc = mdp_zephyr_nvs_wifi_config_load(persisted, sizeof(*persisted));
-    if (rc != 0) {
-        return rc;
-    }
-    if (persisted->magic != MDP_WIFI_CFG_MAGIC) {
+    int rc = persistence_ready();
+    if (rc != 0) return rc;
+    struct mdp_wifi_config_envelope record = {0};
+    rc = mdp_zephyr_nvs_wifi_config_load(&record, sizeof(record));
+    if (rc != 0) return rc;
+    if (record.magic != 0x4d575632U || record.key_id != credential_key_id ||
+        record.length > sizeof(record.ciphertext)) return -EBADMSG;
+    size_t plain_size = 0U;
+    rc = mdp_crypto_aead_open(credential_key_id, record.nonce, record.ciphertext, record.length,
+                              config_aad, sizeof(config_aad)-1U, (uint8_t *)persisted,
+                              sizeof(*persisted), &plain_size);
+    if (rc != 0) return rc;
+    if (plain_size != sizeof(*persisted) || persisted->magic != MDP_WIFI_CFG_MAGIC ||
+        memchr(persisted->ssid, '\0', sizeof(persisted->ssid)) == NULL ||
+        memchr(persisted->wifi_password, '\0', sizeof(persisted->wifi_password)) == NULL ||
+        memchr(persisted->ward_url, '\0', sizeof(persisted->ward_url)) == NULL ||
+        memchr(persisted->fallback_url, '\0', sizeof(persisted->fallback_url)) == NULL) {
+        wipe_password((char *)persisted, sizeof(*persisted));
         return -EBADMSG;
     }
     return 0;
-#else
-    (void)persisted;
-    return -ENOENT;
-#endif
 }
 
 static void cached_from_persisted(const struct mdp_device_wifi_persisted *p)
@@ -214,9 +250,12 @@ int mdp_device_wifi_config_apply(const char *ssid,
     if (result != NULL) {
         *result = MDP_DEVICE_WIFI_APPLY_INVALID;
     }
-    if (ssid == NULL || ssid[0] == '\0' || !ready) {
+    if (ssid == NULL || ssid[0] == '\0' || !ready || strnlen(ssid, MDP_WIFI_SSID_MAX + 1U) > MDP_WIFI_SSID_MAX) {
         return -EINVAL;
     }
+
+    rc = persistence_ready();
+    if (rc != 0) return rc;
 
     k_mutex_lock(&cfg_lock, K_FOREVER);
     memset(&previous, 0, sizeof(previous));
@@ -324,22 +363,20 @@ int mdp_device_wifi_config_apply(const char *ssid,
 
 int mdp_device_wifi_config_set_ward_url(const char *ward_url)
 {
-    struct mdp_device_wifi_persisted next;
-
-    if (ward_url == NULL || !ready) {
-        return -EINVAL;
-    }
+    if (!ward_url || !ready || strnlen(ward_url, MDP_DEVICE_WIFI_WARD_URL_MAX) >= MDP_DEVICE_WIFI_WARD_URL_MAX) return -EINVAL;
+    struct mdp_device_wifi_persisted next = {0};
     k_mutex_lock(&cfg_lock, K_FOREVER);
-    strncpy(cached.ward_url, ward_url, sizeof(cached.ward_url) - 1U);
-    memset(&next, 0, sizeof(next));
     next.magic = MDP_WIFI_CFG_MAGIC;
-    strncpy(next.ssid, cached.ssid, sizeof(next.ssid) - 1U);
-    strncpy(next.wifi_password, cached.wifi_password, sizeof(next.wifi_password) - 1U);
+    strncpy(next.ssid, cached.ssid, sizeof(next.ssid)-1U);
+    strncpy(next.wifi_password, cached.wifi_password, sizeof(next.wifi_password)-1U);
     next.open_network = cached.open_network;
-    strncpy(next.ward_url, cached.ward_url, sizeof(next.ward_url) - 1U);
-    strncpy(next.fallback_url, cached.fallback_url, sizeof(next.fallback_url) - 1U);
+    strncpy(next.ward_url, ward_url, sizeof(next.ward_url)-1U);
+    strncpy(next.fallback_url, cached.fallback_url, sizeof(next.fallback_url)-1U);
+    int rc = persist_save(&next);
+    if (rc == 0) cached_from_persisted(&next);
+    wipe_password((char *)&next, sizeof(next));
     k_mutex_unlock(&cfg_lock);
-    return persist_save(&next);
+    return rc;
 }
 
 int mdp_device_wifi_config_connect_stored(void)
@@ -360,6 +397,7 @@ int mdp_device_wifi_config_connect_stored(void)
 }
 
 #else /* stubs */
+int mdp_device_wifi_config_set_key_id(uint32_t id) { (void)id; return -ENOTSUP; }
 
 int mdp_device_wifi_config_init(void) { return 0; }
 int mdp_device_wifi_config_load(struct mdp_device_wifi_config *out)

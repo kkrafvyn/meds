@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-19",
+  "inputs": {
+    "MDP-BAT01.kicad_pcb": "ad01a05cbc183ab9596e90793bd2453e6ce55eac1319ac3ecb596c483bb8bd9b",
+    "MDP-BAT01.kicad_sch": "41ab671fbf9fe144e90a6293c382ff26effef27ca1f57db4cd7038debb91fd29",
+    "MDP-BAT01.kicad_pro": "e974c7ef615d7443e5dec52364e24362bf589a1231dc76a46a9b71197a5bca31"
+  },
+  "scope": "Native CAD-rule check inputs; not circuit verification"
+}

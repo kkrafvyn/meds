@@ -1,0 +1,1650 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app
+-- CMake version: 4.4.3
+-- Found Python3: C:/Users/ponk3/mdp-zephyr/.venv/Scripts/python.exe (found suitable version "3.12.10", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: C:/Users/ponk3/mdp-zephyr/zephyr/.cache
+-- Zephyr version: 4.5.0 (C:/Users/ponk3/mdp-zephyr/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: esp32s3_devkitc, qualifiers: esp32s3/procpu
+-- ZEPHYR_TOOLCHAIN_VARIANT not set, trying to locate Zephyr SDK
+-- Found host-tools: zephyr 1.0.1 (C:/Users/ponk3/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (C:/Users/ponk3/zephyr-sdk-1.0.1)
+-- Found Dtc: C:/Users/ponk3/AppData/Local/Microsoft/WinGet/Packages/oss-winget.dtc_Microsoft.Winget.Source_8wekyb3d8bbwe/usr/bin/dtc.exe (found suitable version "1.6.1", minimum required is "1.4.6")
+-- Found BOARD.dts: C:/Users/ponk3/mdp-zephyr/zephyr/boards/espressif/esp32s3_devkitc/esp32s3_devkitc_procpu.dts
+-- Found devicetree overlay: C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/esp32s3_devkitc_esp32s3_procpu.overlay
+-- Generated zephyr.dts: C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/zephyr.dts
+-- Generated pickled edt: C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/edt.pickle
+-- Generated devicetree_generated.h: C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/Kconfig
+Loaded configuration 'C:/Users/ponk3/mdp-zephyr/zephyr/boards/espressif/esp32s3_devkitc/esp32s3_devkitc_procpu_defconfig'
+Merged configuration 'C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/prj.conf'
+Merged configuration 'C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/boards/esp32s3_devkitc_esp32s3_procpu.conf'
+Configuration saved to 'C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/.config'
+Kconfig header saved to 'C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: C:/Users/ponk3/zephyr-sdk-1.0.1/gnu/xtensa-espressif_esp32s3_zephyr-elf/xtensa-espressif_esp32s3_zephyr-elf/bin/ld.bfd.exe (found version "2.43.1")
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/Users/ponk3/zephyr-sdk-1.0.1/gnu/xtensa-espressif_esp32s3_zephyr-elf/bin/xtensa-espressif_esp32s3_zephyr-elf-gcc.exe
+-- Espressif HAL path: C:/Users/ponk3/mdp-zephyr/modules/hal/espressif
+-- Image partition address: 0x0
+-- Found Python3: C:/Users/ponk3/mdp-zephyr/.venv/Scripts/python.exe (found version "3.12.10") found components: Interpreter
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- Found gen_kobject_list: C:/Users/ponk3/mdp-zephyr/zephyr/scripts/build/gen_kobject_list.py
+CMake Warning at C:/Users/ponk3/mdp-zephyr/zephyr/CMakeLists.txt:2358 (message):
+  __ASSERT() statements are globally ENABLED
+
+
+-- MDP-OS product profile: reference
+-- MDP-OS Zephyr board target: esp32s3_devkitc
+-- Configuring done (25.1s)
+-- Generating done (3.4s)
+-- Build files have been written to: C:/Users/ponk3/Desktop/meds/builds/audit19
+-- west build: building application
+[1/747] Generating ../../../../include/generated/zephyr/core-isa-dM.h
+[2/747] Generating include/generated/zephyr/app_version.h
+[3/747] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (C:/Users/ponk3/mdp-zephyr/zephyr), build: v4.5.0
+[4/747] Generating ../../../../include/generated/xtensa_vectors.ld
+[5/747] Generating ../../../../include/generated/zephyr/zsr.h
+[6/747] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[7/747] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[8/747] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[9/747] Generating include/generated/zephyr/driver-validation.h
+[10/747] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[11/747] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[12/747] Generating ../../include/generated/zephyr/heap_constants.h
+[13/747] Building C object zephyr/CMakeFiles/offsets.dir/arch/xtensa/core/offsets/offsets.c.obj
+[14/747] Generating include/generated/zephyr/offsets.h
+[15/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/CMakeFiles/everest.dir/library/x25519.c.obj
+[16/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/everest/CMakeFiles/everest.dir/library/Hacl_Curve25519_joined.c.obj
+[17/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aes.c.obj
+[18/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aesni.c.obj
+[19/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum.c.obj
+[20/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/CMakeFiles/p256-m.dir/p256-m_driver_entrypoints.c.obj
+[21/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aesce.c.obj
+[22/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/p256-m/CMakeFiles/p256-m.dir/p256-m/p256-m.c.obj
+[23/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum_core.c.obj
+[24/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/aria.c.obj
+[25/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum_mod_raw.c.obj
+[26/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/bignum_mod.c.obj
+[27/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/camellia.c.obj
+[28/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/chacha20.c.obj
+[29/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/block_cipher.c.obj
+[30/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/cipher.c.obj
+[31/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/chacha20_neon.c.obj
+[32/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ccm.c.obj
+[33/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/chachapoly.c.obj
+[34/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/cipher_wrap.c.obj
+[35/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecp_curves_new.c.obj
+[36/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/cmac.c.obj
+[37/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ctr_drbg.c.obj
+[38/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecdsa.c.obj
+[39/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecjpake.c.obj
+[40/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/entropy_poll.c.obj
+[41/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecp.c.obj
+[42/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/entropy.c.obj
+[43/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ecp_curves.c.obj
+[44/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/gcm.c.obj
+[45/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/hmac_drbg.c.obj
+[46/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/md5.c.obj
+[47/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/poly1305.c.obj
+[48/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_cipher.c.obj
+[49/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_aead.c.obj
+[50/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_ffdh.c.obj
+[51/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_ecp.c.obj
+[52/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_mac.c.obj
+[53/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_hash.c.obj
+[54/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_pake.c.obj
+[55/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_rsa.c.obj
+[56/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_util_internal.c.obj
+[57/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/ripemd160.c.obj
+[58/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/psa_crypto_xof.c.obj
+[59/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha1.c.obj
+[60/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/rsa_alt_helpers.c.obj
+[61/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/rsa.c.obj
+[62/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha256.c.obj
+[63/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha3.c.obj
+[64/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp/CMakeFiles/pqcp.dir/src/wrap_mldsa_native.c.obj
+[65/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/CMakeFiles/builtin.dir/src/sha512.c.obj
+[66/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/lmots.c.obj
+[67/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp/CMakeFiles/pqcp.dir/src/psa_crypto_mldsa.c.obj
+[68/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/nist_kw.c.obj
+[69/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/lms.c.obj
+[70/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/md.c.obj
+[71/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/pk.c.obj
+[72/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/pk_rsa.c.obj
+[73/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/pk_ecc.c.obj
+[74/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/pkparse.c.obj
+[75/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/pk_wrap.c.obj
+[76/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/extras/CMakeFiles/extras.dir/pkwrite.c.obj
+[77/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/platform/CMakeFiles/platform.dir/memory_buffer_alloc.c.obj
+[78/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeFiles/utilities.dir/asn1parse.c.obj
+[79/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/platform/CMakeFiles/platform.dir/threading.c.obj
+[80/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/platform/CMakeFiles/platform.dir/platform_util.c.obj
+[81/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeFiles/utilities.dir/asn1write.c.obj
+[82/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/platform/CMakeFiles/platform.dir/platform.c.obj
+[83/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeFiles/utilities.dir/base64.c.obj
+[84/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeFiles/utilities.dir/constant_time.c.obj
+[85/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeFiles/utilities.dir/pem.c.obj
+[86/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeFiles/utilities.dir/oid.c.obj
+[87/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/utilities/CMakeFiles/utilities.dir/pkcs5.c.obj
+[88/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_random.c.obj
+[89/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_client.c.obj
+[90/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_its_file.c.obj
+[91/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_storage.c.obj
+[92/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto_slot_management.c.obj
+[93/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/tf_psa_crypto_version.c.obj
+[94/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_util.c.obj
+[95/747] Generating ../../../../include/generated/posix/strsignal_table.h
+[96/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/mbedtls_config.c.obj
+[97/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/tf_psa_crypto_config.c.obj
+[98/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/C_/Users/ponk3/mdp-zephyr/modules/crypto/tf-psa-crypto/dispatch/psa_crypto_driver_wrappers_no_static.c.obj
+[99/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/error.c.obj
+[100/747] Building C object modules/mbedtls/mbedtls/tf-psa-crypto/core/CMakeFiles/tfpsacrypto.dir/psa_crypto.c.obj
+[101/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/pkcs7.c.obj
+[102/747] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[103/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crl.c.obj
+[104/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509.c.obj
+[105/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crt.c.obj
+[106/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_create.c.obj
+[107/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_csr.c.obj
+[108/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_oid.c.obj
+[109/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write.c.obj
+[110/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_crt.c.obj
+[111/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_csr.c.obj
+[112/747] Building C object CMakeFiles/app.dir/src/acquisition/mdp_calibration.c.obj
+[113/747] Building C object CMakeFiles/app.dir/src/core/mdp_measurement.c.obj
+[114/747] Linking C static library modules\mbedtls\mbedtls\tf-psa-crypto\core\libtfpsacrypto.a
+[115/747] Building C object CMakeFiles/app.dir/src/core/mdp_event.c.obj
+[116/747] Building C object CMakeFiles/app.dir/src/core/mdp_profile.c.obj
+[117/747] Building C object CMakeFiles/app.dir/src/core/mdp_board_status.c.obj
+[118/747] Building C object CMakeFiles/app.dir/src/acquisition/mdp_acquisition_stream.c.obj
+[119/747] Building C object CMakeFiles/app.dir/src/acquisition/mdp_acquisition_buffer.c.obj
+[120/747] Building C object CMakeFiles/app.dir/src/acquisition/mdp_acquisition.c.obj
+[121/747] Building C object CMakeFiles/app.dir/src/ai/mdp_ai_model_store.c.obj
+[122/747] Building C object CMakeFiles/app.dir/src/ai/mdp_ai_micro.c.obj
+[123/747] Building C object CMakeFiles/app.dir/src/acquisition/mdp_zephyr_adc.c.obj
+[124/747] Building C object CMakeFiles/app.dir/src/main.c.obj
+[125/747] Building C object CMakeFiles/app.dir/src/ai/mdp_ai.c.obj
+[126/747] Building C object CMakeFiles/app.dir/src/services/mdp_device_wifi_config.c.obj
+[127/747] Building C object CMakeFiles/app.dir/src/services/mdp_connectivity.c.obj
+[128/747] Building C object CMakeFiles/app.dir/src/services/mdp_wifi_reconnect.c.obj
+[129/747] Building C object CMakeFiles/app.dir/src/services/mdp_wifi.c.obj
+[130/747] Building C object CMakeFiles/app.dir/src/services/mdp_wifi_ap.c.obj
+[131/747] Building C object CMakeFiles/app.dir/src/services/mdp_inventory.c.obj
+[132/747] Building C object CMakeFiles/app.dir/src/services/mdp_offline.c.obj
+[133/747] Building C object CMakeFiles/app.dir/src/services/mdp_ble_gatt.c.obj
+[134/747] Building C object CMakeFiles/app.dir/src/services/mdp_display.c.obj
+[135/747] Building C object CMakeFiles/app.dir/src/services/mdp_display_power.c.obj
+[136/747] Building C object CMakeFiles/app.dir/src/services/mdp_http_portal.c.obj
+[137/747] Building C object CMakeFiles/app.dir/src/services/mdp_display_multi.c.obj
+[138/747] Building C object CMakeFiles/app.dir/src/ui/mdp_waveform_view.c.obj
+[139/747] Building C object CMakeFiles/app.dir/src/services/mdp_comm.c.obj
+[140/747] Building C object CMakeFiles/app.dir/src/services/mdp_security.c.obj
+[141/747] Building C object CMakeFiles/app.dir/src/ui/mdp_ui.c.obj
+[142/747] Building C object CMakeFiles/app.dir/src/services/mdp_ota_lifecycle.c.obj
+[143/747] Building C object CMakeFiles/app.dir/src/services/mdp_ota_manifest.c.obj
+[144/747] Building C object CMakeFiles/app.dir/src/services/mdp_device_identity.c.obj
+[145/747] Building C object CMakeFiles/app.dir/src/services/mdp_matter.c.obj
+[146/747] Building C object CMakeFiles/app.dir/src/services/mdp_zigbee.c.obj
+[147/747] Building C object CMakeFiles/app.dir/src/services/mdp_cellular_modem.c.obj
+[148/747] Building C object CMakeFiles/app.dir/src/services/mdp_connectivity_manager.c.obj
+[149/747] Building C object CMakeFiles/app.dir/src/services/mdp_key_lifecycle.c.obj
+[150/747] Building C object CMakeFiles/app.dir/src/services/mdp_crypto.c.obj
+[151/747] Building C object CMakeFiles/app.dir/src/services/mdp_security_log.c.obj
+[152/747] Building C object CMakeFiles/app.dir/src/services/mdp_sensor_plausibility.c.obj
+[153/747] Building C object CMakeFiles/app.dir/src/services/mdp_safe_state.c.obj
+[154/747] Building C object CMakeFiles/app.dir/src/services/mdp_power_recovery.c.obj
+[155/747] Building C object CMakeFiles/app.dir/src/ai/mdp_ai_preprocess.c.obj
+[156/747] Building C object CMakeFiles/app.dir/src/ai/mdp_ai_model_deploy.c.obj
+[157/747] Building C object CMakeFiles/app.dir/src/services/mdp_factory_diagnostics.c.obj
+[158/747] Building C object CMakeFiles/app.dir/src/services/mdp_provisioning.c.obj
+[159/747] Building C object CMakeFiles/app.dir/src/services/mdp_production_trace.c.obj
+[160/747] Building C object CMakeFiles/app.dir/src/dsp/mdp_dsp_dc.c.obj
+[161/747] Building C object CMakeFiles/app.dir/src/services/mdp_fleet_rdm.c.obj
+[162/747] Building C object CMakeFiles/app.dir/src/dsp/mdp_dsp_peak.c.obj
+[163/747] Building C object CMakeFiles/app.dir/src/dsp/mdp_dsp_biquad.c.obj
+[164/747] Building C object CMakeFiles/app.dir/src/dsp/mdp_dsp_stats.c.obj
+[165/747] Building C object CMakeFiles/app.dir/src/services/mdp_zephyr_nvs.c.obj
+[166/747] Building C object CMakeFiles/app.dir/src/services/mdp_ota_mcuboot.c.obj
+[167/747] Building C object CMakeFiles/app.dir/src/services/mdp_watchdog_zephyr.c.obj
+[168/747] Building C object CMakeFiles/app.dir/src/services/mdp_config.c.obj
+[169/747] Building C object CMakeFiles/app.dir/src/services/mdp_time.c.obj
+[170/747] Building C object CMakeFiles/app.dir/src/services/mdp_config_shell.c.obj
+[171/747] Building C object CMakeFiles/app.dir/src/services/mdp_storage.c.obj
+[172/747] Building C object CMakeFiles/app.dir/src/services/mdp_zephyr_can.c.obj
+[173/747] Building C object CMakeFiles/app.dir/src/services/mdp_alarm_gpio.c.obj
+[174/747] Building C object CMakeFiles/app.dir/src/services/mdp_credential_psa.c.obj
+[175/747] Building C object CMakeFiles/app.dir/src/services/mdp_zephyr_rs485.c.obj
+[176/747] Building C object CMakeFiles/app.dir/src/services/mdp_health.c.obj
+[177/747] Building C object CMakeFiles/app.dir/src/services/mdp_alarm_supervisor.c.obj
+[178/747] Building C object CMakeFiles/app.dir/src/services/mdp_alarm.c.obj
+[179/747] Building C object CMakeFiles/app.dir/src/sensors/mdp_sensor_health.c.obj
+[180/747] Building C object CMakeFiles/app.dir/src/services/mdp_safety.c.obj
+[181/747] Building C object CMakeFiles/app.dir/src/services/mdp_alarm_supervisor_gpio.c.obj
+[182/747] Building C object CMakeFiles/app.dir/src/services/mdp_safety_runtime.c.obj
+[183/747] Building C object CMakeFiles/app.dir/src/sensors/mdp_sensor_profile.c.obj
+[184/747] Building C object CMakeFiles/app.dir/src/sensors/mdp_sensor.c.obj
+[185/747] Building C object CMakeFiles/app.dir/src/boards/mdp_board_security_esp32s3.c.obj
+[186/747] Building C object CMakeFiles/app.dir/src/sensors/mdp_sensor_discovery.c.obj
+[187/747] Building C object CMakeFiles/app.dir/src/boards/mdp_board_security.c.obj
+[188/747] Building C object CMakeFiles/app.dir/src/sensors/mdp_stream.c.obj
+[189/747] Building C object CMakeFiles/app.dir/src/sensors/mdp_zephyr_sensor.c.obj
+[190/747] Building C object CMakeFiles/app.dir/src/boards/mdp_board_zephyr.c.obj
+[191/747] Building C object CMakeFiles/app.dir/src/boards/mdp_board_sensors_zephyr.c.obj
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/boards/mdp_board_sensors_zephyr.c:466:12: warning: 'register_one' defined but not used [-Wunused-function]
+  466 | static int register_one(struct mdp_sensor_device *sensor)
+      |            ^~~~~~~~~~~~
+[192/747] Building C object CMakeFiles/app.dir/src/services/mdp_ble_privacy.c.obj
+[193/747] Building C object CMakeFiles/app.dir/src/services/mdp_wifi_credentials_store.c.obj
+[194/747] Building C object CMakeFiles/app.dir/src/boards/mdp_pinmux_soc.c.obj
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/boards/mdp_pinmux_soc.c:21:12: warning: 'add_route' defined but not used [-Wunused-function]
+   21 | static int add_route(uint16_t pin, enum mdp_pin_function function,
+      |            ^~~~~~~~~
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/boards/mdp_pinmux_soc.c:9:12: warning: 'add_pin' defined but not used [-Wunused-function]
+    9 | static int add_pin(uint16_t number, const char *name, uint32_t capabilities,
+      |            ^~~~~~~
+[195/747] Building C object CMakeFiles/app.dir/src/services/mdp_ethernet_link.c.obj
+[196/747] Building C object CMakeFiles/app.dir/src/services/mdp_meddata.c.obj
+[197/747] Building C object CMakeFiles/app.dir/src/boards/mdp_pinmux.c.obj
+[198/747] Building C object CMakeFiles/app.dir/src/core/mdp_service.c.obj
+[199/747] Building C object CMakeFiles/app.dir/src/services/mdp_rbac.c.obj
+[200/747] Building C object CMakeFiles/app.dir/src/services/mdp_appfw.c.obj
+[201/747] Building C object CMakeFiles/app.dir/src/services/mdp_actuator_guard.c.obj
+[202/747] Building C object CMakeFiles/app.dir/src/services/mdp_power.c.obj
+[203/747] Building C object CMakeFiles/app.dir/src/ai/mdp_ai_monitor.c.obj
+[204/747] Building C object CMakeFiles/app.dir/src/acquisition/mdp_sensor_fusion.c.obj
+[205/747] Building C object CMakeFiles/app.dir/src/services/mdp_schedule.c.obj
+[206/747] Building C object CMakeFiles/app.dir/src/core/mdp_product_register.c.obj
+[207/747] Building C object CMakeFiles/app.dir/src/ai/mdp_ai_provenance.c.obj
+[208/747] Building C object CMakeFiles/app.dir/src/core/mdp_work_role.c.obj
+[209/747] Building C object CMakeFiles/app.dir/src/services/mdp_proto_client.c.obj
+[210/747] Building C object CMakeFiles/app.dir/src/ui/mdp_hmi_policy.c.obj
+[211/747] Building C object CMakeFiles/app.dir/src/services/mdp_storage_policy.c.obj
+[212/747] Building C object CMakeFiles/app.dir/src/services/mdp_fleet_ops.c.obj
+[213/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/hash/hash_func32_djb2.c.obj
+[214/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[215/747] Building C object CMakeFiles/app.dir/src/profiles/profile_reference.c.obj
+[216/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/hash/hash_func32_murmur3.c.obj
+[217/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+[218/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[219/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[220/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/mpsc_pbuf.c.obj
+[221/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[222/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[223/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[224/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[225/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[226/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/reboot.c.obj
+[227/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+[228/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+[229/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+[230/747] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+[231/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[232/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[233/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/word_granular_access/word_granular_access_string.c.obj
+[234/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+[235/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+[236/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+[237/747] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+[238/747] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/common/instr_mem.c.obj
+[239/747] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/common/soc_ptr_check.c.obj
+[240/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_cache.c.obj
+[241/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/debug/zassert/zassert.c.obj
+[242/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_mgmt.c.obj
+[243/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_core.c.obj
+[244/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_msg.c.obj
+[245/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_output.c.obj
+[246/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+[247/747] Building ASM object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/common/windowspill_asm.S.obj
+[248/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/backends/log_backend_uart.c.obj
+[249/747] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/esp32s3/esp32s3-mp.c.obj
+[250/747] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/esp32s3/soc.c.obj
+[251/747] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/net/lib/utils/addr_utils.c.obj
+[252/747] Building C object zephyr/CMakeFiles/zephyr.dir/drivers/flash/flash_util.c.obj
+[253/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/efuse/esp32s3/esp_efuse_table.c.obj
+[254/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/efuse/src/esp_efuse_api.c.obj
+[255/747] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/esp32s3/hw_init.c.obj
+[256/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/efuse/esp32s3/esp_efuse_fields.c.obj
+[257/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/efuse/src/esp_efuse_fields.c.obj
+[258/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/efuse/src/esp_efuse_utility.c.obj
+[259/747] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/common/loader.c.obj
+[260/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/efuse/esp32s3/esp_efuse_utility.c.obj
+[261/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/efuse/src/efuse_controller/keys/with_key_purposes/esp_efuse_api_key.c.obj
+[262/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_mspi/spi_flash_encrypt_hal_iram.c.obj
+[263/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/esp_gpio_reserve.c.obj
+[264/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/bootloader_support/src/flash_encrypt.c.obj
+[265/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_mspi/spi_flash_hal_gpspi.c.obj
+[266/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_mspi/spi_flash_hal.c.obj
+[267/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_mspi/spi_flash_hal_iram.c.obj
+[268/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/esp32s3/spi_flash_oct_flash_init.c.obj
+[269/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/flash_mmap.c.obj
+[270/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_boya.c.obj
+[271/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/memspi_host_driver.c.obj
+[272/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/esp_flash_api.c.obj
+[273/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/esp_flash_spi_init.c.obj
+[274/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_drivers.c.obj
+[275/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/flash_ops.c.obj
+[276/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_gd.c.obj
+[277/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_issi.c.obj
+[278/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_th.c.obj
+[279/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_generic.c.obj
+[280/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_mxic.c.obj
+[281/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_mxic_opi.c.obj
+[282/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_chip_winbond.c.obj
+[283/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_hpm_enable.c.obj
+[284/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_os_func_noos.c.obj
+[285/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_wrap.c.obj
+[286/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_uart/uart_hal.c.obj
+[287/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_uart/uart_hal_iram.c.obj
+[288/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/spi_flash_os_func_app.c.obj
+[289/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_gpspi/esp32s3/spi_periph.c.obj
+[290/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/spi_flash/cache_utils.c.obj
+[291/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_gpspi/spi_hal.c.obj
+[292/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_dma/gdma_hal_top.c.obj
+[293/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_security/mpu_hal.c.obj
+[294/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_i2c/i2c_hal_iram.c.obj
+[295/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_gpspi/spi_hal_iram.c.obj
+[296/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_i2c/i2c_hal.c.obj
+[297/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/bootloader_support/src/bootloader_clock_init.c.obj
+[298/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_dma/gdma_hal_ahb_v1.c.obj
+[299/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_ana_conv/esp32s3/temperature_sensor_periph.c.obj
+[300/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/common/console_init.c.obj
+[301/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/bootloader_support/bootloader_flash/src/flash_qio_mode.c.obj
+[302/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_gpio/esp32s3/rtc_io_periph.c.obj
+[303/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/common/soc_init.c.obj
+[304/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_systimer/systimer_hal.c.obj
+[305/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c.obj
+[306/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_gpio/rtc_io_hal.c.obj
+[307/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_wdt/wdt_hal_iram.c.obj
+[308/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_wdt/xt_wdt_hal.c.obj
+[309/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_ana_conv/temperature_sensor_hal.c.obj
+[310/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_clock/esp32s3/clk_tree_hal.c.obj
+[311/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_driver_gpio/src/rtc_io.c.obj
+[312/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/clk_ctrl_os.c.obj
+[313/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/cpu.c.obj
+[314/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/adc_share_hw_ctrl.c.obj
+[315/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/esp_memory_utils.c.obj
+[316/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/mac_addr.c.obj
+[317/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/esp_clk.c.obj
+[318/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/mspi/mspi_timing_tuning/port/esp32s3/mspi_timing_config.c.obj
+[319/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/hw_random.c.obj
+[320/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/cpu_region_protect.c.obj
+[321/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/mspi/mspi_timing_tuning/mspi_timing_tuning.c.obj
+[322/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/mspi/mspi_timing_tuning/port/esp32s3/mspi_timing_by_mspi_delay.c.obj
+[323/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/esp_clk_tree.c.obj
+[324/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/esp_cpu_intr.c.obj
+[325/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/rtc_time.c.obj
+[326/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/io_mux.c.obj
+[327/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/rtc_clk_init.c.obj
+[328/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/rtc_clk.c.obj
+[329/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/sar_periph_ctrl.c.obj
+[330/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/rtc_sleep.c.obj
+[331/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/systimer.c.obj
+[332/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp32s3/rtc_init.c.obj
+[333/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hal_ana_conv/adc_hal_common.c.obj
+[334/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/sar_periph_ctrl_common.c.obj
+[335/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/regi2c_ctrl.c.obj
+[336/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/periph_ctrl.c.obj
+[337/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/port/esp_clk_tree_common.c.obj
+[338/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/rtc_module.c.obj
+[339/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/sleep_cache.c.obj
+[340/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_mm/esp_cache_msync.c.obj
+[341/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/sar_tsens_ctrl.c.obj
+[342/747] Building ASM object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_cache_writeback_esp32s3.S.obj
+[343/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_mm/port/esp32s3/ext_mem_layout.c.obj
+[344/747] Building ASM object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_longjmp.S.obj
+[345/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_crc.c.obj
+[346/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_cache_esp32s2_esp32s3.c.obj
+[347/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_mm/esp_cache_utils.c.obj
+[348/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_gpio.c.obj
+[349/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_mm/esp_mmu_map.c.obj
+[350/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_efuse.c.obj
+[351/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_print.c.obj
+[352/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_sys.c.obj
+[353/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_serial_output.c.obj
+[354/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_rom/patches/esp_rom_spiflash.c.obj
+[355/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_system/port/soc/esp32s3/reset_reason.c.obj
+[356/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_system/esp_err.c.obj
+[357/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_hw_support/sleep_modes.c.obj
+[358/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_timer/src/esp_timer.c.obj
+[359/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_timer/src/ets_timer_legacy.c.obj
+[360/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_timer/src/esp_timer_impl_common.c.obj
+[361/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_timer/src/esp_timer_init.c.obj
+[362/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/hal/esp32s3/efuse_hal.c.obj
+[363/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_system/port/soc/esp32s3/clk.c.obj
+[364/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_timer/src/esp_timer_impl_systimer.c.obj
+[365/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_system/port/soc/esp32s3/system_internal.c.obj
+[366/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/hal/cache_hal.c.obj
+[367/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/hal/efuse_hal.c.obj
+[368/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/soc/esp32s3/gpio_periph.c.obj
+[369/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/port/heap/heap_caps_zephyr.c.obj
+[370/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/hal/mmu_hal.c.obj
+[371/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/common/flash_init.c.obj
+[372/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/common/esp_restart.c.obj
+[373/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/port/bootloader/bootloader_flash.c.obj
+[374/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/esp32s3/src/soc_flash_init.c.obj
+[375/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/esp32s3/src/soc_random.c.obj
+[376/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_phy/src/lib_printf.c.obj
+[377/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/esp32s3/src/soc_init.c.obj
+[378/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_phy/esp32s3/phy_init_data.c.obj
+[379/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_phy/src/phy_override.c.obj
+[380/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/zephyr/port/stubs/wifi_compat_stubs.c.obj
+[381/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_phy/src/phy_common.c.obj
+[382/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_wifi/regulatory/esp_wifi_regulatory.c.obj
+[383/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_phy/src/phy_init.c.obj
+[384/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_coex/esp32s3/esp_coex_adapter.c.obj
+[385/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_wifi/src/lib_printf.c.obj
+[386/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_wifi/src/wifi_init.c.obj
+[387/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/port/os_xtensa.c.obj
+[388/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/esp_wifi/esp32s3/esp_adapter.c.obj
+[389/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/port/eloop.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/port/eloop.c:14:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[390/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/common/sae.c.obj
+[391/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/ap_config.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/ap_config.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[392/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/ieee802_1x.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/ieee802_1x.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[393/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/wpa_auth_ie.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/wpa_auth_ie.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[394/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/pmksa_cache_auth.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/pmksa_cache_auth.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[395/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/sta_info.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/sta_info.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[396/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/comeback_token.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/comeback_token.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[397/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/wpa_auth.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/wpa_auth.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[398/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/ieee802_11.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/ap/ieee802_11.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[399/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/common/dragonfly.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/common/dragonfly.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[400/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/bitfield.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/bitfield.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[401/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-siv.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-siv.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[402/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-kdf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-kdf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[403/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/common/wpa_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/common/wpa_common.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[404/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/ccmp.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/ccmp.c:11:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[405/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-gcm.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-gcm.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[406/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/dh_group5.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/dh_group5.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[407/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_ops.c.obj
+[408/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/dh_groups.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/dh_groups.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[409/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/ms_funcs.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/ms_funcs.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[410/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-tlsprf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-tlsprf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[411/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha384-tlsprf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha384-tlsprf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[412/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-prf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-prf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[413/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha384-prf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha384-prf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[414/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-tlsprf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-tlsprf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[415/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-prf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-prf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[416/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/md4-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/md4-internal.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[417/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-tprf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-tprf.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[418/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_common/eap_wsc_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_common/eap_wsc_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[419/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/chap.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/chap.c:8:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[420/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/common/ieee802_11_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/common/ieee802_11_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[421/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_peap_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_peap_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[422/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[423/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_mschapv2.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/wpa.h:14,
+                 from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_mschapv2.c:12:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[424/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap.c:21:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[425/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_peap.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_peap.c:8:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[426/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_tls.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_tls.c:8:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[427/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_tls_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_tls_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[428/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/mschapv2.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/mschapv2.c:7:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[429/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_ttls.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_ttls.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[430/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_fast_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_fast_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[431/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/pmksa_cache.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/pmksa_cache.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[432/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_fast.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/eap_peer/eap_fast.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[433/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[434/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/wpa_ie.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/wpa_ie.c:16:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[435/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/ext_password.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/ext_password.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[436/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/uuid.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/uuid.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[437/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/wpabuf.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/wpabuf.c:15:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[438/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/wpa_debug.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/wpa_debug.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[439/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/wpa.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/wpa.c:15:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[440/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/json.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/json.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[441/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[442/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wpa2_api_port.c.obj
+[443/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_attr_build.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_attr_build.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[444/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_attr_process.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_attr_process.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[445/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_attr_parse.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_attr_parse.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[446/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wpa3.c.obj
+[447/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_dev_attr.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_dev_attr.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[448/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[449/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_enrollee.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/wps/wps_enrollee.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[450/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_eap_client.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_eap_client.c:11:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[451/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wpas_glue.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wpas_glue.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[452/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wpa_main.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wpa_main.c:7:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[453/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_owe.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/rsn_supp/wpa.h:14,
+                 from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_owe.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[454/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_common.c:7:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[455/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/asn1.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/asn1.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[456/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wps.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_wps.c:24:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[457/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_hostap.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/esp_supplicant/src/esp_hostap.c:7:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[458/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/bignum.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/bignum.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[459/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/pkcs1.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/pkcs1.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[460/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/pkcs8.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/pkcs8.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[461/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/pkcs5.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/pkcs5.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[462/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/rsa.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/rsa.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[463/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/tls_internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/tls_internal.c:12:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[464/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[465/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client_read.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client_read.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[466/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_common.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_common.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[467/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_cred.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_cred.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[468/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client_write.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client_write.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[469/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_record.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_record.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[470/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client_ocsp.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/tlsv1_client_ocsp.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[471/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/rc4.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/rc4.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[472/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-ctr.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-ctr.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[473/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-cbc.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-cbc.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[474/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/x509v3.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/tls/x509v3.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[475/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-ccm.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-ccm.c:11:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[476/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-internal-enc.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-internal-enc.c:17:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[477/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-internal-dec.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-internal-dec.c:17:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[478/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-omac1.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-omac1.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[479/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-internal.c:17:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[480/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-unwrap.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-unwrap.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[481/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal-modexp.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal-modexp.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[482/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal-rsa.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal-rsa.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[483/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-wrap.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/aes-wrap.c:10:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[484/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal-cipher.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal-cipher.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[485/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/crypto_internal.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[486/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/des-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/des-internal.c:11:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[487/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/md5-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/md5-internal.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[488/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/md5.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/md5.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[489/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-internal.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[490/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-pbkdf2.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1-pbkdf2.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[491/747] Generating linker_zephyr_pre0.cmd
+[492/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha384-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha384-internal.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[493/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256-internal.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[494/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha256.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[495/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha1.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[496/747] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/sem.c.obj
+[497/747] Building C object zephyr/CMakeFiles/zephyr.dir/C_/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha512-internal.c.obj
+In file included from C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/crypto/sha512-internal.c:9:
+C:/Users/ponk3/mdp-zephyr/modules/hal/espressif/components/wpa_supplicant/src/utils/includes.h:26:9: warning: "CONFIG_NO_RANDOM_POOL" redefined
+   26 | #define CONFIG_NO_RANDOM_POOL
+      |         ^~~~~~~~~~~~~~~~~~~~~
+In file included from <command-line>:
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/autoconf.h:546:9: note: this is the location of the previous definition
+  546 | #define CONFIG_NO_RANDOM_POOL 1
+      |         ^~~~~~~~~~~~~~~~~~~~~
+[498/747] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/thread_entry.c.obj
+[499/747] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[500/747] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+[501/747] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/xtensa_asm2_util.S.obj
+[502/747] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/dynamic_isr.c.obj
+[503/747] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/instr_mem.c.obj
+[504/747] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/window_vectors.S.obj
+[505/747] Linking C static library zephyr\arch\common\libisr_tables.a
+[506/747] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/debug_helpers_asm.S.obj
+[507/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/cpu_idle.c.obj
+[508/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/instr_mem.c.obj
+[509/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/fatal.c.obj
+[510/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/irq_manage.c.obj
+[511/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/prep_c.c.obj
+[512/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/thread.c.obj
+[513/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/xtensa_backtrace.c.obj
+[514/747] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[515/747] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[516/747] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/vector_handlers.c.obj
+[517/747] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[518/747] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[519/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[520/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[521/747] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[522/747] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[523/747] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[524/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/calloc.c.obj
+[525/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/reallocarray.c.obj
+[526/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[527/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdio/remove.c.obj
+[528/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/thrd/once.c.obj
+[529/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/thrd/cnd.c.obj
+[530/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/errno/errno.c.obj
+[531/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/thrd/mtx.c.obj
+[532/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/thrd/tss.c.obj
+[533/747] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/thrd/thrd.c.obj
+[534/747] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf_simple.c.obj
+[535/747] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf.c.obj
+[536/747] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_fdtable.c.obj
+[537/747] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_file_vmethods.c.obj
+[538/747] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/fnmatch.c.obj
+[539/747] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_poll.c.obj
+[540/747] Building C object zephyr/subsys/portability/posix/eventfd/CMakeFiles/subsys__portability__posix__eventfd.dir/eventfd.c.obj
+[541/747] Building C object zephyr/subsys/fs/CMakeFiles/subsys__fs.dir/fs_impl.c.obj
+[542/747] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_eventfd.c.obj
+[543/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/aio.c.obj
+[544/747] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_select.c.obj
+[545/747] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getopt_shim.c.obj
+[546/747] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getentropy.c.obj
+[547/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/perror.c.obj
+[548/747] Building C object zephyr/subsys/fs/CMakeFiles/subsys__fs.dir/fs.c.obj
+[549/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/mprotect.c.obj
+[550/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/file_system_r.c.obj
+[551/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/barrier.c.obj
+[552/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/clock_selection.c.obj
+[553/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/fs.c.obj
+[554/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/device_io.c.obj
+[555/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/env.c.obj
+[556/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/fd_mgmt.c.obj
+[557/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/mmap.c.obj
+[558/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/sleep.c.obj
+[559/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/multi_process.c.obj
+[560/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/net.c.obj
+[561/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/signal.c.obj
+[562/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/confstr.c.obj
+[563/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/sysconf.c.obj
+[564/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/uname.c.obj
+[565/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/timespec_to_timeout.c.obj
+[566/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/env_common.c.obj
+[567/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/clock.c.obj
+[568/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/spinlock.c.obj
+[569/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/timer.c.obj
+[570/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/grp.c.obj
+[571/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/mlockall.c.obj
+[572/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/rwlock.c.obj
+[573/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/pwd.c.obj
+[574/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/semaphore.c.obj
+[575/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/fsync.c.obj
+[576/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/mutex.c.obj
+[577/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/cond.c.obj
+[578/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/key.c.obj
+[579/747] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_entropy_device.c.obj
+[580/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/hostname.c.obj
+[581/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/mlock.c.obj
+[582/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/xsi_single_process.c.obj
+[583/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/shm.c.obj
+[584/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/getaddrinfo.c.obj
+[585/747] Building C object zephyr/subsys/portability/posix/options/CMakeFiles/subsys__portability__posix__options.dir/pthread.c.obj
+[586/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/getnameinfo.c.obj
+[587/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets_misc.c.obj
+[588/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets.c.obj
+[589/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets_packet.c.obj
+[590/747] Building C object zephyr/subsys/net/l2/ethernet/CMakeFiles/subsys__net__l2__ethernet.dir/ethernet_mgmt.c.obj
+[591/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/socketpair.c.obj
+[592/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets_service.c.obj
+[593/747] Building C object zephyr/subsys/net/l2/wifi/CMakeFiles/subsys__net__l2__wifi.dir/wifi_nm.c.obj
+[594/747] Building C object zephyr/subsys/net/l2/wifi/CMakeFiles/subsys__net__l2__wifi.dir/wifi_mgmt.c.obj
+[595/747] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets_inet.c.obj
+[596/747] Building C object zephyr/subsys/net/l2/ethernet/CMakeFiles/subsys__net__l2__ethernet.dir/ethernet.c.obj
+[597/747] Building C object zephyr/subsys/net/l2/wifi/CMakeFiles/subsys__net__l2__wifi.dir/wifi_utils.c.obj
+[598/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_timeout.c.obj
+[599/747] Building C object zephyr/subsys/net/l2/ethernet/CMakeFiles/subsys__net__l2__ethernet.dir/arp.c.obj
+[600/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/utils.c.obj
+[601/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_core.c.obj
+[602/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/icmp.c.obj
+[603/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_mgmt.c.obj
+[604/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_tc.c.obj
+[605/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_pkt.c.obj
+[606/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/icmpv4.c.obj
+[607/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/connection.c.obj
+[608/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv4.c.obj
+[609/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_context.c.obj
+[610/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/icmpv6.c.obj
+[611/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/nbr.c.obj
+[612/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/route_ipv4.c.obj
+[613/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv6.c.obj
+[614/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv6_mld.c.obj
+[615/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/packet_socket.c.obj
+[616/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/udp.c.obj
+[617/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/route.c.obj
+[618/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_if.c.obj
+[619/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/route_ipv6.c.obj
+[620/747] Building C object zephyr/drivers/adc/CMakeFiles/drivers__adc.dir/adc_common.c.obj
+[621/747] Building C object zephyr/drivers/cache/CMakeFiles/drivers__cache.dir/cache_esp32.c.obj
+[622/747] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[623/747] Building C object zephyr/drivers/interrupt_controller/CMakeFiles/drivers__interrupt_controller.dir/intc_esp32.c.obj
+[624/747] Building C object zephyr/subsys/net/lib/dhcpv4/CMakeFiles/subsys__net__lib__dhcpv4.dir/dhcpv4_server.c.obj
+[625/747] Building C object zephyr/drivers/flash/CMakeFiles/drivers__flash.dir/flash_page_layout.c.obj
+[626/747] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_esp32.c.obj
+[627/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv6_nbr.c.obj
+[628/747] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_esp32_rtc_cntl.c.obj
+[629/747] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_esp32.c.obj
+[630/747] Building C object zephyr/subsys/net/lib/dhcpv4/CMakeFiles/subsys__net__lib__dhcpv4.dir/dhcpv4.c.obj
+[631/747] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/tcp.c.obj
+[632/747] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_weak_impl.c.obj
+[633/747] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[634/747] Building C object zephyr/drivers/i2c/CMakeFiles/drivers__i2c.dir/i2c_common.c.obj
+[635/747] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_esp32.c.obj
+[636/747] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_lpm_hooks_stubs.c.obj
+[637/747] Building C object zephyr/drivers/flash/CMakeFiles/drivers__flash.dir/flash_esp32.c.obj
+[638/747] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_esp32.c.obj
+[639/747] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/xtensa_sys_timer.c.obj
+[640/747] Building C object zephyr/drivers/i2c/CMakeFiles/drivers__i2c.dir/i2c_esp32.c.obj
+[641/747] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[642/747] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_esp32.c.obj
+[643/747] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_esp32.c.obj
+[644/747] Building C object zephyr/drivers/watchdog/CMakeFiles/drivers__watchdog.dir/wdt_esp32.c.obj
+[645/747] Linking C static library modules\mbedtls\mbedtls\library\libmbedx509.a
+[646/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/debug.c.obj
+[647/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_reader.c.obj
+[648/747] Building C object zephyr/drivers/spi/CMakeFiles/drivers__spi.dir/spi_esp32_spim.c.obj
+[649/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_trace.c.obj
+[650/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/net_sockets.c.obj
+[651/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cache.c.obj
+[652/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ciphersuites.c.obj
+[653/747] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/zephyr_entropy.c.obj
+[654/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cookie.c.obj
+[655/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_client.c.obj
+[656/747] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/zephyr_init.c.obj
+[657/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_debug_helpers_generated.c.obj
+[658/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ticket.c.obj
+[659/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_msg.c.obj
+[660/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls.c.obj
+[661/747] Building C object zephyr/drivers/wifi/CMakeFiles/drivers__wifi.dir/esp32/src/esp_wifi_drv.c.obj
+[662/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_client.c.obj
+[663/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_server.c.obj
+[664/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_keys.c.obj
+[665/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_server.c.obj
+[666/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_generic.c.obj
+[667/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_client.c.obj
+[668/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/timing.c.obj
+[669/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/version.c.obj
+[670/747] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/version_features.c.obj
+[671/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+[672/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[673/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[674/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[675/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[676/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[677/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[678/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[679/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[680/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[681/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[682/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[683/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[684/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[685/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[686/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[687/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[688/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[689/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[690/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[691/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sleep.c.obj
+[692/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[693/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/scheduler.c.obj
+[694/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[695/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread_monitor.c.obj
+[696/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[697/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[698/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[699/747] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+[700/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/events.c.obj
+[701/747] Linking C static library zephyr\arch\common\libarch__common.a
+[702/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/poll.c.obj
+[703/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/usage.c.obj
+[704/747] Linking C static library zephyr\arch\arch\xtensa\core\libarch__xtensa__core.a
+[705/747] Linking C static library app\libapp.a
+[706/747] Linking C static library zephyr\lib\libc\picolibc\liblib__libc__picolibc.a
+[707/747] Linking C static library zephyr\lib\net_buf\liblib__net_buf.a
+[708/747] Linking C static library zephyr\lib\libc\common\liblib__libc__common.a
+[709/747] Linking C static library zephyr\lib\os\zvfs\liblib__os__zvfs.a
+[710/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[711/747] Linking C static library zephyr\subsys\portability\posix\eventfd\libsubsys__portability__posix__eventfd.a
+[712/747] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic.c.obj
+[713/747] Linking C static library zephyr\subsys\fs\libsubsys__fs.a
+[714/747] Linking C static library zephyr\subsys\portability\posix\c_lib_ext\libsubsys__portability__posix__c_lib_ext.a
+[715/747] Linking C static library zephyr\subsys\random\libsubsys__random.a
+[716/747] Linking C static library zephyr\subsys\net\libsubsys__net.a
+[717/747] Linking C static library zephyr\subsys\net\l2\wifi\libsubsys__net__l2__wifi.a
+[718/747] Linking C static library zephyr\subsys\net\l2\ethernet\libsubsys__net__l2__ethernet.a
+[719/747] Linking C static library zephyr\subsys\portability\posix\options\libsubsys__portability__posix__options.a
+[720/747] Linking C static library zephyr\subsys\net\lib\dhcpv4\libsubsys__net__lib__dhcpv4.a
+[721/747] Linking C static library zephyr\drivers\interrupt_controller\libdrivers__interrupt_controller.a
+[722/747] Linking C static library zephyr\drivers\clock_control\libdrivers__clock_control.a
+[723/747] Linking C static library zephyr\drivers\cache\libdrivers__cache.a
+[724/747] Linking C static library zephyr\drivers\adc\libdrivers__adc.a
+[725/747] Linking C static library zephyr\drivers\console\libdrivers__console.a
+[726/747] Linking C static library zephyr\drivers\entropy\libdrivers__entropy.a
+[727/747] Linking C static library zephyr\subsys\net\ip\libsubsys__net__ip.a
+[728/747] Linking C static library zephyr\drivers\gpio\libdrivers__gpio.a
+[729/747] Linking C static library zephyr\drivers\flash\libdrivers__flash.a
+[730/747] Linking C static library zephyr\drivers\hwinfo\libdrivers__hwinfo.a
+[731/747] Linking C static library zephyr\drivers\serial\libdrivers__serial.a
+[732/747] Linking C static library zephyr\drivers\i2c\libdrivers__i2c.a
+[733/747] Linking C static library zephyr\drivers\spi\libdrivers__spi.a
+[734/747] Linking C static library zephyr\drivers\pinctrl\libdrivers__pinctrl.a
+[735/747] Linking C static library zephyr\drivers\timer\libdrivers__timer.a
+[736/747] Linking C static library zephyr\drivers\watchdog\libdrivers__watchdog.a
+[737/747] Linking C static library zephyr\libzephyr.a
+[738/747] Linking C static library zephyr\drivers\wifi\libdrivers__wifi.a
+[739/747] Linking C static library modules\mbedtls\libmodules__mbedtls.a
+[740/747] Linking C static library zephyr\kernel\libkernel.a
+[741/747] Linking C static library modules\mbedtls\mbedtls\library\libmbedtls.a
+[742/747] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+[743/747] Generating linker.cmd
+[744/747] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[745/747] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+[746/747] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[747/747] Linking C executable zephyr\zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      677204 B    8388352 B      8.07%
+     iram0_0_seg:       80140 B     415492 B     19.29%
+     dram0_0_seg:      347888 B     399108 B     87.17%
+     irom0_0_seg:      436784 B        32 MB      1.30%
+     drom0_0_seg:      546132 B        32 MB      1.63%
+    rtc_iram_seg:           0 B       8168 B      0.00%
+rtc_reserved_seg:           0 B         24 B      0.00%
+    rtc_slow_seg:          36 B         8 KB      0.44%
+        IDT_LIST:           0 B         8 KB      0.00%
+Generating files from C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/zephyr.elf for board: esp32s3_devkitc/esp32s3/procpu
+esptool v5.6.0
+Creating ESP32-S3 image...
+Image has only RAM segments visible. ROM segments are hidden and SHA256 digest is not appended.
+NOTE: Inserting 4 bytes padding between net_buf_pool_area and net_if_area
+NOTE: Inserting 12 bytes padding between net_socket_service_desc_area and .flash.rodata_end
+NOTE: Inserting 4 bytes padding between net_socket_register_area and net_mgmt_event_static_handler_area
+NOTE: Inserting 4 bytes padding between k_kernel_init_post_entry_area and _static_thread_data_area
+Merged 31 ELF sections.
+Successfully created ESP32-S3 image.

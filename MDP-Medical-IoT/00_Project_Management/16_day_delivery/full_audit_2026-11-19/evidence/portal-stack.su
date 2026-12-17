@@ -1,0 +1,9 @@
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:193:13:send_all	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:205:13:send_response	240	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:231:13:json_get_string.isra	80	static
+C:/Users/ponk3/Desktop/meds/builds/audit19/zephyr/include/generated/zephyr/syscalls/socket.h:96:19:zsock_close.isra	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:511:13:handle_client	5312	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:588:13:http_thread_fn	64	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:639:5:mdp_http_portal_start	64	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:651:5:mdp_http_portal_stop	32	static
+C:/Users/ponk3/Desktop/meds/MDP-OS_v3.10.0_reliable_storage_recovery/MDP-OS_v3.10.0/app/src/services/mdp_http_portal.c:657:6:mdp_http_portal_is_running	32	static

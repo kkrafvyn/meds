@@ -29,9 +29,9 @@ static void test_connectivity_and_cellular(void)
     assert(health.auth_failures == 1U);
 
     assert(mdp_cellular_modem_reset() == 0);
-    assert(mdp_cellular_modem_request_attach() == 0);
-    assert(mdp_cellular_modem_request_data() == 0);
-    assert(mdp_cellular_modem_get_state() == MDP_CELLULAR_STATE_DATA_READY);
+    assert(mdp_cellular_modem_request_attach() == -ENOTSUP);
+    assert(mdp_cellular_modem_request_data() == -ENOTSUP);
+    assert(mdp_cellular_modem_get_state() == MDP_CELLULAR_STATE_POWER_OFF);
 }
 
 static void test_safety_and_power(void)
@@ -98,20 +98,14 @@ static void test_ai_and_fleet(void)
     assert(out[0] == 3.0f);
     assert(mdp_ai_preprocess_normalize(in, 2U, &cfg, 2U, out, 2U) == -ENOTSUP);
 
-    assert(mdp_crypto_sha256(payload, sizeof(payload), digest) == 0);
+    assert(mdp_crypto_sha256(payload, sizeof(payload), digest) == -ENOTSUP);
     memset(&artifact, 0, sizeof(artifact));
-    artifact.model_id = "m1";
-    artifact.model_version = "1";
-    artifact.payload = payload;
-    artifact.payload_length = sizeof(payload);
-    artifact.sha256 = digest;
-    artifact.input_schema_version = 1U;
+    artifact.model_id = "m1"; artifact.model_version = "1";
+    artifact.payload = payload; artifact.payload_length = sizeof(payload);
+    artifact.sha256 = digest; artifact.input_schema_version = 1U;
     assert(mdp_ai_model_deploy_reset() == 0);
-    assert(mdp_ai_model_deploy_stage(&artifact) == 0);
-    assert(mdp_ai_model_deploy_activate_staged() == 0);
-    assert(mdp_ai_model_deploy_has_active());
-    digest[0] ^= 1U;
-    assert(mdp_ai_model_deploy_stage(&artifact) == -EBADMSG);
+    assert(mdp_ai_model_deploy_stage(&artifact) == -ENOTSUP);
+    assert(!mdp_ai_model_deploy_has_active());
 
     assert(mdp_fleet_rdm_reset() == 0);
     assert(mdp_fleet_rdm_set_update_eligible(true) == -EACCES);

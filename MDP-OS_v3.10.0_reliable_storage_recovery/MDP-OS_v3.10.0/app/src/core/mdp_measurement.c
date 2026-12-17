@@ -10,10 +10,10 @@ int mdp_measurement_validate(const struct mdp_measurement *measurement)
         return -EINVAL;
     }
 
-    if (measurement->parameter == MDP_PARAM_UNKNOWN ||
+    if (measurement->parameter <= MDP_PARAM_UNKNOWN || measurement->parameter > MDP_PARAM_AMBIENT_PRESSURE ||
         measurement->quality == MDP_QUALITY_UNKNOWN ||
         measurement->quality == MDP_QUALITY_INVALID ||
-        measurement->unit == NULL ||
+        measurement->quality > MDP_QUALITY_SIMULATED || measurement->unit == NULL || measurement->unit[0] == '\0' ||
         measurement->source == NULL ||
         !isfinite(measurement->value)) {
         return -EINVAL;

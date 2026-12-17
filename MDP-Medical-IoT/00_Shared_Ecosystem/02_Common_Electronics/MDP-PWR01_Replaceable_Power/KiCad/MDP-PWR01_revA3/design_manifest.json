@@ -1,0 +1,685 @@
+{
+  "root_uuid": "ef9e46ab-1ee3-43f1-a0e8-393aabc48a2b",
+  "parts": [
+    {
+      "ref": "U1",
+      "val": "AP63205WU-7 fixed 5V BUCK",
+      "pins": [
+        [
+          "1",
+          "FB",
+          "input"
+        ],
+        [
+          "2",
+          "EN",
+          "input"
+        ],
+        [
+          "3",
+          "VIN",
+          "passive"
+        ],
+        [
+          "4",
+          "GND",
+          "power_in"
+        ],
+        [
+          "5",
+          "SW",
+          "output"
+        ],
+        [
+          "6",
+          "BST",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "VIN_PROT",
+        "3": "VIN_PROT",
+        "4": "GND",
+        "5": "SW",
+        "6": "BST"
+      },
+      "sch": [
+        190,
+        80
+      ],
+      "pcb": [
+        94.0,
+        64.0
+      ],
+      "fp": "TSOT26",
+      "id": "0e397601-3fac-488d-845d-0bc5eeecdb91"
+    },
+    {
+      "ref": "J2",
+      "val": "SYSTEM OUTPUT / BM08B-GHS-TBT",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "3V3",
+          "passive"
+        ],
+        [
+          "4",
+          "3V3",
+          "passive"
+        ],
+        [
+          "5",
+          "5V",
+          "passive"
+        ],
+        [
+          "6",
+          "5V",
+          "passive"
+        ],
+        [
+          "7",
+          "VIN_PROT",
+          "passive"
+        ],
+        [
+          "8",
+          "VIN_PROT",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "+3V3",
+        "4": "+3V3",
+        "5": "+5V",
+        "6": "+5V",
+        "7": "VIN_PROT",
+        "8": "VIN_PROT"
+      },
+      "sch": [
+        310,
+        100
+      ],
+      "pcb": [
+        124.0,
+        80.0
+      ],
+      "fp": "GH8",
+      "id": "2909c57c-bf47-4bf5-9655-15f265f39c48"
+    },
+    {
+      "ref": "F1",
+      "val": "PTC1.5A hold / exact MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_RAIL",
+        "2": "VIN_FUSED"
+      },
+      "sch": [
+        70,
+        120
+      ],
+      "pcb": [
+        78.0,
+        55.0
+      ],
+      "fp": "Fuse1812",
+      "id": "cba77f66-d0b9-48d4-b520-7ab3e837acd7"
+    },
+    {
+      "ref": "D1",
+      "val": "SS34 candidate / K=1 A=2",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "VIN_FUSED"
+      },
+      "sch": [
+        120,
+        120
+      ],
+      "pcb": [
+        85.0,
+        62.0
+      ],
+      "fp": "D_SMA",
+      "id": "e9cf8648-e7df-4ebe-9e38-d539c576af83"
+    },
+    {
+      "ref": "C1",
+      "val": "10u 25V X7R / bias derating review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        145,
+        160
+      ],
+      "pcb": [
+        94.0,
+        71.5
+      ],
+      "fp": "C1210",
+      "id": "60b0fc61-1bf9-42b4-aabb-57ad9860a5be"
+    },
+    {
+      "ref": "C2",
+      "val": "100n 50V X7R input bypass",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        145,
+        195
+      ],
+      "pcb": [
+        94.0,
+        67.0
+      ],
+      "fp": "C_0805",
+      "id": "f0f2bab1-c261-49fd-86e6-d8168ac1ac6d"
+    },
+    {
+      "ref": "C3",
+      "val": "100n 16V X7R bootstrap",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BST",
+        "2": "SW"
+      },
+      "sch": [
+        220,
+        160
+      ],
+      "pcb": [
+        96.0,
+        60.0
+      ],
+      "fp": "C_0805",
+      "id": "479c6b18-eb15-439e-976f-584832e8f220"
+    },
+    {
+      "ref": "L1",
+      "val": "4.7uH shielded Isat>=3A / exact MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SW",
+        "2": "+5V"
+      },
+      "sch": [
+        265,
+        70
+      ],
+      "pcb": [
+        102.0,
+        64.0
+      ],
+      "fp": "L633",
+      "id": "c061c3a7-07b7-430e-b887-9138fbd27d7b"
+    },
+    {
+      "ref": "C4",
+      "val": "22u 16V X7R / bias derating review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "GND"
+      },
+      "sch": [
+        265,
+        160
+      ],
+      "pcb": [
+        111.0,
+        60.0
+      ],
+      "fp": "C1210",
+      "id": "515879fb-2578-4804-8a6e-e8a6e56dbfea"
+    },
+    {
+      "ref": "C5",
+      "val": "22u 16V X7R / bias derating review",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "GND"
+      },
+      "sch": [
+        310,
+        160
+      ],
+      "pcb": [
+        111.0,
+        69.0
+      ],
+      "fp": "C1210",
+      "id": "56dd42b8-c51a-4a08-8351-d6046c163bfd"
+    },
+    {
+      "ref": "R1",
+      "val": "2.2k indicator series",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+5V",
+        "2": "LED_A"
+      },
+      "sch": [
+        265,
+        220
+      ],
+      "pcb": [
+        76.0,
+        87.0
+      ],
+      "fp": "R_0805",
+      "id": "a48198d3-d0ea-427f-94b3-436792798f25"
+    },
+    {
+      "ref": "D2",
+      "val": "Green LED 0805",
+      "pins": [
+        [
+          "1",
+          "K",
+          "passive"
+        ],
+        [
+          "2",
+          "A",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "LED_A"
+      },
+      "sch": [
+        310,
+        220
+      ],
+      "pcb": [
+        82.0,
+        87.0
+      ],
+      "fp": "LED_0805",
+      "id": "56d11b5e-fcc1-43c1-9348-6453d22d8312"
+    },
+    {
+      "ref": "U2",
+      "val": "AP63203WU-7 fixed 3V3 BUCK",
+      "pins": [
+        [
+          "1",
+          "FB",
+          "input"
+        ],
+        [
+          "2",
+          "EN",
+          "input"
+        ],
+        [
+          "3",
+          "VIN",
+          "passive"
+        ],
+        [
+          "4",
+          "GND",
+          "power_in"
+        ],
+        [
+          "5",
+          "SW",
+          "output"
+        ],
+        [
+          "6",
+          "BST",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "VIN_PROT",
+        "3": "VIN_PROT",
+        "4": "GND",
+        "5": "SW_3V3",
+        "6": "BST_3V3"
+      },
+      "sch": [
+        190,
+        230
+      ],
+      "pcb": [
+        94.0,
+        83.0
+      ],
+      "fp": "TSOT26",
+      "id": "4b6bdc7f-085f-41a4-a61b-e03c3ea8eacd"
+    },
+    {
+      "ref": "L2",
+      "val": "3.9uH shielded Isat>=3A / exact MPN pending",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "SW_3V3",
+        "2": "+3V3"
+      },
+      "sch": [
+        265,
+        115
+      ],
+      "pcb": [
+        102.0,
+        83.0
+      ],
+      "fp": "L633",
+      "id": "aaab92b0-0bff-4ca7-92ca-0adf1ef8220e"
+    },
+    {
+      "ref": "C6",
+      "val": "10u 25V X7R input3V3",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "VIN_PROT",
+        "2": "GND"
+      },
+      "sch": [
+        70,
+        195
+      ],
+      "pcb": [
+        94.0,
+        91.0
+      ],
+      "fp": "C1210",
+      "id": "da9ec5d1-b6ae-46db-9cf5-9e75dc870cf3"
+    },
+    {
+      "ref": "C7",
+      "val": "100n 16V bootstrap3V3",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "BST_3V3",
+        "2": "SW_3V3"
+      },
+      "sch": [
+        220,
+        230
+      ],
+      "pcb": [
+        96.0,
+        79.0
+      ],
+      "fp": "C_0805",
+      "id": "e15118ae-4f4d-4600-aba1-4dedf95d8f1a"
+    },
+    {
+      "ref": "C8",
+      "val": "22u 10V X7R output3V3",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        265,
+        255
+      ],
+      "pcb": [
+        111.0,
+        79.0
+      ],
+      "fp": "C1210",
+      "id": "0442cb89-8b30-43d1-94b5-5269f0d9e31e"
+    },
+    {
+      "ref": "C9",
+      "val": "22u 10V X7R output3V3",
+      "pins": [
+        [
+          "1",
+          "1",
+          "passive"
+        ],
+        [
+          "2",
+          "2",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "sch": [
+        310,
+        255
+      ],
+      "pcb": [
+        111.0,
+        88.0
+      ],
+      "fp": "C1210",
+      "id": "ae2b33df-d28e-4dc7-992b-71a79e7287cd"
+    },
+    {
+      "ref": "J1",
+      "val": "CONDITIONED POWER / XH4 S4B-XH-SM4-TB",
+      "pins": [
+        [
+          "1",
+          "GND",
+          "passive"
+        ],
+        [
+          "2",
+          "GND",
+          "passive"
+        ],
+        [
+          "3",
+          "VIN_RAIL",
+          "passive"
+        ],
+        [
+          "4",
+          "VIN_RAIL",
+          "passive"
+        ]
+      ],
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "VIN_RAIL",
+        "4": "VIN_RAIL"
+      },
+      "sch": [
+        69.85,
+        69.85
+      ],
+      "pcb": [
+        70.0,
+        68.0
+      ],
+      "fp": "XH4PWR",
+      "id": "13c20e01-8a4a-4af4-93fc-41a38df41e3f"
+    }
+  ],
+  "nets": {
+    "+3V3": 1,
+    "+5V": 2,
+    "BST": 3,
+    "BST_3V3": 4,
+    "GND": 5,
+    "LED_A": 6,
+    "SW": 7,
+    "SW_3V3": 8,
+    "VIN_FUSED": 9,
+    "VIN_PROT": 10,
+    "VIN_RAIL": 11
+  },
+  "net_id_scope": "Logical intent IDs; actual PCB net IDs are in the native KiCad file."
+}
